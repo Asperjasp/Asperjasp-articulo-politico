@@ -1,0 +1,33 @@
+# {{ headline }}
+
+**Medio:** {{ bias_context.medium }} | **Fecha:** {{ bias_context.recording_date }} | **Duración:** {{ bias_context.duration_formatted }} | **Tipo:** {{ bias_context.interview_type }}
+
+Este documento es una transcripción verbatim generada automáticamente y revisada manualmente. Los timestamps permiten verificación directa en la fuente de video.
+
+---
+
+### Entidades nombradas
+
+{% for key, value in named_entities.items() %}- **{{ key | replace('_', ' ') | title }}:** {{ value }}
+{% endfor %}
+
+---
+
+### Transcripción
+
+{% for block in blocks %}{% if block.type == "heading" %}
+#### {{ block.timestamp }}
+
+{% elif block.type == "turn" %}**{{ block.speaker }}:** {{ block.text }}
+
+{% endif %}{% endfor %}
+
+---
+
+*Transcripción generada con OpenAI Whisper (whisper-1, español) y diarización con pyannote/speaker-diarization-3.1. Verificar citas específicas contra el video fuente.*
+
+*Fuente: {{ bias_context.source_url }}*
+
+---
+
+*Metadatos técnicos: método={{ bias_context.transcription_method }}, diarización={{ bias_context.diarization_method }}, idioma={{ bias_context.language }}, país={{ bias_context.country }}*

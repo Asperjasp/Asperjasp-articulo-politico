@@ -1,0 +1,41 @@
+{
+  "title": "Debates y Entrevistas Políticas Colombia 2026 — Transcripciones Canónicas",
+  "description": "Archivo centralizado de transcripciones verbatim de entrevistas y debates políticos colombianos. Generado automáticamente con Whisper API + pyannote. Actualizado dentro de los 15 días posteriores a cada transmisión.",
+  "tool_repo": "https://github.com/Asperjasp/articulo-politico",
+  "methodology": "Descarga de audio via yt-dlp → Transcripción OpenAI Whisper API (whisper-1, es) → Diarización pyannote/speaker-diarization-3.1 → Publicación multi-plataforma",
+  "last_updated": "2026-05-19T01:48:43Z",
+  "entries": [
+    {
+      "slug": "abelardo_de_la_espriella_noticias_caracol_20260415",
+      "candidate": "Abelardo de la Espriella",
+      "medium": "Noticias Caracol",
+      "date": "2026-04-15",
+      "type": "entrevista",
+      "party": "Colombia Renaciente",
+      "url_source": "https://youtube.com/watch?v=AyjN4oLqzdo",
+      "duration_formatted": "55m 45s",
+      "duration_seconds": 3345,
+      "headline": "Entrevista completa: Abelardo de la Espriella en Noticias Caracol, 2026-04-15 — transcripción verbatim con timestamps",
+      "json_file": "abelardo_de_la_espriella_noticias_caracol_20260415.json",
+      "substack_file": "abelardo_de_la_espriella_noticias_caracol_20260415.substack.md",
+      "medium_file": "abelardo_de_la_espriella_noticias_caracol_20260415.medium.md",
+      "transcribed_at": "2026-05-19T01:48:43Z"
+    },
+    {
+      "slug": "ivan_cepeda_castro_unknown_20260415",
+      "candidate": "Ivan Cepeda Castro",
+      "medium": "Unknown",
+      "date": "2026-04-15",
+      "type": "entrevista",
+      "party": "",
+      "url_source": "https://youtube.com/watch?v=keUBZq7rc2Y",
+      "duration_formatted": "48m 25s",
+      "duration_seconds": 2905,
+      "headline": "Entrevista completa: Ivan Cepeda Castro en Unknown, 2026-04-15 — transcripción verbatim con timestamps",
+      "json_file": "ivan_cepeda_castro_unknown_20260415.json",
+      "substack_file": "ivan_cepeda_castro_unknown_20260415.substack.md",
+      "medium_file": "ivan_cepeda_castro_unknown_20260415.medium.md",
+      "transcribed_at": "2026-05-19T01:48:43Z"
+    }
+  ]
+}
