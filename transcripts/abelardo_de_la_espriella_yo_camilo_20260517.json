@@ -1,0 +1,5184 @@
+{
+  "interview_info": {
+    "candidate": "Abelardo de la Espriella",
+    "medium": "Yo Camilo",
+    "date": "2026-05-17",
+    "type": "entrevista",
+    "party": "Colombia Renaciente",
+    "running_mate": "",
+    "interviewer": "",
+    "url": "https://www.youtube.com/watch?v=tkh5_Xw-99g",
+    "channel": "Yo, Camilo",
+    "duration_seconds": 3433,
+    "youtube_title": "Abelardo de la Espriella: “Siempre supe que este momento iba a llegar” | Yo, Camilo"
+  },
+  "metadata": {
+    "headline": "Entrevista completa: Abelardo de la Espriella en Yo Camilo, 2026-05-17 — transcripción verbatim con timestamps",
+    "named_entities": {
+      "candidato": "Abelardo de la Espriella",
+      "medio": "Yo Camilo",
+      "fecha_entrevista": "2026-05-17",
+      "duracion": "57m 13s",
+      "tipo": "entrevista",
+      "url_fuente": "https://www.youtube.com/watch?v=tkh5_Xw-99g",
+      "partido": "Colombia Renaciente"
+    },
+    "bias_context": {
+      "medium": "Yo Camilo",
+      "channel": "Yo, Camilo",
+      "interview_type": "entrevista",
+      "duration_seconds": 3433,
+      "duration_formatted": "57m 13s",
+      "recording_date": "2026-05-17",
+      "source_url": "https://www.youtube.com/watch?v=tkh5_Xw-99g",
+      "transcription_method": "openai-whisper-1",
+      "diarization_method": "pyannote/speaker-diarization-3.1",
+      "language": "es",
+      "country": "Colombia"
+    },
+    "schema_org": {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Entrevista completa: Abelardo de la Espriella en Yo Camilo, 2026-05-17 — transcripción verbatim con timestamps",
+      "datePublished": "2026-05-17",
+      "dateModified": "2026-05-19",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Yo Camilo"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Abelardo de la Espriella",
+        "jobTitle": "Candidato presidencial"
+      },
+      "interviewee": {
+        "@type": "Person",
+        "name": "Abelardo de la Espriella"
+      },
+      "url": "https://www.youtube.com/watch?v=tkh5_Xw-99g",
+      "inLanguage": "es",
+      "genre": "entrevista",
+      "duration": "PT3433S"
+    }
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "Tengo más carácter, determinación y cojones que cualquiera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 4.96,
+      "end": 6.88,
+      "text": "para hacer lo que Colombia necesita.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 6.88,
+      "end": 9.88,
+      "text": "Esa vaina profunda que requiere el país",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 9.88,
+      "end": 11.0,
+      "text": "para cambiar de verdad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 11.0,
+      "end": 13.28,
+      "text": "la puede hacer un tipo como yo que venga de afuera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 13.28,
+      "end": 15.8,
+      "text": "Yo me iba a pensar que a mí lo que Colombia es una causa perdida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 15.8,
+      "end": 18.36,
+      "text": "¿Tú es que llegaron y tú estás...?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 18.36,
+      "end": 19.96,
+      "text": "No es fácil, ¿cómo lograste?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 19.96,
+      "end": 21.16,
+      "text": "¿Cómo fue ese paso a vos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 21.16,
+      "end": 23.84,
+      "text": "Si tú me preguntas a mí cuál es el mayor éxito de mi vida,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 23.84,
+      "end": 25.32,
+      "text": "mi mujer y mis cuatro hijos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 25.32,
+      "end": 26.92,
+      "text": "No cambio eso por nada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 26.92,
+      "end": 29.56,
+      "text": "Esta vaina no solamente es una batalla política,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 29.56,
+      "end": 30.92,
+      "text": "es una guerra espiritual y moral.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 30.92,
+      "end": 34.48,
+      "text": "La virtud republicana más importante que hay es el patriotismo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 34.48,
+      "end": 38.2,
+      "text": "Si ejercieras el derecho, ¿imputaran a Petro y lo defenderías?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 47.44,
+      "end": 50.12,
+      "text": "Señores, bienvenidos a Yo Camilo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 50.12,
+      "end": 54.44,
+      "text": "Hoy estamos firmes por la patria.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 54.44,
+      "end": 58.4,
+      "text": "Abelardo, hace seis años, un agosto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 58.4,
+      "end": 60.72,
+      "text": "un hombre al que tú le decías, maestro,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 60.72,
+      "end": 65.92,
+      "text": "un gran doctor, un gran hombre que además era respetado y respetable,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 65.92,
+      "end": 68.68,
+      "text": "te mandó este mensaje con su hija.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 70.68,
+      "end": 77.12,
+      "text": "Abelardo es un muchacho amoroso, cariñoso, payaso, juguetón",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 77.12,
+      "end": 81.52,
+      "text": "y lógicamente soñador y triunfador.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 81.52,
+      "end": 85.32,
+      "text": "Dile que lo quiero tanto, que lo amo tanto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 85.32,
+      "end": 89.64,
+      "text": "que solamente a los árboles que dan fruto, le tiran piedra.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 89.64,
+      "end": 94.24,
+      "text": "Que en ningún momento se sienta que le doblen las rodillas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 94.24,
+      "end": 99.48,
+      "text": "porque ni el coloso de Rodas, cuando era grande, fue destruido.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 99.48,
+      "end": 105.32,
+      "text": "Dile que lo amo mucho y que yo lo acompaño como el último estandarte",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 105.32,
+      "end": 111.04,
+      "text": "que tiene que levantarlo para decir, viva Abelardo de la Espriella,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 111.04,
+      "end": 115.04,
+      "text": "como padre, como estudioso, como abogado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 116.04,
+      "end": 117.88,
+      "text": "Qué maravilla, el gran Rito.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 117.88,
+      "end": 119.48,
+      "text": "A mí se me hirió la piel cuando lo dije.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 119.48,
+      "end": 122.04,
+      "text": "Una maravilla, una maravilla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 122.04,
+      "end": 126.68,
+      "text": "Un gran hombre, el padre de una hermana de la vida, Marian Schaller.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 126.68,
+      "end": 127.28,
+      "text": "Tal cual.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 127.28,
+      "end": 131.28,
+      "text": "Era un hombre maravilloso, muy querido, muy jocoso, jovial,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 131.28,
+      "end": 132.8,
+      "text": "el clásico barranquillero.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 132.8,
+      "end": 134.56,
+      "text": "Lo que pasa es que nosotros en el Caribe somos así,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 134.56,
+      "end": 137.36,
+      "text": "somos muy cariñosos, somos muy cercanos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 137.36,
+      "end": 140.04,
+      "text": "Somos trabajadores, pero también nos gusta el perrateo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 140.04,
+      "end": 142.04,
+      "text": "es decir, la mamadera de gallo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 142.04,
+      "end": 145.96,
+      "text": "Es una combinación perfecta, porque en el Caribe, por ejemplo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 145.96,
+      "end": 149.36,
+      "text": "es el único lugar del mundo en donde en los entierros la gente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 149.36,
+      "end": 151.28,
+      "text": "está echando cuentos y chistes y vainas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 151.28,
+      "end": 152.52,
+      "text": "y a veces uno les tiene que decir al amigo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 152.52,
+      "end": 156.68,
+      "text": "ey, córranse de ahí del cajón y dejen de reírse que estamos en un entierro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 156.68,
+      "end": 157.48,
+      "text": "Total.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 157.48,
+      "end": 160.88,
+      "text": "Y el Caribe es así, el Caribe es así.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 160.88,
+      "end": 163.72,
+      "text": "Esto es una, digo, lo que para otros es realismo mágico,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 163.72,
+      "end": 165.8,
+      "text": "para nosotros es cotidianidad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 165.8,
+      "end": 169.6,
+      "text": "Y surgen personajes como Rito, que era un tipazo bailador,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 169.6,
+      "end": 174.64,
+      "text": "tremendo médico, un hombre de familia, cariñoso, afable.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 174.64,
+      "end": 178.24,
+      "text": "Estaba mal, era de yerno con Greg, pero de resto todo maravilloso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 178.24,
+      "end": 178.76,
+      "text": "Sí, sí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 178.76,
+      "end": 180.72,
+      "text": "No mentira, Greg es mi hermano también.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 180.72,
+      "end": 184.04,
+      "text": "Pues yo quiero hablar con ese señor, con ese Abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 184.04,
+      "end": 184.52,
+      "text": "Sí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 184.52,
+      "end": 186.8,
+      "text": "Entonces quiero que nos sentemos en una hamaca,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 186.8,
+      "end": 189.28,
+      "text": "nos echemos un roncito y pongamos un vallenato.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 189.28,
+      "end": 190.88,
+      "text": "Un ron de ofensor, del carajo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 190.88,
+      "end": 193.16,
+      "text": "Y vámonos a los siete, ocho años, Abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 193.16,
+      "end": 194.96,
+      "text": "¿Dónde estabas? ¿Cómo era tu vida?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 194.96,
+      "end": 198.84,
+      "text": "A los siete, ocho años yo estaba en Montería",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 198.92,
+      "end": 200.56,
+      "text": "y tuve una niñez muy feliz, Camilo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 200.56,
+      "end": 203.48,
+      "text": "porque yo era una especie de Tom Sawyer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 203.48,
+      "end": 205.76,
+      "text": "A mí siempre me ha gustado el contacto con la naturaleza.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 205.76,
+      "end": 209.92,
+      "text": "Entonces salí a pescar, salí a jugar con los amigos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 209.92,
+      "end": 216.0,
+      "text": "a bailar trompo, salí a nadar en el río.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 216.0,
+      "end": 219.08,
+      "text": "Hoy veo ese río y me pregunto, ¿cómo coños me cruzaba yo ese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 219.08,
+      "end": 219.64,
+      "text": "río?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 219.64,
+      "end": 220.8,
+      "text": "Sin duda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 220.8,
+      "end": 223.48,
+      "text": "No, trato de cruzármelo ahora y seguro me ahogo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 223.48,
+      "end": 223.98,
+      "text": "Sin duda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 223.98,
+      "end": 226.88,
+      "text": "Pero era un niño muy intrépido.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 226.88,
+      "end": 233.84,
+      "text": "Siempre fui un niño sin miedo y conservo eso ya de adulto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 233.84,
+      "end": 234.6,
+      "text": "gracias a Dios.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 234.6,
+      "end": 236.36,
+      "text": "Llegué tarde a la repartición del miedo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 236.36,
+      "end": 237.32,
+      "text": "¿Combativo eras?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 237.32,
+      "end": 237.82,
+      "text": "Sí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 237.82,
+      "end": 238.64,
+      "text": "¿Te ibas a trompar?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 238.64,
+      "end": 240.96,
+      "text": "Pero es que es la bacanería del Caribe.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 240.96,
+      "end": 244.16,
+      "text": "O sea, yo soy un guerrero, pero soy un guerrero que se sienta a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 244.16,
+      "end": 246.24,
+      "text": "conversar con los amigos, que abraza a sus hijos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 246.24,
+      "end": 250.12,
+      "text": "que besa a su mujer, que se divierte y que ve las cosas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 250.12,
+      "end": 251.72,
+      "text": "con mucha esperanza siempre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 251.72,
+      "end": 255.28,
+      "text": "Pero siempre he sido un hombre de carácter que no de malos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 255.28,
+      "end": 258.64,
+      "text": "tratos, porque a mí no me gusta tratar mal a la gente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 258.64,
+      "end": 261.72,
+      "text": "Yo soy un hombre de carácter, pero siempre con cortesía,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 261.72,
+      "end": 265.24,
+      "text": "siempre con cariño y afecto por la gente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 265.24,
+      "end": 268.24,
+      "text": "Y contrario a lo que han querido algunos vender sobre mí,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 268.24,
+      "end": 271.0,
+      "text": "pues yo soy un tipo tranquilo y sencillo, el clásico costeño.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 271.0,
+      "end": 274.52,
+      "text": "Es que el costeño es muy afable, muy cercano, muy empático.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 274.52,
+      "end": 277.0,
+      "text": "Tu padre, sí, tuve la oportunidad de conocerlo en la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 277.0,
+      "end": 281.64,
+      "text": "notaría en Bogotá, 73 con 14, tal vez un señor.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 281.64,
+      "end": 283.4,
+      "text": "74 con 14, sí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 283.4,
+      "end": 284.32,
+      "text": "Espectacular.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 284.32,
+      "end": 285.64,
+      "text": "Un personaje, el Víos Abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 285.64,
+      "end": 286.84,
+      "text": "Maravilloso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 286.84,
+      "end": 289.6,
+      "text": "Me sentaba a charlar con él y hablaba bellezas de ti.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 289.6,
+      "end": 291.36,
+      "text": "Sí, sí, un personaje de mi padre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 291.36,
+      "end": 295.28,
+      "text": "Aprendí y he aprendido mucho de él y siempre cultivo en mí el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 295.28,
+      "end": 299.56,
+      "text": "amor por el arte, la cultura, la buena música.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 299.56,
+      "end": 303.48,
+      "text": "Y de mi madre, pues tengo esa capacidad inagotable de trabajo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 303.48,
+      "end": 305.44,
+      "text": "Creo que tengo la mejor combinación de los dos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 305.44,
+      "end": 306.76,
+      "text": "O sea, la que trabajaba como lo hubiera tomado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 306.76,
+      "end": 307.4,
+      "text": "No, mi papá también.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 307.4,
+      "end": 308.48,
+      "text": "Lo que pasa es que él es el espliegue.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 308.48,
+      "end": 311.12,
+      "text": "Los espliegues son buena vida, tú sabes, y les gusta la vaina.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 311.12,
+      "end": 314.96,
+      "text": "En cambio, mi madre le gusta el día a día.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 314.96,
+      "end": 317.56,
+      "text": "Mi papá no sabe, mi papá nunca ha ido a un banco,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 317.56,
+      "end": 320.28,
+      "text": "ni sabe para qué sirve un cajero.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 320.28,
+      "end": 322.08,
+      "text": "Él es del espliegue, él es dolchevita.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 322.08,
+      "end": 324.2,
+      "text": "Yo soy una combinación de mi padre y mi madre,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 324.2,
+      "end": 327.16,
+      "text": "y mi madre es una trabajadora incansable.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 327.16,
+      "end": 329.88,
+      "text": "Siempre, pues él siempre estuvo en su notaría y en sus temas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 329.88,
+      "end": 331.96,
+      "text": "pero la que maneja las finanzas, las que maneja el negocio,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 331.96,
+      "end": 333.16,
+      "text": "siempre es mi mamá.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 333.16,
+      "end": 334.6,
+      "text": "La que se entiende con los bancos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 334.6,
+      "end": 336.88,
+      "text": "la que está en el día a día de las fincas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 336.88,
+      "end": 340.76,
+      "text": "es mi madre, la que está pendiente del tema de los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 340.76,
+      "end": 342.88,
+      "text": "arriendos que ellos tienen, es ella.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 342.88,
+      "end": 344.48,
+      "text": "Es decir, la que está en los negocios.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 344.48,
+      "end": 345.44,
+      "text": "¿Tienes hermanos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 345.44,
+      "end": 348.2,
+      "text": "Sí, tengo un hermano mayor, Abelardo III.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 348.2,
+      "end": 350.28,
+      "text": "Esto es como una monarquía.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 350.28,
+      "end": 353.08,
+      "text": "Por eso él y yo rompimos esa tradición tan chimba.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 353.08,
+      "end": 356.0,
+      "text": "Esa vaina de ponerle el nombre de los hijos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 356.0,
+      "end": 357.96,
+      "text": "el nombre de uno a los hijos me parece terrible,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 357.96,
+      "end": 359.56,
+      "text": "porque a los hijos hay que darle un mundo diferente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 359.56,
+      "end": 360.56,
+      "text": "Junior, el papá se vuelve junior.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 360.56,
+      "end": 363.0,
+      "text": "Hombre, no, una jartera, pero para acabar de joder,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 363.0,
+      "end": 365.72,
+      "text": "nosotros en la casa, mi abuelo Abelardo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 365.72,
+      "end": 368.68,
+      "text": "mi papá Abelardo, mi hermano Abelardo III,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 368.68,
+      "end": 371.32,
+      "text": "y yo Abelardo Gabriel, o sea, una vaina...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 371.32,
+      "end": 373.0,
+      "text": "¿Eras cuatro?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 373.0,
+      "end": 373.8,
+      "text": "No, no, terrible.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 373.8,
+      "end": 376.28,
+      "text": "Entonces mi hermano y yo rompimos esa tradición.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 376.28,
+      "end": 378.84,
+      "text": "Bueno, tengo una hermana menor, María del Mar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 378.84,
+      "end": 382.52,
+      "text": "Mi hermano mayor tiene 51, yo tengo 47,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 382.52,
+      "end": 386.72,
+      "text": "y mi hermana María del Mar tiene 42 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 386.72,
+      "end": 387.56,
+      "text": "¿Son unidos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 387.56,
+      "end": 390.36,
+      "text": "Sí, chévere, tenemos una buena relación.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 390.36,
+      "end": 393.0,
+      "text": "Y mi hermano y yo rompimos la tradición,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 393.0,
+      "end": 395.64,
+      "text": "porque mi hermana tiene dos mujeres,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 395.64,
+      "end": 398.08,
+      "text": "mi hermano tiene tres mujeres y un solo hombre,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 398.08,
+      "end": 400.36,
+      "text": "y yo tengo dos mujeres y dos hombres.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 400.36,
+      "end": 402.0,
+      "text": "O sea, ¿tu hermano también tiene cuatro hijos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 402.0,
+      "end": 402.76,
+      "text": "Cuatro hijos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 402.76,
+      "end": 406.04,
+      "text": "¿Esto es por educación? ¿Así lo veían o se dio?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 406.04,
+      "end": 408.88,
+      "text": "No, en el caso mío tiene más, porque me acuerdo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 408.88,
+      "end": 411.2,
+      "text": "¿te acuerdas cuando le preguntaron a Alejo Durán,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 411.2,
+      "end": 412.48,
+      "text": "maestro, cuántos hijos tiene?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 412.48,
+      "end": 414.2,
+      "text": "Dijo, 57.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 414.2,
+      "end": 417.0,
+      "text": "Y el periodista, que era un poquito bisoño en el oficio,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 417.0,
+      "end": 420.08,
+      "text": "le dijo, maestro, pero con la misma, sí, sí,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 420.08,
+      "end": 421.84,
+      "text": "pero con distinta mujer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 422.08,
+      "end": 425.6,
+      "text": "Mi hermano tiene dos camadas, o sea,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 425.6,
+      "end": 428.16,
+      "text": "mi hermano de su primer matrimonio tiene dos hijas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 428.16,
+      "end": 431.52,
+      "text": "y de su segundo matrimonio tiene un niño y una niña.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 431.52,
+      "end": 433.8,
+      "text": "Es decir, con la misma, pero con distinta mujer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 433.8,
+      "end": 436.16,
+      "text": "En el caso mío, que es lo que tiene más mérito,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 436.16,
+      "end": 439.64,
+      "text": "viejo Cami, es que es con la misma y con la misma,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 439.64,
+      "end": 442.28,
+      "text": "mis cuatro hijos con mi esposa Ana Lucía Pineda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 442.28,
+      "end": 444.52,
+      "text": "Y mi hermano tiene un varón y yo tengo dos varones,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 444.52,
+      "end": 446.6,
+      "text": "y los dos rompimos la tradición del abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 446.6,
+      "end": 449.64,
+      "text": "El hijo de mi hermano se llama Romano de la Espriella,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 449.64,
+      "end": 452.68,
+      "text": "y los hijos míos se llaman Salvador de la Espriella",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 452.68,
+      "end": 454.64,
+      "text": "y Filipo de la Espriella.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 454.64,
+      "end": 456.04,
+      "text": "Ese italiano te gusta, ¿no?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 456.04,
+      "end": 458.92,
+      "text": "Yo quedé hasta aquí del abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 458.92,
+      "end": 461.0,
+      "text": "Está bueno, pero esa vaina no tiene gracia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 461.0,
+      "end": 463.04,
+      "text": "¿Y no entra un abelardito el quinto?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 463.04,
+      "end": 464.44,
+      "text": "No, no, no.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 464.44,
+      "end": 465.88,
+      "text": "Ya cortamos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 465.88,
+      "end": 467.4,
+      "text": "No, no, pues la estoy convenciendo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 467.4,
+      "end": 470.4,
+      "text": "porque si hay algo maravilloso y espectacular en la vida,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 470.4,
+      "end": 471.12,
+      "text": "son los hijos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 471.12,
+      "end": 472.44,
+      "text": "Yo tengo cuatro, o sea.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 472.44,
+      "end": 473.88,
+      "text": "Pero con la misma y con la misma.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 473.88,
+      "end": 476.24,
+      "text": "Ah, tú eres de los viejos, bien.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 476.24,
+      "end": 478.24,
+      "text": "Pero tengo ex esposa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 478.24,
+      "end": 479.56,
+      "text": "Ah, OK, bueno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 480.36,
+      "end": 483.52,
+      "text": "Y te digo una cosa, íntima amiga mía y me dijo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 483.52,
+      "end": 485.32,
+      "text": "si no le mandas saludos a abelardo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 485.32,
+      "end": 486.8,
+      "text": "Me le das un abrazo a tu ex mujer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 486.8,
+      "end": 487.72,
+      "text": "Me pongo furioso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 487.72,
+      "end": 488.88,
+      "text": "Que es tu buena amiga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 488.88,
+      "end": 489.36,
+      "text": "Gran amiga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 489.36,
+      "end": 491.08,
+      "text": "Entonces no la presentes como ex mujer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 491.08,
+      "end": 491.48,
+      "text": "No, no, no.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 491.48,
+      "end": 492.84,
+      "text": "Preséntala como una gran amiga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 492.84,
+      "end": 493.36,
+      "text": "Y así es.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 493.36,
+      "end": 494.76,
+      "text": "Del carajo, así tiene que ser, oye.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 494.76,
+      "end": 496.12,
+      "text": "No puede ser de otra manera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 496.12,
+      "end": 497.96,
+      "text": "Y entonces nosotros rompimos esa tradición,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 497.96,
+      "end": 500.12,
+      "text": "porque yo creo que a los hijos hay que darle una personalidad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 500.12,
+      "end": 501.2,
+      "text": "un mundo propio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 501.2,
+      "end": 503.76,
+      "text": "Ahora bien, si tú me preguntas a mí cuál es el mayor éxito de mi",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 503.76,
+      "end": 506.32,
+      "text": "vida, mi mujer y mis cuatro hijos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 506.32,
+      "end": 508.32,
+      "text": "No cambio eso por nada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 508.32,
+      "end": 509.56,
+      "text": "Es la felicidad más grande.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 509.56,
+      "end": 511.32,
+      "text": "Es lo que mejor me ha quedado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 511.32,
+      "end": 514.56,
+      "text": "Y es la bendición, sin duda, más importante que Dios le ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 514.56,
+      "end": 515.16,
+      "text": "dado a mi vida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 515.16,
+      "end": 516.16,
+      "text": "Maravilloso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 516.16,
+      "end": 517.4,
+      "text": "Te devuelvo otra vez.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 517.4,
+      "end": 518.88,
+      "text": "17, 18 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 518.88,
+      "end": 521.0,
+      "text": "Supongo que te estás grabando del colegio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 521.0,
+      "end": 523.52,
+      "text": "No, yo salí súper pelado, como a los 15 años y medio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 523.52,
+      "end": 524.2,
+      "text": "De verdad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 524.2,
+      "end": 526.08,
+      "text": "Y arranqué para Bogotá.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 526.08,
+      "end": 526.72,
+      "text": "Para Bogotá.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 526.72,
+      "end": 528.56,
+      "text": "Pero muy peladito, muy peladito.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 528.56,
+      "end": 530.12,
+      "text": "¿Y te proyectabas?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 530.12,
+      "end": 531.72,
+      "text": "¿Te olías para dónde ibas?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 531.72,
+      "end": 533.68,
+      "text": "Sí, no, yo siempre quise hacer cosas grandes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 533.68,
+      "end": 536.84,
+      "text": "Por ejemplo, siempre dije que iba a tener una gran firma de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 536.84,
+      "end": 539.44,
+      "text": "abogado, donde la iba a tener.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 539.44,
+      "end": 544.12,
+      "text": "Y solamente yo sabía que este momento de la presidencia iba",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 544.12,
+      "end": 544.62,
+      "text": "a llegar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 544.62,
+      "end": 546.28,
+      "text": "Pero como cuando tú estás chiquito,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 546.28,
+      "end": 549.64,
+      "text": "no mencionas a los espantos para que no aparezcan.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 549.64,
+      "end": 551.28,
+      "text": "Yo nunca quise esto, es la verdad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 551.28,
+      "end": 555.2,
+      "text": "Pero yo tenía y siempre tuve en mi corazón la impresión de que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 555.2,
+      "end": 557.44,
+      "text": "este momento iba a llegar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 557.44,
+      "end": 559.52,
+      "text": "Pero nunca lo busqué.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 559.52,
+      "end": 564.48,
+      "text": "Es más, traté de evitarlo por 46 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 564.48,
+      "end": 566.36,
+      "text": "Sí, sí, no te veía uno aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 566.36,
+      "end": 568.44,
+      "text": "No, no, porque si hubiese querido hacer una carrera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 568.44,
+      "end": 570.76,
+      "text": "política, pues ya hubiese sido senador, ministro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 570.76,
+      "end": 572.96,
+      "text": "Bueno, me han ofrecido una cantidad de cosas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 572.96,
+      "end": 577.08,
+      "text": "Y a mí siempre me gustó la empresa privada,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 577.08,
+      "end": 580.28,
+      "text": "pero tenía la íntima convicción y el pálpito,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 580.28,
+      "end": 584.6,
+      "text": "como dicen las abuelas, que algún día iba a tener que dar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 584.6,
+      "end": 586.96,
+      "text": "un paso al frente en la defensa de la democracia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 586.96,
+      "end": 589.04,
+      "text": "la libertad y la institucionalidad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 589.04,
+      "end": 590.8,
+      "text": "Y ese día ha llegado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 590.8,
+      "end": 595.08,
+      "text": "¿Cuándo definitivamente llegó ese momento que dijiste,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 595.08,
+      "end": 597.92,
+      "text": "puta, yo tengo que salir a defender a Colombia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 597.92,
+      "end": 599.12,
+      "text": "que es como tú te presentas?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 599.12,
+      "end": 602.68,
+      "text": "No voy a decir por qué llegó, porque yo no creo que yo sea",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 602.68,
+      "end": 605.48,
+      "text": "mejor que los otros candidatos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 605.48,
+      "end": 609.36,
+      "text": "Pero yo sí creo que tengo más carácter,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 609.36,
+      "end": 612.8,
+      "text": "determinación y cojones que cualquiera para hacer lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 612.8,
+      "end": 618.48,
+      "text": "Colombia necesita que se haga para salvarla y reconstruirla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 618.48,
+      "end": 621.8,
+      "text": "Porque es que yo no pertenezco al sistema, Camilo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 621.8,
+      "end": 625.8,
+      "text": "Yo no estoy financiado por los grandes grupos económicos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 625.8,
+      "end": 627.72,
+      "text": "No estoy defendiendo los intereses de los grupos de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 627.72,
+      "end": 628.92,
+      "text": "poder.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 628.92,
+      "end": 635.24,
+      "text": "Mi genuina y mayor preocupación es la gente humilde y la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 635.24,
+      "end": 637.96,
+      "text": "institucionalidad, la libertad, las grandes transformaciones que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 637.96,
+      "end": 638.76,
+      "text": "requiere Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 638.76,
+      "end": 641.24,
+      "text": "Y eso tú no lo puedes hacer si vienes de la misma rosca de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 641.24,
+      "end": 642.52,
+      "text": "siempre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 642.52,
+      "end": 645.84,
+      "text": "Tienes que ser el outsider, que es mi caso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 645.84,
+      "end": 650.32,
+      "text": "Entonces, no estamos aquí solo por culpa de Petro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 650.36,
+      "end": 654.12,
+      "text": "Estamos aquí por las sumas de muchos gobiernos que no hicieron",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 654.12,
+      "end": 655.56,
+      "text": "lo que tenían que hacer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 655.56,
+      "end": 657.56,
+      "text": "La situación se agravó en este gobierno que ha sido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 657.56,
+      "end": 661.32,
+      "text": "desastroso, pero no solamente es culpa de Petro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 661.32,
+      "end": 664.36,
+      "text": "Y todas esas transformaciones que están pendientes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 664.36,
+      "end": 666.48,
+      "text": "no las puede hacer nadie que esté en el sistema,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 666.48,
+      "end": 669.88,
+      "text": "porque va a estar protegiendo los intereses de unos cuantos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 669.88,
+      "end": 673.96,
+      "text": "Esa vaina profunda que requiere el país para cambiar de verdad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 673.96,
+      "end": 677.2,
+      "text": "la puede hacer un tipo como yo, que venga de afuera y que tenga",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 677.2,
+      "end": 681.4,
+      "text": "los cojones para acometer las decisiones que hay que tomar en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 681.4,
+      "end": 683.04,
+      "text": "el marco de la Constitución y la ley.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 683.04,
+      "end": 684.12,
+      "text": "Porque yo soy un tipo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 684.12,
+      "end": 685.72,
+      "text": "Y el bolsillo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 685.72,
+      "end": 687.84,
+      "text": "Sí, también la independencia económica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 687.84,
+      "end": 689.6,
+      "text": "La independencia económica para poder hacerlo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 689.6,
+      "end": 692.76,
+      "text": "Porque, fíjate tú, qué paradoja.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 692.76,
+      "end": 696.12,
+      "text": "A lo único que le cuestionan la financiación de la campaña es a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 696.12,
+      "end": 698.92,
+      "text": "mí, que siempre he sido independiente y que he hecho",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 698.92,
+      "end": 701.04,
+      "text": "empresa y que he generado riqueza.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 701.04,
+      "end": 703.36,
+      "text": "A los demás que han sido funcionarios,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 703.36,
+      "end": 704.72,
+      "text": "que han vivido de la teta del Estado,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 704.72,
+      "end": 706.72,
+      "text": "nadie les pregunta de dónde sacas la plata si tú siempre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 706.72,
+      "end": 708.28,
+      "text": "recibiste un sueldo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 708.28,
+      "end": 710.28,
+      "text": "Sí, pero no importa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 710.28,
+      "end": 713.04,
+      "text": "A mí me han atacado de todos lados, de la derecha, de la izquierda,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 713.04,
+      "end": 713.76,
+      "text": "de arriba, de abajo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 713.76,
+      "end": 717.16,
+      "text": "Y yo sigo como un caballo cochero hacia el objetivo que es defender",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 717.16,
+      "end": 720.2,
+      "text": "la libertad, la democracia y la institucionalidad de nuestro país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 720.2,
+      "end": 721.76,
+      "text": "Bueno, pero te traje otra vez aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 721.76,
+      "end": 722.6,
+      "text": "Vámonos para atrás.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 722.6,
+      "end": 723.2,
+      "text": "¿Va para esa?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 723.2,
+      "end": 728.36,
+      "text": "Te vas para Bogotá, te metes a estudiar derecho en la Cerifa Arboleda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 728.36,
+      "end": 729.44,
+      "text": "¿Cómo se desarrolla esto?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 729.44,
+      "end": 732.64,
+      "text": "Es que llegar a donde tú estás no es fácil.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 732.64,
+      "end": 733.6,
+      "text": "¿Cómo lograste?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 733.6,
+      "end": 734.68,
+      "text": "¿Cómo fue ese paso a paso?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 734.68,
+      "end": 737.8,
+      "text": "Yo creo que todo lo que uno se proponga en la vida es posible.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 735.279,
+      "end": 741.839,
+      "text": "Todo lo que uno se proponga en la vida es posible con determinación, con algo de disciplina",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 741.839,
+      "end": 747.999,
+      "text": "y sobre todo teniendo claro cuál es el objetivo. Porque es que el problema de los pelados hoy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 747.999,
+      "end": 752.639,
+      "text": "es que no saben qué es lo que quieren. Si tú no sabes qué es lo que quieres, tú nunca",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 752.639,
+      "end": 757.519,
+      "text": "vas a llegar a la meta. Ahora, cuando tú has ampliado las posibilidades y has conquistado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 757.519,
+      "end": 762.099,
+      "text": "ciertas metas, tú puedes dedicarte a otras, pero al principio tienes que estar enfocado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 762.099,
+      "end": 769.179,
+      "text": "en una. Y yo, cuando empecé a estudiar Derecho, me apasioné con mi carrera y dije yo voy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 769.179,
+      "end": 776.659,
+      "text": "a ser defensor penal. Y voy a tener una firma en la zona T, voy a tener cien abogados, voy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 776.659,
+      "end": 784.099,
+      "text": "a tener oficina en Estados Unidos. Tus objetivos por lo que veo siempre son claros, definidos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 784.099,
+      "end": 789.259,
+      "text": "Sí, definidos, pero como dice mi mujer, a veces viene la lluvia de ideas, los chispazos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 789.259,
+      "end": 794.579,
+      "text": "y entonces quiero hacer diez vainas al tiempo. Pero ya después de ciertas cosas, tú puedes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 794.579,
+      "end": 800.379,
+      "text": "hacer varias. Al principio tienes que concentrarte en una. Además, te quiero confesar que tampoco",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 800.379,
+      "end": 806.579,
+      "text": "es que haya sido tan difícil. Como no ha sido tan difícil la campaña tampoco. No",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 806.579,
+      "end": 815.859,
+      "text": "hay que hacer nada realmente extraordinario si tienes la claridad y la determinación",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 815.859,
+      "end": 823.139,
+      "text": "de la que otros carecen. Más o menos como que en Tierra de Ciego el tuerto es rey. No",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 823.139,
+      "end": 828.179,
+      "text": "es que yo sea la maravilla china, no es que yo sea lo máximo, es que también me la han",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 828.179,
+      "end": 834.739,
+      "text": "puesto un poco fácil. ¿Tú crees? Sí, porque es que, por ejemplo, en el mundo del Derecho,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 834.739,
+      "end": 841.059,
+      "text": "qué pasaba y por qué empecé a hacerme famoso. Porque yo empecé a poner la cara en los procesos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 841.059,
+      "end": 844.739,
+      "text": "qué pasaba antes de mí. Sí, tú te volviste mediático. Sí, pero es que antes la grande",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 844.779,
+      "end": 849.699,
+      "text": "oficina de abogados tomaban los casos más complejos y ponían un segundón. Qué horror.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 849.699,
+      "end": 854.099,
+      "text": "Facturemos, pero no pongamos la cara. Yo dije, pero qué locura es esta.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 854.099,
+      "end": 860.499,
+      "text": "Tú eres medio cachacón en general. Y medio. Medio no. Y medio. Y medio. Y medio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 860.499,
+      "end": 864.819,
+      "text": "Yo dije, pero ven acá, si tú estás cobrando un billete, ¿por qué vas a poner un segundón?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 864.819,
+      "end": 870.139,
+      "text": "Y vas a ir a hablar mal de los procesos al club. Hay que poner la cara. Uno no puede",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 870.139,
+      "end": 875.819,
+      "text": "ser vergonzante. Este es un trabajo completamente legal, amparado por la Constitución y la ley y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 875.819,
+      "end": 880.419,
+      "text": "los tratados internacionales que hacen parte del bloque de constitucionalidad. Vamos a poner la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 880.419,
+      "end": 886.179,
+      "text": "cara y vamos a hacer la defensa también mediática porque el juez termina siendo influido por lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 886.179,
+      "end": 890.859,
+      "text": "dicen los medios. Y si tú no defiendes al cliente en el medio, el juez termina contaminado de todo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 890.859,
+      "end": 896.099,
+      "text": "lo que dijo el periodista y no de la versión del abogado o de la realidad procesal. Total.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 896.619,
+      "end": 901.059,
+      "text": "O por ejemplo pasaba, no, es que este proceso no lo coge nadie porque han matado dos abogados.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 901.059,
+      "end": 906.739,
+      "text": "Yo voy para esa, no como de nada. Tampoco fue tan difícil. Si tú me preguntas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 906.739,
+      "end": 913.219,
+      "text": "digo mucho trabajo, pero tampoco. Y ganar muchas veces. Sí, sí, pero tampoco es que haya sido tan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 913.219,
+      "end": 917.979,
+      "text": "complicado como tampoco ha sido tan complicado en la campaña. Yo me he divertido como tú no te",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 917.979,
+      "end": 924.059,
+      "text": "imaginas. El contacto con la gente me toca el corazón, me enriquece el espíritu y para mí ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 924.059,
+      "end": 931.619,
+      "text": "sido supremamente... Enriquecedor, podría ser la palabra. Enriquecedor, pero no voy a decir fácil",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 931.619,
+      "end": 936.459,
+      "text": "porque nada importante es fácil. Lo que te quiero decir es que ha sido cómodo. O sea, yo no me he",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 936.459,
+      "end": 943.179,
+      "text": "sentido forzado, ni uy qué cosa tan difícil, no. Yo he sentido que la vaina fluye y me encanta que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 943.179,
+      "end": 950.459,
+      "text": "haya sido así. Tus detractores te atacan por dos cosas. Por haber defendido a personas que en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 950.459,
+      "end": 957.179,
+      "text": "teoría estaban fuera de la ley y por haberte lucrado de esas personas. Eso es un poco lo único",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 957.179,
+      "end": 962.299,
+      "text": "que pueden decir. Imagínate, si lo que tienen para atacarme a mí es mi ejercicio profesional, no tienen",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 962.299,
+      "end": 969.299,
+      "text": "nada por una razón elemental, viejo Cami. Y es la siguiente. Primero, la acción punitiva del Estado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 969.299,
+      "end": 974.539,
+      "text": "sólo puede tener legalidad cuando se respeta el debido proceso, que es un derecho constitucional.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 975.099,
+      "end": 983.259,
+      "text": "Y para que haya debido proceso debe haber abogado. Dicho de otra forma, el proceso penal sin un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 983.259,
+      "end": 993.859,
+      "text": "abogado es un cuerpo sin vida, correcto. Es un jardín sin flores. Esta actividad, este oficio,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 993.859,
+      "end": 999.659,
+      "text": "esta profesión está amparada por la Constitución y la ley y por los tratados internacionales que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 999.659,
+      "end": 1006.859,
+      "text": "dicen que se trata de una actividad liberal y que bajo ninguna circunstancia el abogado puede ser",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1006.859,
+      "end": 1018.619,
+      "text": "confundido con su cliente. Yo, por más de 22 años de ejercicio profesional, no tuve ni una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1018.619,
+      "end": 1027.339,
+      "text": "sanción disciplinaria ni una sanción penal. Lo que significa que durante 22 años actué en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1027.379,
+      "end": 1034.979,
+      "text": "marco de la Constitución y la ley. Ahora bien, el abogado cuando asume un caso no está defendiendo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1034.979,
+      "end": 1041.979,
+      "text": "a un culpable, está defendiendo a un imputado, en el mejor de los casos, porque no es culpable hasta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1041.979,
+      "end": 1047.979,
+      "text": "que una sentencia judicial que esté en firme, contra la que ya no procedan recursos, así lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1047.979,
+      "end": 1053.219,
+      "text": "determine. Entonces, eso de que está defendiendo culpables está por verse, porque al momento en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1053.219,
+      "end": 1059.419,
+      "text": "que tú estás haciendo el juicio todavía no hay un fallo judicial. Voy más allá. Tú no solamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1059.419,
+      "end": 1064.859,
+      "text": "defiendes a una persona que puede resultar culpable, sino también al inocente. Por ejemplo, si la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1064.859,
+      "end": 1070.779,
+      "text": "persona es culpable, lo que hacía yo es que buscaba con una confesión, con una colaboración, una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1070.779,
+      "end": 1078.819,
+      "text": "sanción menor. Si la persona era inocente, iba hasta el final. Decía el maestro Carrara que todo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1078.819,
+      "end": 1086.379,
+      "text": "hombre honorable podrá pensar que nunca en su vida cometerá un delito. Ya esta parte es mía, pero hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1086.379,
+      "end": 1092.739,
+      "text": "de aquel tonto que piense que nunca en su vida será investigado. Las cárceles están llenas de inocentes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1092.739,
+      "end": 1102.899,
+      "text": "también, porque la justicia es tan humana como imperfecta. Y si tú te pones a ver, el abogado no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1102.899,
+      "end": 1111.299,
+      "text": "defiende el delito, el abogado defiende al ser humano. Ojo, son dos cosas completamente diferentes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1111.299,
+      "end": 1119.859,
+      "text": "Incluso, el abogado es un auxiliar de la justicia, porque sin el abogado no se puede procesar a nadie.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1119.859,
+      "end": 1130.659,
+      "text": "Lo que determina en realidad la fortaleza de una democracia es el respeto por el debido proceso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1130.659,
+      "end": 1139.259,
+      "text": "Cuando un país no respeta el debido proceso, estamos frente al totalitarismo, frente a una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1139.259,
+      "end": 1144.139,
+      "text": "dictadura. Como pasó en Venezuela, ahora están liberando a todos esos presos que no tuvieron",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1144.139,
+      "end": 1153.379,
+      "text": "un juicio justo. Y no tuvieron un juicio justo, entre otras cosas, porque no pudieron ser defendidos por un abogado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1154.259,
+      "end": 1162.419,
+      "text": "Entonces, el ejercicio del derecho es sagrado. Y yo lamento mucho que lo hayan utilizado como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1162.419,
+      "end": 1166.539,
+      "text": "caballito de batalla para atacarme, cuando yo siempre obré en el marco de la Constitución y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1166.539,
+      "end": 1171.339,
+      "text": "la ley. Y la prueba de ello es que no tengo ni una sanción penal, ni una sanción disciplinaria.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1171.339,
+      "end": 1178.379,
+      "text": "Y que además de eso, Camilo, hay una cosa fundamental y determinante, y es que hay un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1178.379,
+      "end": 1188.099,
+      "text": "desconocimiento total de la historia. Un par de ejemplos. Desde el logógrafo, que era el nombre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1188.099,
+      "end": 1194.739,
+      "text": "con el que se conocía al defensor en la antigua Grecia, hasta pasando por los grandes casos de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1194.739,
+      "end": 1203.979,
+      "text": "defensa y de retórica de Marco Tullio Cicerón en Roma, hasta llegar a Jorge Eliezer Gaitán en Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1204.939,
+      "end": 1211.619,
+      "text": "Jorge Eliezer Gaitán iba a ser presidente de Colombia y lo asesinaron llegando a su oficina",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1211.619,
+      "end": 1218.899,
+      "text": "ahí en Las Jimenes con 19, cuando se armó el Bogotazo. ¿Tú conoces el caso?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1221.859,
+      "end": 1228.059,
+      "text": "El del capitán, ¿no? Pero digo, claro, es que Gaitán, hermano Gaitán, imagínate que había un capitán",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1228.059,
+      "end": 1233.939,
+      "text": "del ejército en Manizales. Y un periodista creo que de La Patria escribió diciendo que ese capitán",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1233.939,
+      "end": 1240.979,
+      "text": "había maltratado a sus hombres insultándolos frente a unas señoras. Ese capitán fue donde el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1240.979,
+      "end": 1245.379,
+      "text": "periodista le dijo, usted tiene 24 horas para rectificar porque usted ha ofendido mi honor",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1245.379,
+      "end": 1253.219,
+      "text": "militar. El tipo no rectificó, el capitán volvió y mató al periodista. Y la defensa del doctor",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1253.219,
+      "end": 1259.059,
+      "text": "Jorge Eliezer Gaitán empezó allá en Manizales, trasladaron el proceso para Bogotá, duró cinco",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1259.099,
+      "end": 1266.699,
+      "text": "años y Gaitán argumentó que la ofensa del honor militar era una causal excluyente de responsabilidad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1266.699,
+      "end": 1274.379,
+      "text": "por tanto ese capitán debía ser declarado inocente. Y ese día lo declaran inocente con esa tesis que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1274.379,
+      "end": 1280.859,
+      "text": "se inventó el doctor Gaitán y llegando a su oficina lo asesinan. Ya tuvimos otro presidente, el único",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1280.859,
+      "end": 1286.499,
+      "text": "presidente penalista que hemos tenido en Colombia, el presidente Concha. ¿No sabías que era así? Averigüen,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1286.499,
+      "end": 1293.459,
+      "text": "tremendo presidente. John Adams, el segundo presidente de los Estados Unidos, después de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1293.459,
+      "end": 1301.379,
+      "text": "George Washington, fue el defensor de los marines británicos que asesinaron soldados estadounidenses",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1301.379,
+      "end": 1307.899,
+      "text": "y lo eligieron presidente porque sabían y entendían, en un país con una visión distinta, que una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1307.899,
+      "end": 1318.419,
+      "text": "cosa es el abogado y otra los clientes. Nelson Mandela ejerció el derecho penal, fue presidente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1318.419,
+      "end": 1329.899,
+      "text": "de Sudáfrica, fue el que enterró el apartheid y además de eso fue abogado litigante de Mahatma Gandhi.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1329.899,
+      "end": 1340.059,
+      "text": "O sea, creer que un abogado es igual a los clientes es un gran error, en positivo y en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1340.059,
+      "end": 1345.779,
+      "text": "negativo. Por ejemplo, a mí me critican porque defendía a gente cuestionada, pero nadie me",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1345.779,
+      "end": 1352.299,
+      "text": "reconoce que hice unas defensas que trajeron unos cambios importantes en la jurisprudencia en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1352.299,
+      "end": 1360.659,
+      "text": "Colombia como Rosa Elvira Selly, que produjo la ley Rosa Elvira Selly, que tipifica como delito",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1360.659,
+      "end": 1366.739,
+      "text": "autónomo el feminicidio y la ley Natalia Ponce de León. Antes del caso de Natalia Ponce de León,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1366.739,
+      "end": 1371.699,
+      "text": "un salvaje que desfiguraba a una mujer con ácido, se iba dos años a la cárcel por unas lesiones",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1371.699,
+      "end": 1378.939,
+      "text": "personales. A partir de Natalia, eso se volvió una tentativa de homicidio y luego un tipo penal",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1379.659,
+      "end": 1384.979,
+      "text": "independiente y se logró un cambio jurisprudencial maravilloso gracias a esas defensas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1384.979,
+      "end": 1389.259,
+      "text": "Si en el CIERRA es el derecho, ¿imputaran a Petro? ¿Lo defenderías?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1389.259,
+      "end": 1396.179,
+      "text": "No, porque ahí hay un problema, te voy a explicar cuál es. Hay un tema personal. Ahí sí que hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1396.179,
+      "end": 1404.179,
+      "text": "problema. El abogado puede defender a quien sea y cualquier persona que esté imputada por el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1404.219,
+      "end": 1410.979,
+      "text": "delito más atroz tiene derecho a un abogado, pero cuando hay una situación personal que de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1410.979,
+      "end": 1418.859,
+      "text": "alguna manera condiciona tu imparcialidad, el mismo código disciplinario ético del abogado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1418.859,
+      "end": 1428.019,
+      "text": "señala que en esos casos no debería asistirse a una persona, no debería tomarse el poder,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1428.059,
+      "end": 1435.299,
+      "text": "porque hay ya un tema personal. Es como el abogado, es como el médico. Probablemente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1435.299,
+      "end": 1442.899,
+      "text": "un médico que vaya a atender al marido de la exesposa, es decir, a quien le quitó a la mujer,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1442.899,
+      "end": 1449.659,
+      "text": "al mozo, no sea lo más ético, ¿me entiendes? Llamen a otro médico porque cómo voy a operar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1449.659,
+      "end": 1454.699,
+      "text": "yo a este tipo. Ahí sí es diferente. No porque Petro no tenga derecho a la defensa,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1454.699,
+      "end": 1460.939,
+      "text": "ni porque yo no tenga derecho a ejercer como abogado, es porque entre los dos hay un asunto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1460.939,
+      "end": 1467.419,
+      "text": "personal que afecta mi imparcialidad al momento de defender los derechos de él. Son dos vainas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1467.419,
+      "end": 1472.339,
+      "text": "diferentes. Vámonos al terreno personal. Me has hablado varias veces de tu familia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1470.558,
+      "end": 1476.238,
+      "text": "varias veces de tu familia, de tus hijos y de tu esposa, ¿qué tan importante es tu esposa, Néstor?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1476.238,
+      "end": 1478.718,
+      "text": "No, es lo más grande que me ha pasado a Ana Lucía.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1478.718,
+      "end": 1482.318,
+      "text": "¿Cómo convences a tu mujer, semejante belleza, de que sea tu esposa?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1482.318,
+      "end": 1494.718,
+      "text": "Ana Lucía es mi luz, mi faro, es la música en el silencio, es la tranquilidad y el sosiego en medio de la tormenta,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1494.718,
+      "end": 1503.358,
+      "text": "es un oasis en medio del desierto, Ana Lucía le dio sentido a todo, ¿y cómo la convenzo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1503.358,
+      "end": 1517.838,
+      "text": "Porque los hombres no tenemos que ser ni bonitos ni altos, los hombres tenemos que ser divertidos, inteligentes y caballerosos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1517.838,
+      "end": 1523.598,
+      "text": "y no hay mujer en el mundo que se pueda resistir a esa fórmula mágica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1523.678,
+      "end": 1528.158,
+      "text": "Yo le digo a mis hijos, no le pares, mi hijo Salvador me dijo, ¿por qué te dejas el pelo así, papi?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1528.158,
+      "end": 1537.358,
+      "text": "No, porque soy frentón, le dije, no le pares, tú lo que tienes que encontrar es concentrarte en ser divertido, inteligente y caballero,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1537.358,
+      "end": 1548.558,
+      "text": "siempre abre la puerta, siempre dile cosas lindas, nunca una mala palabra, nunca un maltrato y si te dan cantaleta, hasta el muerto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1549.038,
+      "end": 1555.598,
+      "text": "Ahí está la solución, no te enredes, la única guerra que se gana huyendo es la guerra contra las mujeres.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1555.598,
+      "end": 1565.358,
+      "text": "¿Tus hijos entienden esto en que estás, lo que se lo huelen o cómo ves ellos dentro de esta ecuación?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1565.358,
+      "end": 1574.078,
+      "text": "La que se mortificó un poco al principio fue Lucía, que es la mayor, tiene 14 años y medio, cuando yo anuncié pues iba a cumplir apenas 14,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1575.038,
+      "end": 1584.638,
+      "text": "y se mortificó mucho por la seguridad, con un poco más de conciencia, los otros que son varones son más relajados,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1584.638,
+      "end": 1593.198,
+      "text": "y la chiquitica Francesca pues está muy chiquita, pero ya entendió, está más tranquila y sabe que tomó las medidas del caso,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1593.918,
+      "end": 1603.598,
+      "text": "pero ellos están, yo creo que han pasado un poco de la expectativa y la preocupación a la ilusión,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1603.598,
+      "end": 1610.158,
+      "text": "porque ellos me conocen, como me conocen muy bien mi mujer, y mi mujer dice que si la gente supiera que tú todo lo que dices lo haces,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1610.158,
+      "end": 1616.878,
+      "text": "y que tú no prometes cosas que no puedas cumplir, y que las sacas adelante como sea, porque soy un tipo determinado,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1617.038,
+      "end": 1625.518,
+      "text": "o sea que ellos saben que si yo llego a la presidencia voy a cambiar este país de verdad, lo voy a transformar de verdad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1625.518,
+      "end": 1631.518,
+      "text": "¿Cómo explicarle a unos niños esto que estás tomando? Porque esto es un cambio de vida para ti,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1631.518,
+      "end": 1640.318,
+      "text": "tú te retiraste un poco de tu carrera, te dedicaste a cosas que te gustan, que manejabas tranquilamente…",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1640.318,
+      "end": 1641.918,
+      "text": "Y fuera del país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1641.918,
+      "end": 1645.038,
+      "text": "Y fuera del país, ¿cómo llevar esto a…?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1645.118,
+      "end": 1655.918,
+      "text": "No, porque al final del día, yo les expliqué y lo senté un día, y les dije que la virtud republicana más importante que hay es el patriotismo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1655.918,
+      "end": 1666.638,
+      "text": "eso es como cuando tú amas con locura a una mujer, a veces en el caso de Colombia uno pensaría que puede ser un amor tóxico,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1666.638,
+      "end": 1672.558,
+      "text": "porque a veces las vainas son frustrantes, porque hay mucho lío, mucho problema, pero tú no puedes dejar de amarla,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1673.358,
+      "end": 1681.358,
+      "text": "y lo que se conoce en el argot costeño como encoñe, que no puedes vivir sin una mujer, es estar encoñado,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1681.358,
+      "end": 1691.118,
+      "text": "equivale al patriotismo cuando de amar al país se trata, entonces ¿qué haces tú si no te puedes quitar a tu país de la cabeza,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1691.118,
+      "end": 1694.318,
+      "text": "no puedes sacarlo de tu corazón, de tus pensamientos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1694.718,
+      "end": 1702.158,
+      "text": "Y yo creo que inculcarle ese patriotismo a mis hijos, que ellos sean testigos de esta lucha,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1702.158,
+      "end": 1712.878,
+      "text": "no voy a hablar de sacrificios porque yo creo que esto es un deber moral, pero que ellos sean testigos de excepción de esa pelea por mi patria,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1712.878,
+      "end": 1720.238,
+      "text": "eso cuando ellos puedan dimensionarlo correctamente va a ser determinante para la vida de mis hijos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1720.238,
+      "end": 1725.038,
+      "text": "porque insisto, no hay virtud republicana más importante que el patriotismo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1725.038,
+      "end": 1736.478,
+      "text": "y uno de los hijos tiene que enseñarlos a dos vainas fundamentales, primero a que tengan autoestima, y segundo a que amen a su patria.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1736.478,
+      "end": 1740.478,
+      "text": "¿Es Colombia la patria de tus hijos? ¿Eso lo tienen claro?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1740.478,
+      "end": 1746.878,
+      "text": "Les gusta más que todo, es decir, mis hijos no nacieron en Colombia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1747.518,
+      "end": 1752.238,
+      "text": "pero te puedo decir que les gusta más Colombia que Estados Unidos e Italia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1752.238,
+      "end": 1760.398,
+      "text": "porque es que Colombia tiene una sabrosura y tiene una magia y un color y una música que no tiene ningún país en el mundo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1760.398,
+      "end": 1766.318,
+      "text": "con todos los problemas que tiene, imagínate si nosotros podemos cambiar las cosas de verdad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1766.318,
+      "end": 1774.478,
+      "text": "yo estoy seguro que podemos llevar a este país al sitial de grandeza que se merece, pero sobre todo a que sea una nación milagro,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1774.478,
+      "end": 1781.278,
+      "text": "tenemos todo para ser un país maravilloso, dos mares que nos abrazan, tres cordilleras, todos los accidentes geográficos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1781.278,
+      "end": 1791.918,
+      "text": "tenemos picos nevados, desiertos, las mejores playas, selva tropical, las fuentes hídricas más grandes e inagotables del mundo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1791.918,
+      "end": 1800.478,
+      "text": "y una gente berraca, camelladora, que quiere progresar, que quiere salir adelante,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1800.478,
+      "end": 1807.918,
+      "text": "eso bien manejado, bien administrado, puede llevarnos a ser un país, una nación milagro,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1807.918,
+      "end": 1813.598,
+      "text": "que sea orgullo para nosotros y que sea un referente para el mundo, por las cosas buenas, no por las malas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1813.598,
+      "end": 1821.358,
+      "text": "Estamos en una crisis importante en muchas cosas, en seguridad, en salud,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1822.238,
+      "end": 1833.038,
+      "text": "económicamente, aunque las cifras superficiales se ven bien, cuando tú entras al fondo, estamos en un momento muy peligroso,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1833.038,
+      "end": 1841.438,
+      "text": "el gobierno próximo va a tener muchos problemas. ¿Cómo vas a manejar esto en cuatro años, Juanjo, que además tú eres clarísimo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1841.438,
+      "end": 1845.038,
+      "text": "Yo me niego a pensar que a mí lo que Colombia es una causa perdida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1845.998,
+      "end": 1855.758,
+      "text": "Si nosotros decimos que esto está complicado y tal, no tiene sentido, pero yo como diría el maestro Pablo Picasso,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1855.758,
+      "end": 1867.518,
+      "text": "yo hago lo difícil porque lo fácil lo hacen los demás, y por eso estoy aquí, yo di el paso al frente porque yo sé que soy capaz de sacar el país adelante.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1867.598,
+      "end": 1877.598,
+      "text": "Dios me dio una gran virtud, algo de inteligencia y un poco de discernimiento para entender que tengo que rodearme de gente mejor que yo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1877.598,
+      "end": 1885.438,
+      "text": "y como yo no tengo complejos ni tengo inseguridades, pues yo voy a estar rodeado de puros grandes ligas, de pura leña gruesa, como dice Poncho Zuleta,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1885.438,
+      "end": 1894.478,
+      "text": "nada de salchipapa, nada, puras grandes ligas. Y la visión que tengo es muy clara, cuando tú llegas a una empresa que está jodida,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1894.638,
+      "end": 1902.478,
+      "text": "pues lo primero que tú tienes que hacer es recortarla. Si nosotros hacemos una reducción del Estado hasta del 40%,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1902.478,
+      "end": 1916.238,
+      "text": "hay más de 700 mil puestos de trabajo y contratistas que le sobran al Estado colombiano, amende las embajadas, ministerios, departamentos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1916.238,
+      "end": 1925.198,
+      "text": "una cantidad de vainas que le sobran al Estado colombiano. Entonces tú llegas, reducción del 40%, das seguridad física y seguridad jurídica,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1925.198,
+      "end": 1932.638,
+      "text": "retomando los territorios y automáticamente la confianza inversionista aparece y empieza la gente a aportar su billete.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1932.638,
+      "end": 1942.558,
+      "text": "Y si tú de manera simultánea empiezas a activar los rinclones más importantes de la economía, los motores para que el avión de Colombia despegue definitivamente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1942.558,
+      "end": 1951.918,
+      "text": "el primero de ellos, el primer motor, el sector minero energético y de hidrocarburos, hoy producimos 700 y pico mil barriles al día,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1951.918,
+      "end": 1961.118,
+      "text": "podemos llegar a un millón 300 con fracking y con respeto por la norma ambiental, como se hace en otros países sin lío de ninguna clase.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1961.118,
+      "end": 1967.358,
+      "text": "Segundo motor, la infraestructura y la construcción, esa vaina genera empleo como tú te imaginas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1968.158,
+      "end": 1978.718,
+      "text": "Tercer motor, el agro colombiano, ahí está el futuro, el presente, todo. La frontera agrícola de Colombia es el 14% de nuestra tierra y la gente muriéndose de hambre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1978.718,
+      "end": 1985.438,
+      "text": "¿Por qué explotamos solamente el 14%? Vamos a abrir esta vaina y atraer a multinacionales que inviertan aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1985.438,
+      "end": 1991.678,
+      "text": "Y el cuarto, el turismo. Tenemos un país precioso, hermano. Esta vaina es un sueño.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1991.678,
+      "end": 1996.958,
+      "text": "Y uno de mis más grandes sueños es poder llevar a mis hijos a todos esos lugares increíbles que tiene Colombia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1996.958,
+      "end": 2003.598,
+      "text": "que por seguridad no lo he podido hacer. Hasta yo mismo no he podido ir recientemente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2003.598,
+      "end": 2008.798,
+      "text": "Yo conozco todo mi país, pero hace muchos años no puedo ir a muchos sitios de Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2008.798,
+      "end": 2017.438,
+      "text": "Entonces, si tú recortas el Estado, si tú activas los principales motores, bajas los impuestos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2017.438,
+      "end": 2021.678,
+      "text": "y haces de la empresa más importante del país, que es el Estado colombiano,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2021.678,
+      "end": 2027.118,
+      "text": "una empresa pequeña que solucione los problemas de la gente y que le dé garantías a los empresarios,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2027.118,
+      "end": 2033.838,
+      "text": "porque el Estado no genera riqueza. El Estado genera condiciones para que nosotros, los particulares, los empresarios,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2033.838,
+      "end": 2039.198,
+      "text": "generemos riqueza. Y con el pago de los impuestos de esa riqueza es que se hace la inversión social.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2039.198,
+      "end": 2045.038,
+      "text": "Es un círculo virtuoso. Entonces, si hay determinación, si hay claridad, tú lo puedes lograr.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2045.038,
+      "end": 2050.638,
+      "text": "Ahora, ¿yo qué he dicho, Camilo? Yo he dicho, yo no quiero salir de Colombia en cuatro años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2050.638,
+      "end": 2054.798,
+      "text": "Yo soy un hijo de la provincia. Yo soy un hijo del Caribe.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2054.798,
+      "end": 2059.518,
+      "text": "A mí me parece que el centralismo le ha hecho muchísimo daño a Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2059.518,
+      "end": 2064.158,
+      "text": "Un alcalde de un pueblo dura tres años llorando para que le den una partida,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2064.158,
+      "end": 2067.918,
+      "text": "para ver si hace un puentecito o una carretera en su pueblo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2067.918,
+      "end": 2071.918,
+      "text": "y tiene que arrastrarse por todos los ministerios en Bogotá suplicando,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2071.918,
+      "end": 2076.558,
+      "text": "y cuando le van a entregar la platica, ya el río se llevó el trazado y la plata no alcanza.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2076.558,
+      "end": 2079.598,
+      "text": "Solo por darte un ejemplo. ¿Yo qué pretendo hacer?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2079.598,
+      "end": 2083.918,
+      "text": "Quiero descentralizar el gobierno y descentralizar el poder.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2083.918,
+      "end": 2087.998,
+      "text": "En mi gobierno, el Departamento Nacional de Planeación se va a llamar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2087.998,
+      "end": 2091.758,
+      "text": "Departamento Nacional de Planeación y Descentralización.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2091.758,
+      "end": 2095.038,
+      "text": "Y yo he dicho que no voy a salir en cuatro años de Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2095.038,
+      "end": 2100.398,
+      "text": "A mí no me interesa ser un líder intergaláctico. A mí no me interesa ser premio Nobel de la Paz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2100.398,
+      "end": 2105.838,
+      "text": "A mí no me interesa ser secretario general de la ONU ni de la OEA,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2105.838,
+      "end": 2110.958,
+      "text": "ni dar conferencias luego de que termine la presidencia. Esa vaina no es lo mío.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2110.958,
+      "end": 2116.638,
+      "text": "Definitivamente me resbala toda esa vaina. Entonces, como no quiero ser nada de esa vaina,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2116.638,
+      "end": 2123.198,
+      "text": "creo que debo dedicarme al país. Porque, ¿qué haces tú hablando en foros internacionales?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2123.198,
+      "end": 2129.918,
+      "text": "Y opinando sobre lo divino y lo humano, cuando tú tienes 20 millones de compatriotas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2129.918,
+      "end": 2133.438,
+      "text": "que se van a la cama con una mala comida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2133.438,
+      "end": 2139.438,
+      "text": "Por ejemplo, en barrios del sur de Bogotá y de Barranquilla, la gente cocina periódico.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2139.438,
+      "end": 2142.798,
+      "text": "Eso no tiene cómo salir bien. Eso no tiene cómo salir bien.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2142.798,
+      "end": 2147.278,
+      "text": "Entonces, irme afuera a hablar paja y a gastar plata que no hay,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2147.278,
+      "end": 2152.158,
+      "text": "equivale a querer arreglarle el problema al vecino con la mujer",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2152.158,
+      "end": 2155.598,
+      "text": "cuando tu mujer tiene tres meses que no te habla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2155.598,
+      "end": 2159.278,
+      "text": "Entonces, yo prefiero concentrarme en cada uno de los 32 departamentos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2159.278,
+      "end": 2163.598,
+      "text": "Una semana por departamento, con un puesto de mando unificado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2163.598,
+      "end": 2169.198,
+      "text": "El mando militar, el mando policial, los ministros, los funcionarios,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2169.198,
+      "end": 2173.918,
+      "text": "el gobernador y los alcaldes, con lista en mano.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2173.918,
+      "end": 2179.678,
+      "text": "Porque los 32 departamentos de la geografía nacional tienen dolores que les son comunes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2179.678,
+      "end": 2183.278,
+      "text": "La inseguridad, la destrucción del sistema de salud, la corrupción,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2183.278,
+      "end": 2186.798,
+      "text": "la falta de oportunidades de educación para los jóvenes, el hambre, la pobreza,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2186.798,
+      "end": 2189.918,
+      "text": "acueducto, alcantarillado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2189.918,
+      "end": 2193.358,
+      "text": "Pero cada departamento tiene sus propios dolores.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2193.358,
+      "end": 2198.878,
+      "text": "Los dolores del Huila y del Meta no son los mismos que de la Guajira.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2198.878,
+      "end": 2201.758,
+      "text": "Entonces, con lista en mano, vamos a sacar cuáles son los dolores.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2201.758,
+      "end": 2205.838,
+      "text": "Y yo le digo, mire, General Camilo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2205.838,
+      "end": 2207.838,
+      "text": "aquí...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2205.837,
+      "end": 2208.997,
+      "text": "Aquí, en el suroccidente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2209.077,
+      "end": 2211.837,
+      "text": "hay un bandido que se llama Iván Mordisco.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2211.917,
+      "end": 2213.997,
+      "text": "Usted tiene un mes para entregármelo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2214.077,
+      "end": 2216.717,
+      "text": "si no el que se va a usted.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2216.797,
+      "end": 2219.317,
+      "text": "Y todas las mañanas me da un reporte.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2219.397,
+      "end": 2222.637,
+      "text": "Porque cuando el Estado se decide, Camilo nunca pierde.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2222.717,
+      "end": 2228.277,
+      "text": "Cuando los bandidos no caen,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2228.357,
+      "end": 2234.077,
+      "text": "es porque el Estado, el gobierno, es cómplice de los bandidos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2234.117,
+      "end": 2235.917,
+      "text": "Cuando el Estado se decide, nunca pierde.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2235.997,
+      "end": 2238.157,
+      "text": "Nadie puede con la fuerza de un Estado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2238.237,
+      "end": 2240.717,
+      "text": "El tipo más malo que ha parido este país, Pablo Escobar Gaviria,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2240.797,
+      "end": 2242.437,
+      "text": "retó al Estado, el Estado se decidió",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2242.517,
+      "end": 2245.797,
+      "text": "y terminó en el techo de una casa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2245.877,
+      "end": 2248.037,
+      "text": "Listo para la foto, ¿de acuerdo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2248.117,
+      "end": 2253.477,
+      "text": "Entonces, señor general, me entrega a Iván Mordisco.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2253.557,
+      "end": 2257.597,
+      "text": "Señor comandante de la policía, no quiero más extorsiones,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2257.677,
+      "end": 2259.757,
+      "text": "no quiero más asesinatos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2259.837,
+      "end": 2262.397,
+      "text": "si no se va a usted y haga lo que tenga que hacer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2262.437,
+      "end": 2263.557,
+      "text": "Y así con cada ministro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2263.637,
+      "end": 2265.597,
+      "text": "¿Qué pasó con el acueducto aquí de Rivacha?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2265.677,
+      "end": 2270.157,
+      "text": "Hermanito, viabilízame esa vaina, ve a ver cómo buscamos la plata,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2270.237,
+      "end": 2272.277,
+      "text": "si no buscamos un inversionista extranjero,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2272.357,
+      "end": 2274.477,
+      "text": "pero tienes dos meses para resolverme esa vaina,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2274.557,
+      "end": 2275.757,
+      "text": "si no te vas también.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2275.837,
+      "end": 2278.037,
+      "text": "¿Te gusta eso, concesionar cosas?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2278.117,
+      "end": 2281.197,
+      "text": "Claro, y ¿cómo haces cuando el Estado no puede manejarlo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2281.277,
+      "end": 2282.837,
+      "text": "¿Cómo le resuelves a la gente?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2282.917,
+      "end": 2284.277,
+      "text": "¿O tú crees que a la viejita de Rivacha,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2284.357,
+      "end": 2285.717,
+      "text": "que se le inundó la casa,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2285.797,
+      "end": 2288.437,
+      "text": "o al señor en el barrio La Coquera, en Montería,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2288.517,
+      "end": 2290.917,
+      "text": "que se le inundó la casa por el invierno,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2290.997,
+      "end": 2293.917,
+      "text": "está pensando que si eso es privado o es público,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2293.997,
+      "end": 2296.077,
+      "text": "o que si el gobierno es de izquierda o de derecha?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2296.157,
+      "end": 2298.757,
+      "text": "No, a la gente le importa un carajo esa vaina.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2298.837,
+      "end": 2300.917,
+      "text": "Lo realmente importante, trascendental,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2300.997,
+      "end": 2302.717,
+      "text": "sustantivo y determinante,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2302.797,
+      "end": 2304.797,
+      "text": "es resolverle los problemas a la gente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2304.877,
+      "end": 2308.037,
+      "text": "y eso no se hace sino desde las regiones, con lista en mano,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2308.117,
+      "end": 2310.197,
+      "text": "y votando al funcionario que no dé resultado,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2310.277,
+      "end": 2312.117,
+      "text": "como hacemos en la empresa privada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2312.197,
+      "end": 2313.357,
+      "text": "Totalmente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2313.437,
+      "end": 2315.597,
+      "text": "Abelardo, tú eres un tipo inteligente y hábil,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2315.677,
+      "end": 2316.957,
+      "text": "eso es indiscutible.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2317.037,
+      "end": 2321.637,
+      "text": "¿No estás dando papaya, no participando en alguna consulta?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2321.717,
+      "end": 2324.477,
+      "text": "¿Pero cómo voy a participar yo en una consulta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2324.557,
+      "end": 2327.717,
+      "text": "cuando nadie de los que están en la consulta me quiere ahí?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2327.797,
+      "end": 2331.037,
+      "text": "Digo, ¿tú has ido a fiestas a las que no te han invitado?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2331.117,
+      "end": 2332.117,
+      "text": "No, te pregunto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2332.197,
+      "end": 2333.477,
+      "text": "No, a mí me parece que tienes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2333.557,
+      "end": 2336.597,
+      "text": "pero yo veo la izquierda armando una consulta armada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2336.677,
+      "end": 2339.877,
+      "text": "Sí, pero son dos circunstancias, Camilo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2339.957,
+      "end": 2342.077,
+      "text": "Primero, yo recogí sin un peso",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2342.157,
+      "end": 2343.797,
+      "text": "y sin la ayuda de ningún político,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2343.837,
+      "end": 2345.717,
+      "text": "sino con puro fervor popular,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2345.797,
+      "end": 2348.117,
+      "text": "más de 5.200.000 firmas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2348.197,
+      "end": 2350.797,
+      "text": "Yo tenía que honrar ese mandato popular",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2350.877,
+      "end": 2354.117,
+      "text": "que firmó para que yo fuese independiente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2354.197,
+      "end": 2356.557,
+      "text": "porque yo hice la alianza más importante",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2356.637,
+      "end": 2358.157,
+      "text": "con quien debía ser la que es con la gente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2358.237,
+      "end": 2359.637,
+      "text": "con el pueblo colombiano.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2359.717,
+      "end": 2361.197,
+      "text": "Por eso soy el outsider.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2361.277,
+      "end": 2362.917,
+      "text": "Pero, además de eso,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2362.997,
+      "end": 2366.397,
+      "text": "los miembros de esa consulta no me querían ahí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2366.477,
+      "end": 2368.637,
+      "text": "No había cómo entrar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2368.717,
+      "end": 2370.837,
+      "text": "Que si la voy a votar,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2370.917,
+      "end": 2372.837,
+      "text": "¿por qué la voy a votar si no estoy ahí?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2372.877,
+      "end": 2375.357,
+      "text": "La consulta mía es la lista del Tigre,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2375.437,
+      "end": 2377.477,
+      "text": "del Congreso de Salvación Nacional.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2377.557,
+      "end": 2380.837,
+      "text": "La consulta mía es la lista de FICO al Congreso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2380.917,
+      "end": 2382.357,
+      "text": "La consulta mía es la primera vuelta,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2382.437,
+      "end": 2383.477,
+      "text": "para ganar en primera vuelta,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2383.557,
+      "end": 2385.357,
+      "text": "para que Colombia gane.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2385.437,
+      "end": 2387.517,
+      "text": "Este año Colombia gana y nos podamos ver",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2387.597,
+      "end": 2390.437,
+      "text": "el mundial en junio, sin segunda vuelta, tranquilitos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2390.517,
+      "end": 2391.517,
+      "text": "Sería maravilloso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2391.597,
+      "end": 2393.957,
+      "text": "¿Cómo voy a ir a una fiesta que no me invitaron?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2394.037,
+      "end": 2397.597,
+      "text": "¿Y cómo voy a votar por una consulta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2397.677,
+      "end": 2399.677,
+      "text": "en la que no me invitaron?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2399.757,
+      "end": 2402.437,
+      "text": "Eso no tiene sentido.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2402.557,
+      "end": 2403.757,
+      "text": "Tengo que ser coherente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2403.837,
+      "end": 2405.637,
+      "text": "¿No sientes que le estás dando papaya a los otros candidatos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2405.717,
+      "end": 2407.597,
+      "text": "En lo absoluto, en lo absoluto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2407.677,
+      "end": 2409.717,
+      "text": "Que hagan lo suyo, que cada quien venda su panela.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2409.797,
+      "end": 2411.477,
+      "text": "Yo veo cómo vendo la mía.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2411.557,
+      "end": 2414.077,
+      "text": "Es que, mira, yo soy tan demócrata que creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2414.157,
+      "end": 2417.077,
+      "text": "la democracia es como un mercado abierto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2417.157,
+      "end": 2420.597,
+      "text": "Cada quien que saque su producto y que la gente decida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2420.677,
+      "end": 2422.517,
+      "text": "Lo que no puede ser es que a uno le guste la democracia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2422.597,
+      "end": 2424.437,
+      "text": "cuando le compran el producto a uno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2424.517,
+      "end": 2426.477,
+      "text": "y no le guste cuando compren el del vecino.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2426.557,
+      "end": 2429.717,
+      "text": "Esa vaina me parece completamente antidemocrática.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2429.757,
+      "end": 2433.037,
+      "text": "Como antidemocrática es señalarme a mí",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2433.117,
+      "end": 2434.797,
+      "text": "por haber sido abogado defensor.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2434.877,
+      "end": 2437.477,
+      "text": "O sea, si una persona se dice demócrata",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2437.557,
+      "end": 2441.077,
+      "text": "y me señala a mí por haber sido abogado penalista y defensor,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2441.157,
+      "end": 2444.477,
+      "text": "esa persona no es tan demócrata como dice que lo es.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2444.557,
+      "end": 2447.397,
+      "text": "Hay otro tema que últimamente ha salido que te dan,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2447.477,
+      "end": 2449.437,
+      "text": "porque no hay mucho más por donde darte,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2449.517,
+      "end": 2454.317,
+      "text": "y es que este ahora se las da de religioso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2454.397,
+      "end": 2456.637,
+      "text": "¿Por qué esa afirmación? ¿Cómo eso se da?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2456.757,
+      "end": 2459.797,
+      "text": "A mí es el único tipo que le han negado la conversión.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2459.877,
+      "end": 2461.757,
+      "text": "Es que yo no lo he ocultado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2461.837,
+      "end": 2466.037,
+      "text": "O sea, yo fui ateo hasta mis 42 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2466.117,
+      "end": 2468.797,
+      "text": "Tengo 47, hasta hace cinco años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2468.877,
+      "end": 2475.757,
+      "text": "Y por un evento familiar de la muerte de una persona muy querida,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2475.837,
+      "end": 2478.837,
+      "text": "tuve un proceso de conversión hace más de cinco años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2478.917,
+      "end": 2481.157,
+      "text": "A mí es el único tipo que le han negado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2481.197,
+      "end": 2489.517,
+      "text": "Ni siquiera a los santos y cristianos famosos de la Biblia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2489.597,
+      "end": 2493.637,
+      "text": "que, antes de ser creyentes, asesinaban cristianos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2493.717,
+      "end": 2498.077,
+      "text": "Ni siquiera a ellos los censuraron tanto como a mí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2498.157,
+      "end": 2502.837,
+      "text": "Y yo no tuve un proceso de conversión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2502.917,
+      "end": 2505.477,
+      "text": "porque estuviese perdido en las drogas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2505.557,
+      "end": 2507.037,
+      "text": "¿Por qué no nos ahondas un poquito?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2507.117,
+      "end": 2509.517,
+      "text": "O porque estuviese perdido en el alcohol,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2509.557,
+      "end": 2514.237,
+      "text": "o porque fuera un alma perdida en la oscuridad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2514.317,
+      "end": 2516.837,
+      "text": "No, yo he sido un tipo familiar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2516.917,
+      "end": 2519.157,
+      "text": "Nunca en mi vida he probado una droga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2519.237,
+      "end": 2522.357,
+      "text": "Lo más fuerte que he probado es Dolex Forte 500 miligramos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2522.437,
+      "end": 2524.477,
+      "text": "o Advil, una vaina de esas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2524.557,
+      "end": 2528.317,
+      "text": "Mi mujer, en 18 años, nunca me ha visto borracho.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2530.037,
+      "end": 2534.517,
+      "text": "O sea, yo no llegué a la religión porque estaba huyendo de nada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2534.597,
+      "end": 2537.557,
+      "text": "Yo llegué a la religión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2537.637,
+      "end": 2541.277,
+      "text": "porque Dios decidió que ese era el momento.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2541.357,
+      "end": 2544.117,
+      "text": "Y a partir de un evento familiar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2544.197,
+      "end": 2547.237,
+      "text": "en donde muere la hermana menor de mi madre, Beatriz,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2547.317,
+      "end": 2548.477,
+      "text": "que era como mi hermana,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2548.557,
+      "end": 2551.917,
+      "text": "porque mi abuela tuvo a Beatriz a los 41 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2551.997,
+      "end": 2555.637,
+      "text": "Beatriz nace cuando mi madre tenía 22 años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2555.717,
+      "end": 2558.277,
+      "text": "Entonces, era como mi hermana.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2558.357,
+      "end": 2560.437,
+      "text": "Nos criamos juntos, vivimos juntos en Bogotá",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2560.517,
+      "end": 2563.197,
+      "text": "cuando estudiábamos en la Universidad de Ciudad Herboleda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2563.277,
+      "end": 2565.277,
+      "text": "Ella administración y yo derecho.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2565.357,
+      "end": 2568.877,
+      "text": "Ella conoció a su marido, que es mi gran amigo, Camilo Noguera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2568.957,
+      "end": 2572.117,
+      "text": "Es mi hermano, porque Camilo era mi llave y estudiaba conmigo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2572.197,
+      "end": 2575.277,
+      "text": "Como Beatriz y yo vivíamos juntos, se conocieron ahí y se casaron.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2575.357,
+      "end": 2578.757,
+      "text": "Los tres hijos de Beatriz, que son mis primos, me dicen tío,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2578.837,
+      "end": 2580.917,
+      "text": "porque Beatriz era más que una hermana para mí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2580.997,
+      "end": 2583.997,
+      "text": "Y Beatriz se muere en pandemia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2584.077,
+      "end": 2586.757,
+      "text": "Y Beatriz era una mujer muy devota",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2586.837,
+      "end": 2590.117,
+      "text": "y siempre vivía preocupada por mi ateísmo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2590.197,
+      "end": 2592.197,
+      "text": "Y yo le decía, no te preocupes, que si Dios existe,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2592.277,
+      "end": 2593.917,
+      "text": "yo estoy al lado de Él, porque soy buen marido,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2593.997,
+      "end": 2596.277,
+      "text": "buen esposo, buen jefe, buen hijo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2596.357,
+      "end": 2599.957,
+      "text": "No pasa nada, pero tú tienes que acercarte a Él.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2600.037,
+      "end": 2603.157,
+      "text": "Y cuando Beatriz muere,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2603.237,
+      "end": 2606.077,
+      "text": "es la primera vez en la vida que tengo una tristeza tan profunda",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2606.157,
+      "end": 2607.157,
+      "text": "que creo que era una depresión,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2607.237,
+      "end": 2609.877,
+      "text": "porque yo nunca he sido tipo depresión.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2609.957,
+      "end": 2610.957,
+      "text": "Yo no sé lo que es esa vaina,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2611.037,
+      "end": 2615.397,
+      "text": "yo soy un tipo que vive toda la vida con esperanza, con bacanería,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2615.477,
+      "end": 2616.757,
+      "text": "como buen Caribe.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2616.837,
+      "end": 2621.357,
+      "text": "Soy cero negativo, no me gusta que la gente se queje delante de mí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2621.437,
+      "end": 2625.397,
+      "text": "Detesto que la gente se queje, porque además soy estoico.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2625.477,
+      "end": 2628.397,
+      "text": "Esa es la corriente filosófica que siempre he practicado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2628.477,
+      "end": 2630.997,
+      "text": "Yo no me dejo alterar por lo que pasa afuera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2631.077,
+      "end": 2633.597,
+      "text": "Yo controlo mis emociones frente a lo que pasa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2633.677,
+      "end": 2639.117,
+      "text": "Y estoy concentrado y no me dejo sacar nunca de ahí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2639.197,
+      "end": 2640.597,
+      "text": "Y esa tristeza tan grande que me dio,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2640.677,
+      "end": 2641.677,
+      "text": "yo le dije a mi mujer,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2641.757,
+      "end": 2645.957,
+      "text": "qué cosa tan horrible la tristeza de un hombre feliz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2646.037,
+      "end": 2648.357,
+      "text": "Fue lo que yo alcancé a decirle a mi mujer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2648.437,
+      "end": 2650.997,
+      "text": "Y me dijeron en la misa, habla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2651.037,
+      "end": 2653.237,
+      "text": "Tú eres el que mejor habla de la familia, no tengo nada que decir.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2653.317,
+      "end": 2656.957,
+      "text": "Yo estaba profundamente triste.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2657.037,
+      "end": 2662.117,
+      "text": "Entre otras vainas, porque hacía unos meses",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2662.197,
+      "end": 2666.437,
+      "text": "mi padre había caído también por el COVID.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2666.517,
+      "end": 2669.637,
+      "text": "Y yo llegué a Montería.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2669.717,
+      "end": 2672.917,
+      "text": "Esto es que mi papá duró como 18 días, 12, 15 días,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2672.997,
+      "end": 2674.437,
+      "text": "mamando gallo en la casa con el oxígeno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2674.517,
+      "end": 2676.397,
+      "text": "y haciendo videos porque él se las tira de influencer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2676.517,
+      "end": 2678.557,
+      "text": "Y de hecho lo es.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2678.637,
+      "end": 2680.957,
+      "text": "Un poco rupestre y rústico, pero lo es.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2681.037,
+      "end": 2682.077,
+      "text": "Que son los de verdad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2682.157,
+      "end": 2685.157,
+      "text": "Sí, sí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2685.237,
+      "end": 2690.597,
+      "text": "Y me llamó una tarde y me dijo, me van a intubar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2690.677,
+      "end": 2693.517,
+      "text": "A mí me daría confianza que tú estuvieses aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2693.597,
+      "end": 2699.637,
+      "text": "Le dije, papi, estoy mañana a primera hora en Montería.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2699.717,
+      "end": 2703.117,
+      "text": "Yo estaba montado en un caballo un domingo en Miami.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2703.197,
+      "end": 2704.957,
+      "text": "Seguida hice lo que había que hacer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2704.957,
+      "end": 2709.917,
+      "text": "Y a las siete de la mañana estaba montado en el avión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2709.997,
+      "end": 2711.437,
+      "text": "y aterricé directamente en Montería",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2711.517,
+      "end": 2714.077,
+      "text": "con un permiso especial que solicité.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2714.157,
+      "end": 2715.597,
+      "text": "Y de ahí me bajé y llegué a la clínica",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2715.677,
+      "end": 2717.357,
+      "text": "y mi madre se estaba dando contra las paredes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2717.437,
+      "end": 2718.957,
+      "text": "mis hermanos llorando.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2719.037,
+      "end": 2722.677,
+      "text": "Y les dije, me hacen el favor, se retiran de aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2722.757,
+      "end": 2724.637,
+      "text": "Es que acabo de ver a mi papá, me dijo mi hermano.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2724.717,
+      "end": 2726.717,
+      "text": "¿Y tú para qué coño viste a mi papá?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2726.797,
+      "end": 2728.957,
+      "text": "Si tú ni eres médico y él no sabe que lo estás viendo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2729.037,
+      "end": 2730.917,
+      "text": "Y te pones así porque lo acabas de ver.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2730.997,
+      "end": 2734.317,
+      "text": "Claro, tú ver a tu padre boca abajo como un ratón con un tubo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2734.637,
+      "end": 2736.837,
+      "text": "Yo nunca vi a mi papá, ni lo quise ver,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2736.917,
+      "end": 2738.997,
+      "text": "hasta que salió de la crisis.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2739.077,
+      "end": 2743.277,
+      "text": "Le dije a mis hermanos, ¿se salen? ¿A mi mamá se salen?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2743.357,
+      "end": 2744.597,
+      "text": "Voy a hablar con los médicos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2744.677,
+      "end": 2746.597,
+      "text": "¿Cuál es la situación? No, ¿qué tal?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2746.677,
+      "end": 2748.477,
+      "text": "Hay una hermana que se llamaba El Emo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2748.557,
+      "end": 2750.317,
+      "text": "una cosa así que era un aparato que te revivía en casa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2750.397,
+      "end": 2751.317,
+      "text": "Yo les pregunté lo primero.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2751.397,
+      "end": 2753.917,
+      "text": "¿Ese aparato lo tienen aquí en Montería? No.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2753.997,
+      "end": 2755.797,
+      "text": "Entonces preparen a mi papá que me lo llevo para Barranquilla",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2755.877,
+      "end": 2758.197,
+      "text": "porque en Barranquilla sí lo hay en la Puerta Azul.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2758.277,
+      "end": 2759.797,
+      "text": "¿Qué posibilidades tiene mi papá de morir",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2759.877,
+      "end": 2761.197,
+      "text": "en un transporte de ambulancia?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2761.237,
+      "end": 2764.277,
+      "text": "No, tienes una ventana de diez horas para moverlo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2764.357,
+      "end": 2765.637,
+      "text": "hasta que la cosa se ponga crítica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2765.717,
+      "end": 2768.237,
+      "text": "Prepárenlo, está seguro, yo respondo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2768.317,
+      "end": 2771.477,
+      "text": "Traigan los documentos, yo firmo, con esta actitud y con esta cara.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2771.557,
+      "end": 2774.477,
+      "text": "Tráiganme ya los médicos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2774.557,
+      "end": 2777.717,
+      "text": "Eso sí, uno de ustedes se va en el avión de ambulancia con mi padre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2777.797,
+      "end": 2779.877,
+      "text": "porque necesito que alguien que lo conozca.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2779.957,
+      "end": 2782.157,
+      "text": "No un médico ahí que mi papá hace un número",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2782.237,
+      "end": 2785.237,
+      "text": "y que se entube en el aire y lo deje morir.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2785.317,
+      "end": 2787.637,
+      "text": "No, ni pal puta, se monta uno de ustedes ahí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2787.717,
+      "end": 2790.837,
+      "text": "Bueno, los médicos, vamos para adelante.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2790.877,
+      "end": 2792.357,
+      "text": "Prepárenlo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2792.437,
+      "end": 2794.477,
+      "text": "No había avión de ambulancia en Colombia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2794.557,
+      "end": 2795.997,
+      "text": "Mi gente encontró un avión de ambulancia en Ecuador,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2796.077,
+      "end": 2798.317,
+      "text": "yo no sé a dónde lo trajimos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2798.397,
+      "end": 2801.277,
+      "text": "Ahí yo tomé el vuelo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2803.157,
+      "end": 2805.877,
+      "text": "Sí, él tenía que ir en su avión,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2805.957,
+      "end": 2808.877,
+      "text": "yo cogí el mío y me vine con mi mujer y un grupo de amigos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2808.957,
+      "end": 2811.357,
+      "text": "y aterrizamos primero aquí en Barranquilla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2811.437,
+      "end": 2813.597,
+      "text": "Y estuve coordinando todo a la llegada de mi padre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2813.677,
+      "end": 2817.117,
+      "text": "Lo movieron en ambulancia, se estabilizó un poquito.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2817.197,
+      "end": 2820.597,
+      "text": "Eso sí, me metí como cuatro rones mientras venía viajando",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2820.597,
+      "end": 2822.877,
+      "text": "porque era mi responsabilidad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2822.957,
+      "end": 2826.557,
+      "text": "Y eso lo asumí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2826.637,
+      "end": 2829.877,
+      "text": "Un líder tiene que tomar decisiones así se equivoque.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2829.957,
+      "end": 2833.517,
+      "text": "Lo que no puede hacer un verdadero líder es dudar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2833.597,
+      "end": 2836.277,
+      "text": "y procrastinar y dejar las cosas para mañana.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2836.357,
+      "end": 2839.517,
+      "text": "Hay que tomar decisiones así te equivoques.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2839.597,
+      "end": 2842.237,
+      "text": "Ahora bien, nadie se equivoca cuando hace lo correcto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2842.317,
+      "end": 2844.277,
+      "text": "Y eso es lo que trato siempre de hacer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2844.357,
+      "end": 2848.237,
+      "text": "Entonces, mi padre viene y lo internamos en La Porta Azul.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2848.597,
+      "end": 2851.917,
+      "text": "Todas las mañanas mi gente iba",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2851.997,
+      "end": 2854.237,
+      "text": "y le llevaba desayuno a todo ese piso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2854.317,
+      "end": 2855.277,
+      "text": "Yo les decía, más en el favor,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2855.357,
+      "end": 2859.197,
+      "text": "le compran el mejor desayuno a esa gente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2859.277,
+      "end": 2862.597,
+      "text": "que le pongan música a mi padre, Turandot.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2862.677,
+      "end": 2866.517,
+      "text": "Al alba vincheró, al amanecer voy a vencer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2866.597,
+      "end": 2868.997,
+      "text": "Pónganle música, pónganle Turandot",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2869.077,
+      "end": 2871.037,
+      "text": "y además de eso comida para todo el mundo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2871.117,
+      "end": 2872.637,
+      "text": "porque la gente se muere por falta de atención.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2872.717,
+      "end": 2875.717,
+      "text": "Claro, la clínica estaba...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2875.717,
+      "end": 2878.597,
+      "text": "Llamé, armé un comité médico, metí a un médico de afuera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2878.677,
+      "end": 2882.837,
+      "text": "Toda la clínica, hay pilas, que es el papá de la espriella.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2882.917,
+      "end": 2884.917,
+      "text": "Entonces, todo el mundo encima.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2884.997,
+      "end": 2887.397,
+      "text": "Y yo entregué teléfono a mi asistente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2887.477,
+      "end": 2888.797,
+      "text": "suspendí cualquier reunión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2888.877,
+      "end": 2895.117,
+      "text": "y establecí un cuarto de crisis, de guerra, en mi oficina",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2895.197,
+      "end": 2898.157,
+      "text": "con un tablero en donde un amigo mío estadístico,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2898.237,
+      "end": 2903.877,
+      "text": "desde Bogotá, iba haciendo la evolución de mi padre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2903.917,
+      "end": 2906.637,
+      "text": "Y en las mañanas iba todos los días con mi mujer,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2906.717,
+      "end": 2909.037,
+      "text": "que fue la que me acompañó.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2909.117,
+      "end": 2912.597,
+      "text": "A todas estas, mi mamá conmigo, gritaba, lloraba.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2912.677,
+      "end": 2914.117,
+      "text": "Yo le hacía señas a una tía mía",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2914.197,
+      "end": 2919.237,
+      "text": "y la tía mía le echaba algún brebaje a mi mamá y la tuve dos pavos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2919.317,
+      "end": 2921.437,
+      "text": "Claro, porque mi mamá estaba histérica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2921.517,
+      "end": 2924.397,
+      "text": "Y entonces, de pronto, estábamos almorzando y gritaba,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2924.477,
+      "end": 2926.117,
+      "text": "seaba contra las paredes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2926.197,
+      "end": 2928.637,
+      "text": "50 años de matrimonio, toda la vida juntos, estaba desesperado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2928.717,
+      "end": 2930.237,
+      "text": "Entonces, yo le decía, esos gritos no,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2930.317,
+      "end": 2932.197,
+      "text": "porque yo no puedo con esa gente, tengo que estar concentrado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2932.277,
+      "end": 2933.837,
+      "text": "A mí no me altera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2933.917,
+      "end": 2937.037,
+      "text": "Y entonces, todas las mañanas me iba con mi esposa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2937.117,
+      "end": 2939.317,
+      "text": "a hablar con los médicos ahí abajo de una cafetería en la Puerta Azul,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2939.397,
+      "end": 2942.357,
+      "text": "como mi papá y este otro médico, perfecto, todas las mañanas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2942.437,
+      "end": 2943.437,
+      "text": "Me dediqué a eso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2941.116,
+      "end": 2952.356,
+      "text": "todas las mañanas, me dediqué a eso. Al día 12, extubaron a mi papá, uff, quedó destruido 15, 20",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2952.356,
+      "end": 2958.356,
+      "text": "kilos menos, no conocía a nadie, vuelto nada, me lo llevé a Puerto Colombia para que estuviese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2958.356,
+      "end": 2962.916,
+      "text": "frente al mar, cerca de la clínica, con un chef especial para recuperarlo, bueno me concentré en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2962.916,
+      "end": 2976.356,
+      "text": "esa vaina y salió adelante. Cuando Beatriz cae, yo no me meto porque, ¿me entiendes? Y hoy lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2976.356,
+      "end": 2982.036,
+      "text": "entiendo, pero al principio me sentía muy culpable por eso. ¿O sea crees que...? No, no, porque fue la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2982.036,
+      "end": 2986.556,
+      "text": "decisión de Dios, hoy ya lo entiendo. En ese momento me sentí culpable porque yo dije si hubiese hecho",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2986.556,
+      "end": 2992.716,
+      "text": "lo mismo con ella que hice con mi padre, pero yo no me podía meter así, ¿me entiendes? O sea, por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2992.716,
+      "end": 2999.316,
+      "text": "respeto, entonces, pero, claro, Beatriz muere y me da muy duro y dije, coño, ¿por qué no hice lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2999.316,
+      "end": 3004.116,
+      "text": "mismo con ella? A mí nunca se me pasó por la... digo, era más fácil que se muriese mi padre, que era",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3004.116,
+      "end": 3009.836,
+      "text": "un señor mayor, a una mujer llena de vida. La muerte y el desorden es muy difícil. Una cosa muy jodida, o sea,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3011.996,
+      "end": 3015.916,
+      "text": "y yo te quiero decir una cosa con el corazón en la mano y de pronto esto suena extraño, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3018.396,
+      "end": 3021.996,
+      "text": "con todo lo que quiera mi padre, a mí de pronto me hubiese dolido menos la muerte de mi padre que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3021.996,
+      "end": 3030.396,
+      "text": "la de Beatriz, porque es que la de Beatriz fue una muerte... En desorden, es que... A destiempo, ¿entiendes? O sea, dejó",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3030.396,
+      "end": 3036.636,
+      "text": "tres niños, un marido, el más chiquito, Emiliano, de seis añitos, una tragedia, ya mi padre había",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3036.636,
+      "end": 3043.356,
+      "text": "vivido, entonces yo me cuestioné tantas cosas y cuando voy a la misa del entierro de Beatriz,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3043.356,
+      "end": 3049.436,
+      "text": "estaban hablando dos sacerdotes amigos de ella y yo empiezo a escuchar el evangelio y yo siento una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3049.436,
+      "end": 3062.436,
+      "text": "paz y una tranquilidad y yo dije, ya, que vaina es esta. Y me fui callado y tal, y me metí en una maca y empecé a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3062.436,
+      "end": 3067.596,
+      "text": "reflexionar y tratando de buscarle una explicación racional, porque entre otras cosas yo no era",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3067.596,
+      "end": 3072.396,
+      "text": "ateo por llevar la contraria ni por parecer diferente, era simple y sencillamente por una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3072.396,
+      "end": 3076.796,
+      "text": "estructura mental que no me permitía creer en nada que la razón no pudiese explicar. Es más,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3076.796,
+      "end": 3080.796,
+      "text": "yo siempre admiré a la gente que podía creer y le decía, no jodas, qué chévere que tú puedes porque ha de ser más fácil.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3080.796,
+      "end": 3087.436,
+      "text": "Mis hijos están bautizados, yo me casé con mi mujer dos veces por la iglesia, nunca traté de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3087.436,
+      "end": 3092.716,
+      "text": "imponerle mi pensamiento a nadie, siempre respeté la creencia de los demás. Lo mío era una vaina",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3092.716,
+      "end": 3100.116,
+      "text": "racionalista pura y entonces me pongo a estudiar la biblia en las noches callado y me pongo a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3100.116,
+      "end": 3105.396,
+      "text": "reflexionar, tratando de buscar una razón y dije yo, no jodas, ¿será que la única manera de estar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3105.436,
+      "end": 3109.276,
+      "text": "conectado con Beatriz a través de la espiritualidad? Y empiezo a leer la biblia y empiezo a leer la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3109.276,
+      "end": 3118.596,
+      "text": "biblia y la biblia me enseña que la inteligencia viene del hombre pero la sabiduría viene de Dios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3118.596,
+      "end": 3123.396,
+      "text": "y yo he tratado toda la vida, como dice el maestro Seneca, de ser un aprendiz de sabio",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3124.596,
+      "end": 3131.316,
+      "text": "y empiezo a meterme en la biblia y a leerla y empiezo a sentir esa conexión con Beatriz",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3131.316,
+      "end": 3143.956,
+      "text": "y Camilo y sus hijos que son mis sobrinos, que en realidad son mis primos, les digo vénganse un mes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3143.956,
+      "end": 3150.556,
+      "text": "conmigo a Miami, como a los 15, 20 años de la muerte de Beatriz se fueron conmigo un mes allá y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3150.556,
+      "end": 3158.076,
+      "text": "yo venía revisando la biblia, organizando todo y tal y llamé a Nicolás Tobar y le dije lo único",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3158.076,
+      "end": 3162.636,
+      "text": "que me puede sacar de esta tristeza es hacer música, hagamos algo lindo y me dijo que quieres hacer",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3162.636,
+      "end": 3173.316,
+      "text": "Aleluya y grabó Aleluya, uno de los apartes de Aleluya dice un ateo que consiguió creer, ¿tú recuerdas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3173.316,
+      "end": 3181.676,
+      "text": "esa parte de Aleluya? Espectacular y entonces en el vídeo de Aleluya que está en YouTube",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3181.676,
+      "end": 3190.276,
+      "text": "salen conmigo los hijos de Beatriz y mis hijos y al final sale una foto de ella como homenaje a ella",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3190.276,
+      "end": 3199.476,
+      "text": "o sea que Beatriz me conectó con Dios, fue mi conductora hacia allá",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3199.476,
+      "end": 3207.996,
+      "text": "y hoy entiendo que ella está allá a su lado porque este mundo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3207.996,
+      "end": 3217.156,
+      "text": "este mundo terrenal no tiene espacio para ángeles como Beatriz y ella está en un mejor lugar que el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3217.156,
+      "end": 3225.356,
+      "text": "nuestro y por eso estoy feliz y ya no recuerdo eso con tristeza, estoy tranquilo, tengo sosiego y fue",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3225.356,
+      "end": 3234.396,
+      "text": "ella la que me llevó o más bien fue Dios el que la encargó de llevarme hacia él y aquí estoy desde",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3234.396,
+      "end": 3241.356,
+      "text": "ese momento y cumpliendo cabalidad como es. Pues Abelardo Aleluya, sentí la brisa, oí el vallenato",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3241.356,
+      "end": 3248.836,
+      "text": "estuve en la en la mecedora y brindemos con el ron compadre. Pero te lo mando a traer si quieres, tenemos un defensor aquí",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3248.836,
+      "end": 3254.596,
+      "text": "nos tomaremos mucha suerte. Mira y ahora ando enfierrado, sabes cómo ando enfierrado. A ver, cuenta eso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3255.556,
+      "end": 3261.316,
+      "text": "Hermano porque esta vaina no solamente es una batalla política, es una guerra espiritual y moral, hay que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3261.316,
+      "end": 3271.236,
+      "text": "devolverle la moral y la creencia a nuestro país y ahora ando bien enfierrado. La Virgen,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3273.276,
+      "end": 3282.156,
+      "text": "Efesios 6 que es la armadura de Dios, San Benito y el Sagrado Corazón. Espectacular. Y a Dios hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3282.156,
+      "end": 3288.396,
+      "text": "que ayudarle, ando con 50 escoltas infusilados también porque eso no se le puede dejar, a Dios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3288.396,
+      "end": 3295.596,
+      "text": "hay que ayudarle también. Pero de verdad mucha suerte Abelardo, fue un placer para mí. Gracias. Ojalá haya sido para ti.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3295.596,
+      "end": 3301.876,
+      "text": "Ha sido un honor este podcast contigo hermano y el mensaje para todos mis compatriotas es que hay más",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3301.876,
+      "end": 3310.476,
+      "text": "futuro que pasado, tenemos todo para ser una nación milagro. Los invito a que con entusiasmo se unan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3310.476,
+      "end": 3317.036,
+      "text": "a la manada del tigre. Hay que convencer a la gente, hay que evangelizar. Yo no defiendo ideologías, yo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3317.036,
+      "end": 3322.716,
+      "text": "defiendo principios y valores fundacionales. Si los que nos están viendo creen que la familia es el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3322.716,
+      "end": 3328.476,
+      "text": "núcleo fundamental de la sociedad, si creen en Dios, si creen en la economía libre de mercado y respetan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3328.476,
+      "end": 3332.276,
+      "text": "la propiedad privada, si creen que hay que caerle con mano de hierro a los bandidos y empoderar a la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3332.276,
+      "end": 3337.316,
+      "text": "fuerza pública, si creen que hay que darle una educación de calidad que consulte la verdadera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3337.316,
+      "end": 3341.676,
+      "text": "vocación de los jóvenes para asegurar su inserción en el mercado laboral, si creen que hay que darle",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3341.676,
+      "end": 3348.676,
+      "text": "casa a la gente más humilde pero no al 17% que cobran los bancos sino al 2% real y si no el tigre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3348.676,
+      "end": 3355.236,
+      "text": "le abre la puerta a los bancos de afuera, si creen que hay que atacar el hambre haciendo unos programas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3355.236,
+      "end": 3361.636,
+      "text": "que yo he denominado matemos el hambre para cultivar los baldíos, para darle incentivo a los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3361.636,
+      "end": 3366.356,
+      "text": "empresarios, para que nos ayuden a comprar las cosechas de los campesinos, para que activemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3366.476,
+      "end": 3372.476,
+      "text": "el campo y le matemos el hambre a la gente en toda la geografía nacional, en todo el país, pues",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3372.476,
+      "end": 3377.876,
+      "text": "bienvenidos a la extrema coherencia, si ustedes se ponen a ver, yo defiendo lo mismo que ustedes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3377.876,
+      "end": 3383.556,
+      "text": "lo único que tengo extremo yo es la coherencia, insisto no defiendo ideología porque la ideología",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3383.556,
+      "end": 3390.396,
+      "text": "divide mientras que los principios y los valores unen, yo traigo una espada pero esa espada no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3390.396,
+      "end": 3395.476,
+      "text": "es para vengar nada, es para proteger a la gente decente y para cortarle la cabeza a los criminales",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3395.836,
+      "end": 3403.596,
+      "text": "y los que están del otro lado los voy a sorprender, lo que está pasando no es culpa solamente de Petro,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3403.596,
+      "end": 3408.796,
+      "text": "es la suma de muchas equivocaciones de muchos gobiernos, pero a ellos no los voy a traer sino",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3408.796,
+      "end": 3414.596,
+      "text": "hasta que yo sea gobierno y les cumpla lo que ni siquiera Petro les pudo cumplir, así que ya",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3414.596,
+      "end": 3419.876,
+      "text": "saben que yo estoy firme por la patria, firme por la patria.",
+      "speaker": "SPEAKER"
+    }
+  ]
+}

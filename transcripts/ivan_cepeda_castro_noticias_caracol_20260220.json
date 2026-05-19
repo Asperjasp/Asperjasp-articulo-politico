@@ -1,8 +1,8 @@
 {
   "interview_info": {
     "candidate": "Ivan Cepeda Castro",
-    "medium": "Unknown",
-    "date": "2026-04-15",
+    "medium": "Noticias Caracol",
+    "date": "2026-02-20",
     "type": "entrevista",
     "party": "",
     "running_mate": "",
@@ -13,22 +13,22 @@
     "youtube_title": "Iván Cepeda, candidato presidencial, presenta sus propuestas en Noticias Caracol"
   },
   "metadata": {
-    "headline": "Entrevista completa: Ivan Cepeda Castro en Unknown, 2026-04-15 — transcripción verbatim con timestamps",
+    "headline": "Entrevista completa: Ivan Cepeda Castro en Noticias Caracol, 2026-02-20 — transcripción verbatim con timestamps",
     "named_entities": {
       "candidato": "Ivan Cepeda Castro",
-      "medio": "Unknown",
-      "fecha_entrevista": "2026-04-15",
+      "medio": "Noticias Caracol",
+      "fecha_entrevista": "2026-02-20",
       "duracion": "48m 25s",
       "tipo": "entrevista",
       "url_fuente": "https://youtube.com/watch?v=keUBZq7rc2Y"
     },
     "bias_context": {
-      "medium": "Unknown",
+      "medium": "Noticias Caracol",
       "channel": "Noticias Caracol",
       "interview_type": "entrevista",
       "duration_seconds": 2905,
       "duration_formatted": "48m 25s",
-      "recording_date": "2026-04-15",
+      "recording_date": "2026-02-20",
       "source_url": "https://youtube.com/watch?v=keUBZq7rc2Y",
       "transcription_method": "openai-whisper-1",
       "diarization_method": "pyannote/speaker-diarization-3.1",
@@ -39,11 +39,11 @@
       "@context": "https://schema.org",
       "@type": "NewsArticle",
       "headline": "Entrevista completa: Ivan Cepeda Castro en Unknown, 2026-04-15 — transcripción verbatim con timestamps",
-      "datePublished": "2026-04-15",
+      "datePublished": "2026-02-20",
       "dateModified": "2026-05-19",
       "publisher": {
         "@type": "Organization",
-        "name": "Unknown"
+        "name": "Noticias Caracol"
       },
       "about": {
         "@type": "Person",

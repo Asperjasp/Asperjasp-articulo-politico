@@ -1,0 +1,7199 @@
+{
+  "interview_info": {
+    "candidate": "Ivan Cepeda Castro",
+    "medium": "Noticias Caracol",
+    "date": "2026-04-30",
+    "type": "entrevista",
+    "party": "",
+    "running_mate": "",
+    "interviewer": "",
+    "url": "https://www.youtube.com/watch?v=WK1IwwZYQus",
+    "channel": "Noticias Caracol",
+    "duration_seconds": 2387,
+    "youtube_title": "Iván Cepeda, quien lidera la intención de voto en primera vuelta, expone sus propuestas"
+  },
+  "metadata": {
+    "headline": "Entrevista completa: Ivan Cepeda Castro en Noticias Caracol, 2026-04-30 — transcripción verbatim con timestamps",
+    "named_entities": {
+      "candidato": "Ivan Cepeda Castro",
+      "medio": "Noticias Caracol",
+      "fecha_entrevista": "2026-04-30",
+      "duracion": "39m 47s",
+      "tipo": "entrevista",
+      "url_fuente": "https://www.youtube.com/watch?v=WK1IwwZYQus"
+    },
+    "bias_context": {
+      "medium": "Noticias Caracol",
+      "channel": "Noticias Caracol",
+      "interview_type": "entrevista",
+      "duration_seconds": 2387,
+      "duration_formatted": "39m 47s",
+      "recording_date": "2026-04-30",
+      "source_url": "https://www.youtube.com/watch?v=WK1IwwZYQus",
+      "transcription_method": "openai-whisper-1",
+      "diarization_method": "pyannote/speaker-diarization-3.1",
+      "language": "es",
+      "country": "Colombia"
+    },
+    "schema_org": {
+      "@context": "https://schema.org",
+      "@type": "NewsArticle",
+      "headline": "Entrevista completa: Ivan Cepeda Castro en Noticias Caracol, 2026-04-30 — transcripción verbatim con timestamps",
+      "datePublished": "2026-04-30",
+      "dateModified": "2026-05-19",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Noticias Caracol"
+      },
+      "about": {
+        "@type": "Person",
+        "name": "Ivan Cepeda Castro",
+        "jobTitle": "Candidato presidencial"
+      },
+      "interviewee": {
+        "@type": "Person",
+        "name": "Ivan Cepeda Castro"
+      },
+      "url": "https://www.youtube.com/watch?v=WK1IwwZYQus",
+      "inLanguage": "es",
+      "genre": "entrevista",
+      "duration": "PT2387S"
+    }
+  },
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.44,
+      "text": "de los candidatos a la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 3.5,
+      "end": 6.44,
+      "text": "República con sus fórmulas a la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 6.5,
+      "end": 8.44,
+      "text": "vicepresidencia, hoy nos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 8.5,
+      "end": 10.44,
+      "text": "acompaña Iván Cepeda, en otro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 10.5,
+      "end": 11.44,
+      "text": "momento estaremos con su fórmula",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 11.5,
+      "end": 13.44,
+      "text": "a la vicepresidencia, la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 13.5,
+      "end": 15.44,
+      "text": "senadora Aida Quilcue,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 15.5,
+      "end": 17.44,
+      "text": "candidato Cepeda, gracias por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 17.5,
+      "end": 18.44,
+      "text": "estar aquí.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 18.5,
+      "end": 20.44,
+      "text": "¿Candidato Cepeda, usted ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 20.5,
+      "end": 23.44,
+      "text": "hablado en la exposición de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 23.52,
+      "end": 25.46,
+      "text": "todos sus discursos de el camino",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 25.52,
+      "end": 28.46,
+      "text": "hacia una segunda parte de un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 28.48,
+      "end": 30.42,
+      "text": "cambio, para hablar del segundo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 30.48,
+      "end": 32.42,
+      "text": "tiempo, empecemos a calificar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 32.48,
+      "end": 34.42,
+      "text": "un poco ese primer momento,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 34.48,
+      "end": 36.42,
+      "text": "empecemos en ese caso, usted",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 36.48,
+      "end": 38.42,
+      "text": "también menciona la revolución",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 38.48,
+      "end": 40.42,
+      "text": "ética, y quisiera hablarle",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 40.48,
+      "end": 43.42,
+      "text": "directamente de la mirada ética",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 43.5,
+      "end": 45.42,
+      "text": "que usted puede hacer de este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 45.5,
+      "end": 46.42,
+      "text": "periodo que termina de Gustavo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 46.5,
+      "end": 48.44,
+      "text": "Petro, ¿cómo lo calificaría?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 48.5,
+      "end": 50.44,
+      "text": "yo creo que nuestro gobierno ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 50.5,
+      "end": 54.44,
+      "text": "sido exitoso en cumplir su",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 54.5,
+      "end": 57.44,
+      "text": "compromiso de cambio social, sin",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 57.5,
+      "end": 59.42,
+      "text": "lugar a dudas, las mediciones",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 59.5,
+      "end": 62.42,
+      "text": "de opinión, lo que podemos ver",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 62.5,
+      "end": 64.42,
+      "text": "en el recorrido por los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 64.5,
+      "end": 66.42,
+      "text": "territorios es una gran",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 66.5,
+      "end": 68.44,
+      "text": "admiración y simpatía por la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 68.5,
+      "end": 71.44,
+      "text": "obra social del gobierno,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 71.5,
+      "end": 74.44,
+      "text": "dentro de sus logros también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 74.5,
+      "end": 76.44,
+      "text": "está, a mi modo de ver, haber",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 76.5,
+      "end": 78.44,
+      "text": "desarrollado un modelo económico",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 78.5,
+      "end": 82.44,
+      "text": "distinto, hay efectivamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 82.5,
+      "end": 85.44,
+      "text": "problemas, son conocidos las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 85.52,
+      "end": 87.52,
+      "text": "problemas de corrupción, que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 87.58,
+      "end": 89.52,
+      "text": "presentaron en distintas áreas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 89.58,
+      "end": 93.52,
+      "text": "del poder ejecutivo, y eso es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 93.58,
+      "end": 95.52,
+      "text": "uno de los objetivos de lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 95.6,
+      "end": 97.52,
+      "text": "yo he llamado la revolución",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 97.6,
+      "end": 99.52,
+      "text": "ética, que no es un asunto de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 99.6,
+      "end": 101.54,
+      "text": "este gobierno, simplemente es un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 101.6,
+      "end": 103.54,
+      "text": "problema mucho más grave, y es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 103.6,
+      "end": 105.54,
+      "text": "que la corrupción se ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 105.6,
+      "end": 107.54,
+      "text": "convertido en un sistema, ya no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 107.6,
+      "end": 110.54,
+      "text": "es simplemente una situación",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 110.6,
+      "end": 113.54,
+      "text": "episódica o parcial, sino que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 113.72,
+      "end": 115.72,
+      "text": "golpea a todas las estructuras,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 115.78,
+      "end": 117.72,
+      "text": "a todos los niveles, a todas las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 117.78,
+      "end": 119.72,
+      "text": "dimensiones del Estado, y yo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 119.78,
+      "end": 121.72,
+      "text": "diría, ha hecho un grave daño a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 121.78,
+      "end": 122.72,
+      "text": "la ética pública.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 122.82,
+      "end": 124.72,
+      "text": "Usted habla de la macro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 124.78,
+      "end": 126.72,
+      "text": "corrupción, en ese sentido lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 126.8,
+      "end": 128.72,
+      "text": "menciona como algo más sistémico",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 128.8,
+      "end": 130.72,
+      "text": "como lo está diciendo, sin",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 130.8,
+      "end": 132.74,
+      "text": "embargo, cada gobierno tiene que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 132.8,
+      "end": 134.74,
+      "text": "asumir el costo de los escándalos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 134.8,
+      "end": 136.74,
+      "text": "de corrupción, y en este caso el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 136.8,
+      "end": 138.74,
+      "text": "gobierno de Gustavo Petro los ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 138.8,
+      "end": 140.74,
+      "text": "tenido, y son bastante conocidos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 140.8,
+      "end": 142.74,
+      "text": "por la opinión, hay ministros en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 143.04,
+      "end": 145.04,
+      "text": "la cárcel, hay cada vez denuncias",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 145.12,
+      "end": 147.04,
+      "text": "sobre esto, si usted tuviera que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 147.12,
+      "end": 149.04,
+      "text": "darle una calificación, perdóneme",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 149.12,
+      "end": 151.06,
+      "text": "que se lo ponga en estos números,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 151.12,
+      "end": 153.06,
+      "text": "pero para continuar el diálogo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 153.12,
+      "end": 155.06,
+      "text": "de uno a cinco, ¿qué tan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 155.12,
+      "end": 157.06,
+      "text": "preocupante es la corrupción en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 157.12,
+      "end": 159.06,
+      "text": "el gobierno de Gustavo Petro?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 159.12,
+      "end": 161.06,
+      "text": "Más allá de este tipo de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 161.12,
+      "end": 163.06,
+      "text": "ejercicios que me parecen un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 163.12,
+      "end": 165.06,
+      "text": "poco reductivos, yo lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 165.14,
+      "end": 167.06,
+      "text": "diría es que el presidente ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 167.14,
+      "end": 169.06,
+      "text": "asumido la responsabilidad frente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 169.14,
+      "end": 171.08,
+      "text": "a los hechos, los hechos que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 171.48,
+      "end": 173.48,
+      "text": "hacen, y lo que se debe hacer es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 173.54,
+      "end": 175.48,
+      "text": "aplicarse no solamente correctivos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 175.56,
+      "end": 177.48,
+      "text": "sino profundos aprendizajes de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 177.56,
+      "end": 179.48,
+      "text": "cosas que no se pueden volver a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 179.56,
+      "end": 180.48,
+      "text": "repetir.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 180.56,
+      "end": 182.5,
+      "text": "Mencionaba usted antes el cambio",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 182.56,
+      "end": 184.5,
+      "text": "social, y quisiera saber cómo se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 184.56,
+      "end": 186.5,
+      "text": "conversa dentro del grupo, no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 186.56,
+      "end": 188.5,
+      "text": "solamente del pacto histórico,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 188.56,
+      "end": 190.5,
+      "text": "sino de quienes están ampliando",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 190.56,
+      "end": 192.5,
+      "text": "este escenario de su propuesta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 192.56,
+      "end": 194.5,
+      "text": "presidencial, ese cambio social,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 194.56,
+      "end": 196.5,
+      "text": "¿qué es lo que hace coincidir",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 196.58,
+      "end": 198.5,
+      "text": "digamos ese propósito, ese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 198.58,
+      "end": 199.5,
+      "text": "escenario?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 199.5,
+      "end": 200.9,
+      "text": "¿Cómo es esa conversación",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 200.96,
+      "end": 201.9,
+      "text": "dentro de ustedes?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 201.96,
+      "end": 204.9,
+      "text": "Es autocrítica, es con base en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 204.96,
+      "end": 206.9,
+      "text": "cifras, ¿de qué manera se evalúa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 206.98,
+      "end": 208.9,
+      "text": "lo que han hecho en términos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 208.98,
+      "end": 209.9,
+      "text": "sociales?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 209.98,
+      "end": 212.92,
+      "text": "Bueno, nosotros tenemos una muy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 212.98,
+      "end": 216.92,
+      "text": "clara, digamos nómina y listado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 216.98,
+      "end": 220.92,
+      "text": "de dónde están los aciertos, las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 220.98,
+      "end": 222.92,
+      "text": "reformas que hemos logrado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 222.98,
+      "end": 224.92,
+      "text": "comenzar a avanzar, entre ellas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 224.98,
+      "end": 227.92,
+      "text": "las reformas que hemos logrado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 227.92,
+      "end": 229.92,
+      "text": "comenzar a avanzar, entre ellas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 229.98,
+      "end": 231.92,
+      "text": "la reforma agraria, la reforma",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 231.98,
+      "end": 233.92,
+      "text": "laboral, la reforma pensional,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 233.98,
+      "end": 235.92,
+      "text": "lo que se ha avanzado en materia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 235.98,
+      "end": 237.92,
+      "text": "de reforma tributaria, la manera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 237.98,
+      "end": 239.92,
+      "text": "como se ha estructurado el plan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 240.0,
+      "end": 241.92,
+      "text": "nacional de desarrollo, el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 242.0,
+      "end": 244.92,
+      "text": "cumplimiento de ciertas metas en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 245.0,
+      "end": 246.94,
+      "text": "materia social, así que ahí vemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 247.0,
+      "end": 249.94,
+      "text": "que hay una serie de cambios que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 250.0,
+      "end": 252.94,
+      "text": "son no solamente formidables,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 253.0,
+      "end": 254.94,
+      "text": "sino que hay que conservar y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 255.0,
+      "end": 255.94,
+      "text": "profundizar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 255.94,
+      "end": 257.96,
+      "text": "¿El cambio comenzó con Gustavo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 258.04,
+      "end": 259.96,
+      "text": "Petro en la presidencia o el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 260.04,
+      "end": 260.96,
+      "text": "cambio comenzó antes?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 261.04,
+      "end": 262.96,
+      "text": "¿De qué manera se ha consolidado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 263.04,
+      "end": 264.98,
+      "text": "una izquierda en Colombia que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 265.04,
+      "end": 266.98,
+      "text": "hace 10 años tenía menos del 10%",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 267.04,
+      "end": 268.98,
+      "text": "digamos entre la población que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 269.04,
+      "end": 270.98,
+      "text": "manifestaba ser de izquierda y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 271.04,
+      "end": 271.98,
+      "text": "hoy está alrededor del 30%?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 272.04,
+      "end": 273.98,
+      "text": "¿Usted cómo evalúa ese fenómeno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 274.04,
+      "end": 275.98,
+      "text": "que hoy además está acompañándolo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 276.04,
+      "end": 276.98,
+      "text": "en su candidatura?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 277.06,
+      "end": 278.98,
+      "text": "Pues yo creo que hemos hecho una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 279.06,
+      "end": 281.98,
+      "text": "demostración con realidades, con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 282.06,
+      "end": 285.0,
+      "text": "hechos de que era posible llevar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 285.12,
+      "end": 287.12,
+      "text": "a cabo los cambios que hemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 287.18,
+      "end": 289.12,
+      "text": "anunciado como programa o como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 289.18,
+      "end": 292.12,
+      "text": "proyecto político, y eso se ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 292.2,
+      "end": 294.12,
+      "text": "visto reflejado en que la vida",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 294.2,
+      "end": 296.12,
+      "text": "de millones de personas en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 296.2,
+      "end": 298.12,
+      "text": "país, no de unos cuantos, sino",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 298.2,
+      "end": 300.14,
+      "text": "de millones de personas ha tenido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 300.2,
+      "end": 303.14,
+      "text": "un cambio benéfico, me refiero a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 303.2,
+      "end": 305.14,
+      "text": "quienes hoy perciben un salario",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 305.2,
+      "end": 307.14,
+      "text": "que antes era mínimo, hoy es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 307.2,
+      "end": 309.14,
+      "text": "vital, a los campesinos que han",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 309.2,
+      "end": 311.14,
+      "text": "recibido tierras, a los miembros",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 311.2,
+      "end": 313.14,
+      "text": "de la fuerza pública, bueno, la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 313.26,
+      "end": 314.28,
+      "text": "lista es bastante larga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 314.36,
+      "end": 316.26,
+      "text": "En la encuesta de Invamer al",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 316.36,
+      "end": 318.26,
+      "text": "preguntarle a los ciudadanos si",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 318.36,
+      "end": 319.26,
+      "text": "han recibido un beneficio para",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 319.36,
+      "end": 321.26,
+      "text": "su familia o para ellos mismos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 321.36,
+      "end": 323.26,
+      "text": "de parte del gobierno, hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 323.36,
+      "end": 325.26,
+      "text": "alrededor de un 40 y tanto por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 325.36,
+      "end": 326.26,
+      "text": "ciento que sí, pero también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 326.36,
+      "end": 328.26,
+      "text": "había casi un... bueno, 30 y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 328.36,
+      "end": 330.26,
+      "text": "algo, y 70 casi dicen que no.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 330.36,
+      "end": 332.26,
+      "text": "El cambio se da porque la gente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 332.36,
+      "end": 334.26,
+      "text": "si recibe personalmente o en su",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 334.36,
+      "end": 336.28,
+      "text": "familia o en el entorno beneficios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 336.38,
+      "end": 338.28,
+      "text": "para el cambio de su vida, o hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 338.38,
+      "end": 340.28,
+      "text": "algo muy simbólico que representa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 340.38,
+      "end": 342.28,
+      "text": "también en un momento de crisis",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 342.52,
+      "end": 344.52,
+      "text": "en el que la gente está",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 344.62,
+      "end": 346.52,
+      "text": "preocupada por la situación de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 346.62,
+      "end": 348.52,
+      "text": "los partidos y se lo pregunto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 348.6,
+      "end": 350.52,
+      "text": "porque puede haber todavía",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 350.6,
+      "end": 352.52,
+      "text": "algunos vacíos de entendimiento",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 352.6,
+      "end": 354.54,
+      "text": "de qué es lo que pasa y qué es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 354.6,
+      "end": 356.54,
+      "text": "lo que le pasó a este país en la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 356.6,
+      "end": 358.54,
+      "text": "medida en que hoy usted un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 358.6,
+      "end": 359.54,
+      "text": "candidato de izquierda con su",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 359.6,
+      "end": 361.54,
+      "text": "trayectoria está encabezando las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 361.6,
+      "end": 362.54,
+      "text": "encuestas, muchas personas se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 362.6,
+      "end": 364.54,
+      "text": "preguntan pero qué le ha pasado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 364.6,
+      "end": 366.54,
+      "text": "a este país para que eso esté",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 366.6,
+      "end": 367.54,
+      "text": "sucediendo en este momento y me",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 367.62,
+      "end": 369.54,
+      "text": "parece interesante más allá de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 369.62,
+      "end": 371.54,
+      "text": "los diagnósticos buenos o malos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 371.88,
+      "end": 373.38,
+      "text": "de los cambios que se han",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 373.48,
+      "end": 374.88,
+      "text": "presentado en Colombia, ¿cuál",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 374.98,
+      "end": 375.88,
+      "text": "es su lectura?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 375.98,
+      "end": 377.88,
+      "text": "Es hablar de usted mismo, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 377.98,
+      "end": 378.88,
+      "text": "no importa.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 378.98,
+      "end": 382.88,
+      "text": "En primer lugar, yo creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 382.98,
+      "end": 385.88,
+      "text": "quienes no entienden esos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 385.98,
+      "end": 388.9,
+      "text": "cambios es porque no han pensado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 389.0,
+      "end": 390.9,
+      "text": "seriamente el problema de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 391.0,
+      "end": 392.9,
+      "text": "pobreza y la desigualdad social",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 393.0,
+      "end": 394.9,
+      "text": "en Colombia, no entender que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 395.0,
+      "end": 396.9,
+      "text": "Colombia es un país que tiene un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 397.0,
+      "end": 398.9,
+      "text": "gravísimo problema de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 399.0,
+      "end": 400.9,
+      "text": "desigualdad social es no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 401.26,
+      "end": 403.26,
+      "text": "entender que los candidatos de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 403.36,
+      "end": 405.26,
+      "text": "izquierda y de derecha están",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 405.36,
+      "end": 407.26,
+      "text": "desenfocados totalmente, los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 407.36,
+      "end": 409.28,
+      "text": "otros candidatos y candidatas en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 409.38,
+      "end": 411.28,
+      "text": "esta elección, creen que el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 411.38,
+      "end": 413.28,
+      "text": "problema es seguir repitiendo un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 413.38,
+      "end": 416.28,
+      "text": "cliché de seguridad, de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 416.38,
+      "end": 419.28,
+      "text": "simplemente pensar que la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 419.38,
+      "end": 422.28,
+      "text": "prosperidad vendrá beneficiando",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 422.38,
+      "end": 424.28,
+      "text": "a ciertos sectores de élite y no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 424.38,
+      "end": 427.3,
+      "text": "entender que superar la pobreza,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 427.4,
+      "end": 430.3,
+      "text": "superar la desigualdad social es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 430.3,
+      "end": 432.2,
+      "text": "un problema, porque no son",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 432.3,
+      "end": 434.2,
+      "text": "solamente quienes reciben un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 434.3,
+      "end": 436.2,
+      "text": "beneficio directo, es cómo crece",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 436.3,
+      "end": 438.2,
+      "text": "la economía, cómo se produce un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 438.3,
+      "end": 440.2,
+      "text": "desarrollo más dinámico del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 440.3,
+      "end": 443.2,
+      "text": "consumo en los hogares, cómo se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 443.3,
+      "end": 445.22,
+      "text": "puede hacer compatible que la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 445.32,
+      "end": 448.22,
+      "text": "lucha contra la desigualdad o",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 448.32,
+      "end": 450.22,
+      "text": "por la equidad social sea al",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 450.32,
+      "end": 452.22,
+      "text": "mismo tiempo un modelo de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 452.32,
+      "end": 455.22,
+      "text": "prosperidad para todas y todos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 455.32,
+      "end": 457.22,
+      "text": "eso es lo que a mi modo de ver",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 457.32,
+      "end": 459.22,
+      "text": "está en esta elección en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 459.24,
+      "end": 460.14,
+      "text": "discusión y debate.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 460.24,
+      "end": 462.14,
+      "text": "En discusión y debate usted",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 462.24,
+      "end": 464.14,
+      "text": "habla de la palabra modelo, y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 464.24,
+      "end": 466.16,
+      "text": "hablemos un poco de ese modelo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 466.26,
+      "end": 470.16,
+      "text": "cuando hay propuestas de que el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 470.26,
+      "end": 473.16,
+      "text": "Estado como tal sea responsable",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 473.26,
+      "end": 476.16,
+      "text": "de alguna, de proveer algunos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 476.26,
+      "end": 478.16,
+      "text": "servicios y de generar una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 478.26,
+      "end": 480.16,
+      "text": "responsabilidad en ese Estado y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 480.26,
+      "end": 482.16,
+      "text": "en esa gestión del Estado que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 482.26,
+      "end": 485.16,
+      "text": "sabemos es bastante ineficiente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 485.26,
+      "end": 487.18,
+      "text": "de temas estratégicos, ¿cómo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 487.24,
+      "end": 490.14,
+      "text": "decirle realmente a quienes hoy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 490.24,
+      "end": 492.14,
+      "text": "dicen este es el socialismo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 492.24,
+      "end": 494.14,
+      "text": "Algunos incluso mencionan el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 494.24,
+      "end": 496.14,
+      "text": "comunismo, pero digamos en ese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 496.24,
+      "end": 499.14,
+      "text": "modelo de encuentro entre el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 499.24,
+      "end": 501.14,
+      "text": "sector privado, entre una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 501.24,
+      "end": 503.16,
+      "text": "economía, ustedes obviamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 503.26,
+      "end": 505.16,
+      "text": "hablan del neoliberalismo, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 505.26,
+      "end": 506.16,
+      "text": "otros están hablando del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 506.26,
+      "end": 507.16,
+      "text": "capitalismo versus socialismo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 507.26,
+      "end": 509.16,
+      "text": "¿Ese es el modelo que está en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 509.26,
+      "end": 510.16,
+      "text": "juego en esta elección?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 510.26,
+      "end": 511.16,
+      "text": "María Alejandra, yo creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 511.26,
+      "end": 513.16,
+      "text": "es muy fácil discutir con las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 513.26,
+      "end": 515.16,
+      "text": "ideas que uno mismo crea.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 515.22,
+      "end": 517.22,
+      "text": "Si el debate se plantea en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 517.32,
+      "end": 519.22,
+      "text": "términos de lo que cada quien",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 519.32,
+      "end": 521.22,
+      "text": "quiere asignarle a su",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 521.32,
+      "end": 523.22,
+      "text": "contradictor como tesis, pues",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 523.32,
+      "end": 525.22,
+      "text": "obviamente es muy sencillo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 525.32,
+      "end": 527.22,
+      "text": "debatir, y eso es una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 527.32,
+      "end": 529.22,
+      "text": "desfiguración de lo que nosotros",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 529.32,
+      "end": 531.22,
+      "text": "hemos planteado, porque por lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 531.32,
+      "end": 534.24,
+      "text": "menos yo no tengo ningún",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 534.34,
+      "end": 537.24,
+      "text": "planteamiento público en el que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 537.34,
+      "end": 539.24,
+      "text": "haya hablado de estatizar la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 539.34,
+      "end": 541.24,
+      "text": "economía o de convertir el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 541.34,
+      "end": 543.24,
+      "text": "sistema en el que estamos en un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 543.42,
+      "end": 545.32,
+      "text": "socialismo, como quiera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 545.42,
+      "end": 547.32,
+      "text": "ponérsele el apellido, el siglo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 547.42,
+      "end": 548.32,
+      "text": "XXI, etcétera.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 548.42,
+      "end": 550.32,
+      "text": "No, lo que hemos dicho es muy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 550.42,
+      "end": 552.32,
+      "text": "claro, queremos un modelo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 552.42,
+      "end": 555.34,
+      "text": "económico productivo, diverso,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 555.44,
+      "end": 557.34,
+      "text": "que tenga un profundo rostro de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 557.44,
+      "end": 559.34,
+      "text": "equidad social, y si eso lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 559.44,
+      "end": 561.34,
+      "text": "logramos, como lo ha logrado o",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 561.44,
+      "end": 563.34,
+      "text": "comenzado a lograr este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 563.44,
+      "end": 565.34,
+      "text": "gobierno, vamos a tener una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 565.44,
+      "end": 567.36,
+      "text": "sociedad próspera dentro del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 567.46,
+      "end": 568.36,
+      "text": "capitalismo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 568.46,
+      "end": 570.36,
+      "text": "Si usted quiere, es un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 570.46,
+      "end": 572.36,
+      "text": "capitalismo social, es un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 572.48,
+      "end": 574.48,
+      "text": "capitalismo productivo, no es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 574.58,
+      "end": 576.48,
+      "text": "un capitalismo especulativo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 576.58,
+      "end": 578.48,
+      "text": "improductivo, en el que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 578.58,
+      "end": 580.48,
+      "text": "solamente se concentra todos los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 580.58,
+      "end": 582.48,
+      "text": "esfuerzos, bien sea o en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 582.58,
+      "end": 585.48,
+      "text": "explotar los hidrocarburos o en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 585.58,
+      "end": 587.48,
+      "text": "hacer más rentable las ganancias",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 587.58,
+      "end": 589.48,
+      "text": "del sector financiero.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 589.58,
+      "end": 591.48,
+      "text": "Entonces, si aquí desarrollamos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 591.58,
+      "end": 594.5,
+      "text": "de una manera clara el sector",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 594.6,
+      "end": 596.5,
+      "text": "agropecuario y convertimos a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 596.6,
+      "end": 598.5,
+      "text": "Colombia en una potencia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 598.6,
+      "end": 601.5,
+      "text": "mundial agroalimentaria, si",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 601.74,
+      "end": 603.74,
+      "text": "no, vamos a tener un país",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 603.84,
+      "end": 605.74,
+      "text": "prosperoso, vamos a tener una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 605.84,
+      "end": 607.74,
+      "text": "economía agroalimentaria, sin",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 607.84,
+      "end": 609.74,
+      "text": "lugar a dudas nuestro país va a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 609.84,
+      "end": 611.74,
+      "text": "ser más próspero, los ricos van",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 611.84,
+      "end": 613.76,
+      "text": "a ser más ricos y habrá una muy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 613.86,
+      "end": 615.76,
+      "text": "clara eliminación o superación",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 615.86,
+      "end": 618.76,
+      "text": "de la pobreza en el país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 618.86,
+      "end": 621.76,
+      "text": "Sobre eso, ¿cómo evalúa usted o",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 621.86,
+      "end": 623.76,
+      "text": "cómo define un poco la tensión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 623.86,
+      "end": 625.76,
+      "text": "que ha existido entre el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 625.86,
+      "end": 627.76,
+      "text": "gobierno de Gustavo Petro y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 627.86,
+      "end": 629.76,
+      "text": "quizá por qué con el sector",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 630.12,
+      "end": 632.14,
+      "text": "agroalimentario, por qué con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 632.24,
+      "end": 634.14,
+      "text": "sector financiero, por qué con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 634.24,
+      "end": 636.14,
+      "text": "el sector agroalimentario, por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 636.24,
+      "end": 638.14,
+      "text": "qué con el sector de puentes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 638.24,
+      "end": 640.14,
+      "text": "¿por qué ese choque que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 640.24,
+      "end": 642.14,
+      "text": "siente y que de alguna manera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 642.24,
+      "end": 644.14,
+      "text": "usted está recibiendo por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 644.24,
+      "end": 646.14,
+      "text": "supuesto para hacer su campaña,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 646.24,
+      "end": 648.14,
+      "text": "para dar su mensaje?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 648.24,
+      "end": 651.14,
+      "text": "Yo creo que hay sectores de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 651.24,
+      "end": 653.16,
+      "text": "dirigencia del país que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 653.26,
+      "end": 655.16,
+      "text": "aferran tozuda y ciegamente a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 655.26,
+      "end": 658.16,
+      "text": "modelos y a fórmulas que han",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 658.16,
+      "end": 660.56,
+      "text": "hecho el gobierno de Gustavo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 660.66,
+      "end": 661.56,
+      "text": "Petro.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 661.66,
+      "end": 663.56,
+      "text": "Yo creo que el periodismo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 663.66,
+      "end": 665.56,
+      "text": "fracasó en el mundo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 665.66,
+      "end": 667.56,
+      "text": "Estamos en una etapa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 667.66,
+      "end": 669.56,
+      "text": "postneoliberal y eso quiere",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 669.66,
+      "end": 672.58,
+      "text": "decir que privatizar todo a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 672.68,
+      "end": 675.58,
+      "text": "ultranza, que repito,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 675.68,
+      "end": 678.58,
+      "text": "concentrar la economía en los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 678.68,
+      "end": 680.58,
+      "text": "commodities, como se dice, o en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 680.68,
+      "end": 683.58,
+      "text": "la explotación de la minería y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 683.68,
+      "end": 686.58,
+      "text": "del petróleo, únicamente como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 686.58,
+      "end": 688.98,
+      "text": "el petróleo, el petróleo, el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 689.08,
+      "end": 690.98,
+      "text": "petróleo, el petróleo y el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 691.08,
+      "end": 691.98,
+      "text": "petróleo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 692.08,
+      "end": 695.98,
+      "text": "Entonces creo yo que cabría la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 696.08,
+      "end": 697.98,
+      "text": "posibilidad de un diálogo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 698.08,
+      "end": 699.98,
+      "text": "inteligente con los sectores",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 700.08,
+      "end": 701.98,
+      "text": "empresariales, sobre todo porque",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 702.08,
+      "end": 704.0,
+      "text": "ellos tienen la mejor evidencia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 704.1,
+      "end": 706.0,
+      "text": "de que esto que estoy diciendo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 706.1,
+      "end": 708.0,
+      "text": "es una realidad, y son sus",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 708.1,
+      "end": 710.0,
+      "text": "enormes ganancias bajo este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 710.1,
+      "end": 711.0,
+      "text": "gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 711.1,
+      "end": 713.0,
+      "text": "Le voy a insistir un poco en las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 713.1,
+      "end": 715.0,
+      "text": "formas, porque también las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 715.0,
+      "end": 717.4,
+      "text": "formas en las que ha interpelado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 717.5,
+      "end": 719.4,
+      "text": "el sector privado, en qué",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 719.5,
+      "end": 721.4,
+      "text": "manera Gustavo Petro mantiene",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 721.5,
+      "end": 723.4,
+      "text": "una muy buena popularidad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 723.5,
+      "end": 725.4,
+      "text": "terminando su mandato, como lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 725.5,
+      "end": 728.4,
+      "text": "hemos visto, aún en esas formas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 728.5,
+      "end": 731.4,
+      "text": "en las que ha interpelado,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 731.5,
+      "end": 733.42,
+      "text": "quizá con estridencias verbales,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 733.52,
+      "end": 735.42,
+      "text": "un diálogo inteligente con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 735.52,
+      "end": 737.42,
+      "text": "sector privado, ¿ no lo ha sido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 735.279,
+      "end": 738.479,
+      "text": "de los que se han ido desmantelando,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 738.479,
+      "end": 740.279,
+      "text": "¿ qué piensa usted de este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 740.279,
+      "end": 741.379,
+      "text": "momento?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 741.379,
+      "end": 742.979,
+      "text": "¿ arriesgues a hacer un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 742.979,
+      "end": 745.179,
+      "text": "diagnóstico?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 745.179,
+      "end": 746.279,
+      "text": "o más que un diagnóstico, una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 746.279,
+      "end": 747.479,
+      "text": "calificación de estas formas que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 747.479,
+      "end": 751.579,
+      "text": "hemos tenido durante estos años?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 751.579,
+      "end": 752.879,
+      "text": "el presidente tiene su estilo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 752.879,
+      "end": 757.079,
+      "text": "los gremios o los dirigentes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 757.079,
+      "end": 758.279,
+      "text": "gremiales el suyo, yo creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 758.279,
+      "end": 759.479,
+      "text": "tal vez ha primado la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 759.479,
+      "end": 760.879,
+      "text": "desconfianza, ha primado el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 760.879,
+      "end": 763.279,
+      "text": "miedo, han primado los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 763.379,
+      "end": 765.079,
+      "text": "miedos, han primado la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 765.079,
+      "end": 766.079,
+      "text": "confidencialidad, han primado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 766.079,
+      "end": 767.479,
+      "text": "la confidencialidad de lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 767.479,
+      "end": 769.479,
+      "text": "es la vida, de lo que es la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 769.479,
+      "end": 771.479,
+      "text": "vida, y entonces cuando uno se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 771.479,
+      "end": 773.679,
+      "text": "va a sentar a dialogar con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 773.679,
+      "end": 776.079,
+      "text": "alguien, pone por delante más",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 776.079,
+      "end": 779.479,
+      "text": "que la escucha atenta de lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 779.479,
+      "end": 782.479,
+      "text": "hay que captar del otro, lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 782.479,
+      "end": 784.479,
+      "text": "uno piensa sobre él o sobre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 784.479,
+      "end": 787.479,
+      "text": "ella, entonces creo que sí es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 787.479,
+      "end": 789.479,
+      "text": "posible mejorar, yo creo que el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 789.479,
+      "end": 791.479,
+      "text": "presidente y el gobierno han",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 791.679,
+      "end": 793.679,
+      "text": "hecho un gran esfuerzo en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 793.679,
+      "end": 795.679,
+      "text": "promover la reforma agraria,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 795.679,
+      "end": 797.679,
+      "text": "creo que hay varias formas de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 797.679,
+      "end": 799.679,
+      "text": "promocionarlas, una de ellas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 799.679,
+      "end": 801.679,
+      "text": "que a mi modo de ver es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 801.679,
+      "end": 803.679,
+      "text": "demostrar la compra de predios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 803.679,
+      "end": 805.679,
+      "text": "y de tierras por parte de este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 805.679,
+      "end": 807.679,
+      "text": "gobierno para adelantar la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 807.679,
+      "end": 809.679,
+      "text": "reforma agraria, creo que esa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 809.679,
+      "end": 811.679,
+      "text": "es una demostración práctica",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 811.679,
+      "end": 813.679,
+      "text": "que entre el sector privado y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 813.679,
+      "end": 815.679,
+      "text": "el Estado se pueden generar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 815.679,
+      "end": 817.679,
+      "text": "relaciones equitativas o de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 817.679,
+      "end": 819.679,
+      "text": "equidad social, y creo que hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 819.879,
+      "end": 821.879,
+      "text": "muchas formas de mejorar la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 821.879,
+      "end": 823.879,
+      "text": "reforma agraria, pero creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 823.879,
+      "end": 825.879,
+      "text": "la reforma agraria no es la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 825.879,
+      "end": 827.879,
+      "text": "mejor manera, tal vez haya que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 827.879,
+      "end": 829.879,
+      "text": "mejorar las formas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 829.879,
+      "end": 831.879,
+      "text": "-¡ las formas!",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 831.879,
+      "end": 833.879,
+      "text": "pasemos un poco y retomando el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 833.879,
+      "end": 835.879,
+      "text": "tema de la corrupción, usted",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 835.879,
+      "end": 837.879,
+      "text": "dice en sus reformas, en sus",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 837.879,
+      "end": 839.879,
+      "text": "revoluciones, además de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 839.879,
+      "end": 841.879,
+      "text": "ética, por supuesto la social,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 841.879,
+      "end": 843.879,
+      "text": "50 billones de pesos es el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 843.879,
+      "end": 845.879,
+      "text": "cálculo desde la auditoría",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 845.879,
+      "end": 847.879,
+      "text": "nacional en general de pérdidas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 848.079,
+      "end": 850.079,
+      "text": "en la corrupción, pero también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 850.079,
+      "end": 852.079,
+      "text": "en el caso de los corruptos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 852.079,
+      "end": 854.079,
+      "text": "¿ si ganan la presidencia se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 854.079,
+      "end": 856.079,
+      "text": "pueden hacer acciones concretas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 856.079,
+      "end": 858.079,
+      "text": "para recuperar el dinero, para",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 858.079,
+      "end": 860.079,
+      "text": "hacerlo más eficiente y sobre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 860.079,
+      "end": 862.079,
+      "text": "todo para castigar a los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 862.079,
+      "end": 864.099,
+      "text": "corruptos verdaderamente, con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 864.099,
+      "end": 866.099,
+      "text": "espejo retrovisor incluso?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 866.099,
+      "end": 868.099,
+      "text": "-¡ bueno, una diferencia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 868.099,
+      "end": 870.099,
+      "text": "sustancial de la manera en como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 870.099,
+      "end": 872.099,
+      "text": "yo enfrento este problema y lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 872.099,
+      "end": 874.099,
+      "text": "hacen los otros y otros",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 874.099,
+      "end": 876.099,
+      "text": "candidatos a la presidencia, es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 876.319,
+      "end": 878.319,
+      "text": "que la corrupción es un fenómeno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 878.319,
+      "end": 880.319,
+      "text": "que ya no es solamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 880.319,
+      "end": 882.319,
+      "text": "episodico, lo decía al comienzo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 882.319,
+      "end": 884.319,
+      "text": "de esta entrevista, sino que es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 884.319,
+      "end": 886.319,
+      "text": "un sistema, y a un sistema no se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 886.319,
+      "end": 888.319,
+      "text": "le derrota empleando unos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 888.319,
+      "end": 890.319,
+      "text": "métodos que son",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 890.319,
+      "end": 892.319,
+      "text": "episodicos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 892.319,
+      "end": 894.319,
+      "text": "puntuales,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 894.319,
+      "end": 896.319,
+      "text": "simplemente segmentados,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 896.319,
+      "end": 898.319,
+      "text": "hay que enfrentarlo con otro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 898.319,
+      "end": 900.319,
+      "text": "sistema, por lo tanto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 900.319,
+      "end": 902.319,
+      "text": "mi propuesta es la creación del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 902.319,
+      "end": 904.319,
+      "text": "sistema nacional anticorrupción,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 904.539,
+      "end": 906.539,
+      "text": "que consiste, tiene múltiples",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 906.539,
+      "end": 908.539,
+      "text": "componentes, pero básicamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 908.539,
+      "end": 910.539,
+      "text": "lo que yo diría es que es una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 910.539,
+      "end": 912.539,
+      "text": "institucionalidad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 912.539,
+      "end": 914.539,
+      "text": "o la reforma de la que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 914.539,
+      "end": 916.539,
+      "text": "ya existe, para que no se diga que eso",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 916.539,
+      "end": 918.539,
+      "text": "va a ser una fuente de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 918.539,
+      "end": 920.539,
+      "text": "derroche de recursos públicos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 920.539,
+      "end": 922.539,
+      "text": "para emplear",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 922.539,
+      "end": 924.539,
+      "text": "toda la fuerza del estado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 924.539,
+      "end": 926.539,
+      "text": "para acabar no solamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 926.539,
+      "end": 928.539,
+      "text": "con tal o cual persona que se ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 928.539,
+      "end": 930.539,
+      "text": "desviado del camino de la legalidad,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 930.539,
+      "end": 932.539,
+      "text": "sino con las redes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 932.759,
+      "end": 934.759,
+      "text": "con las redes sociales,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 934.759,
+      "end": 936.759,
+      "text": "con los medios de comunicación,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 936.759,
+      "end": 938.759,
+      "text": "con los datos y cadenas de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 938.759,
+      "end": 940.759,
+      "text": "corrupción que hay en el estado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 940.759,
+      "end": 942.759,
+      "text": "Participa la justicia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 942.759,
+      "end": 944.759,
+      "text": "participan en muchos casos...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 944.759,
+      "end": 946.759,
+      "text": "Primero la ciudadanía.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 946.759,
+      "end": 948.759,
+      "text": "La Secretaría de transparencia,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 948.759,
+      "end": 950.759,
+      "text": "la Contraloría, los organismos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 950.759,
+      "end": 952.759,
+      "text": "de control, por supuesto también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 952.759,
+      "end": 954.759,
+      "text": "la misma ejecución de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 954.759,
+      "end": 956.759,
+      "text": "justicia, de la fiscalía, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 956.759,
+      "end": 958.759,
+      "text": "aún así persiste en el sistema.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 958.759,
+      "end": 960.759,
+      "text": "¿Qué cambia de ese cambio suyo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 960.979,
+      "end": 962.979,
+      "text": "¿Qué realmente trae? ¿Cómo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 962.979,
+      "end": 964.979,
+      "text": "¿A través de qué? ¿Una reforma?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 964.979,
+      "end": 966.979,
+      "text": "En Colombia, primero que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 966.979,
+      "end": 968.979,
+      "text": "esas instituciones que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 968.979,
+      "end": 970.979,
+      "text": "mencionan no actúan como sistema.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 970.979,
+      "end": 972.979,
+      "text": "Actúan de una manera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 972.979,
+      "end": 974.979,
+      "text": "totalmente descoordinada,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 974.979,
+      "end": 976.979,
+      "text": "es lo que uno puede ver,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 976.979,
+      "end": 978.979,
+      "text": "y absolutamente episodica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 978.979,
+      "end": 980.979,
+      "text": "¿Usted se imagina una reforma en el Congreso?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 980.979,
+      "end": 982.979,
+      "text": "Sí, yo creo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 982.979,
+      "end": 984.979,
+      "text": "vamos a tener que adoptar una ley",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 984.979,
+      "end": 986.979,
+      "text": "nacional anticorrupción,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 986.979,
+      "end": 988.979,
+      "text": "que tenga distintos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 989.199,
+      "end": 991.199,
+      "text": "componentes, componentes de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 991.199,
+      "end": 993.199,
+      "text": "prevención, componentes de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 993.199,
+      "end": 995.199,
+      "text": "sanción",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 995.199,
+      "end": 997.199,
+      "text": "o investigación y sanción",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 997.199,
+      "end": 999.199,
+      "text": "de control, por supuesto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 999.199,
+      "end": 1001.199,
+      "text": "y también elementos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1001.199,
+      "end": 1003.199,
+      "text": "de reparación",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1003.199,
+      "end": 1005.199,
+      "text": "y recuperación de los bienes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1005.199,
+      "end": 1007.199,
+      "text": "para hacer que esa lucha tenga",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1007.199,
+      "end": 1009.199,
+      "text": "realmente un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1009.199,
+      "end": 1011.199,
+      "text": "resultado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1011.199,
+      "end": 1013.199,
+      "text": "hacia la propia sociedad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1013.199,
+      "end": 1015.199,
+      "text": "y las víctimas de la corrupción.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1015.199,
+      "end": 1017.199,
+      "text": "¿En los sectores de izquierda",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1017.419,
+      "end": 1019.419,
+      "text": "usted cree que puede haber",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1019.419,
+      "end": 1021.419,
+      "text": "resistencia a su propuesta?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1021.419,
+      "end": 1023.419,
+      "text": "Yo espero que no la haya.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1023.419,
+      "end": 1025.419,
+      "text": "Y he sido muy claro con mis",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1025.419,
+      "end": 1027.419,
+      "text": "compañeros y compañeras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1027.419,
+      "end": 1029.419,
+      "text": "y el Pacto Histórico",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1029.419,
+      "end": 1031.419,
+      "text": "comparte plenamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1031.419,
+      "end": 1033.419,
+      "text": "esta concepción, la comparte",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1033.419,
+      "end": 1035.419,
+      "text": "el presidente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1035.419,
+      "end": 1037.419,
+      "text": "sobre la necesidad de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1037.419,
+      "end": 1039.419,
+      "text": "aplicar una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1039.419,
+      "end": 1041.419,
+      "text": "política muy claramente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1041.419,
+      "end": 1043.419,
+      "text": "articulada en esta materia.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1043.419,
+      "end": 1045.419,
+      "text": "¿Usted diría que la corrupción es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1045.639,
+      "end": 1047.639,
+      "text": "un problema de la sociedad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1047.639,
+      "end": 1049.639,
+      "text": "colombiana? ¿Usted cree que es un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1049.639,
+      "end": 1051.639,
+      "text": "problema de la sociedad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1051.639,
+      "end": 1053.639,
+      "text": "colombiana? ¿Usted cree que es un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1053.639,
+      "end": 1055.639,
+      "text": "problema para la promesa del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1055.639,
+      "end": 1057.639,
+      "text": "cambio cuando decían la gente de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1057.639,
+      "end": 1059.639,
+      "text": "la izquierda va a gobernar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1059.639,
+      "end": 1061.639,
+      "text": "diferente? Creo que es un problema",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1061.639,
+      "end": 1063.639,
+      "text": "de la sociedad colombiana",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1063.639,
+      "end": 1065.639,
+      "text": "estructural que debemos superar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1065.639,
+      "end": 1067.639,
+      "text": "para ser una sociedad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1067.639,
+      "end": 1069.639,
+      "text": "democrática, justa, digna",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1069.639,
+      "end": 1071.639,
+      "text": "y próspera. Todo eso es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1071.639,
+      "end": 1073.639,
+      "text": "necesario. Hablemos de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1073.859,
+      "end": 1075.859,
+      "text": "constituyente, usted ha dicho",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1075.859,
+      "end": 1077.859,
+      "text": "que es necesario, pero por el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1077.859,
+      "end": 1079.859,
+      "text": "momento no. ¿Hay forma a cuatro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1079.859,
+      "end": 1081.859,
+      "text": "semanas de la elección que usted",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1081.859,
+      "end": 1083.859,
+      "text": "tenga una postura sí o no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1083.859,
+      "end": 1085.859,
+      "text": "de constituyente? ¿O también es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1085.859,
+      "end": 1087.859,
+      "text": "reducir el debate?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1087.859,
+      "end": 1089.859,
+      "text": "Yo he hecho ingentes esfuerzos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1089.859,
+      "end": 1091.859,
+      "text": "porque la posición que tengo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1091.859,
+      "end": 1093.859,
+      "text": "sea suficientemente aclarada,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1093.859,
+      "end": 1095.859,
+      "text": "explicada, entendida, pero veo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1095.859,
+      "end": 1097.859,
+      "text": "que hay una cierta persistencia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1097.859,
+      "end": 1099.859,
+      "text": "de la constituyente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1099.859,
+      "end": 1101.859,
+      "text": "Yo creo que la constituyente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1102.079,
+      "end": 1104.079,
+      "text": "tiene que tener una posición",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1104.079,
+      "end": 1106.079,
+      "text": "aclarada, pero creo que hay una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1106.079,
+      "end": 1108.079,
+      "text": "cierta persistencia, perquedad.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1108.079,
+      "end": 1110.079,
+      "text": "Si me preguntan por mi posición,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1110.079,
+      "end": 1112.079,
+      "text": "yo la explico.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1112.079,
+      "end": 1114.079,
+      "text": "Mi posición es muy clara.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1114.079,
+      "end": 1116.079,
+      "text": "Necesitamos un acuerdo nacional",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1116.079,
+      "end": 1118.079,
+      "text": "y ese acuerdo nacional",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1118.079,
+      "end": 1120.079,
+      "text": "sí puede terminar en una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1120.079,
+      "end": 1122.079,
+      "text": "constituyente, si es parte del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1122.079,
+      "end": 1124.079,
+      "text": "acuerdo, y entonces habrá que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1124.079,
+      "end": 1126.079,
+      "text": "hacerla, pero puede ser que no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1126.079,
+      "end": 1128.079,
+      "text": "termine en eso perfectamente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1128.079,
+      "end": 1130.079,
+      "text": "Lo importante aquí, más allá",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1130.299,
+      "end": 1132.299,
+      "text": "del procedimiento, es el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1132.299,
+      "end": 1134.299,
+      "text": "contenido de los acuerdos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1134.299,
+      "end": 1136.299,
+      "text": "El contenido de los acuerdos, y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1136.299,
+      "end": 1138.299,
+      "text": "hablemos un poco justamente de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1138.299,
+      "end": 1140.299,
+      "text": "eso. Esta elección está totalmente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1140.299,
+      "end": 1142.299,
+      "text": "dividida y tenemos claramente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1142.299,
+      "end": 1144.299,
+      "text": "según las encuestas, esperaremos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1144.299,
+      "end": 1146.299,
+      "text": "lo que pase el 31 de mayo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1146.299,
+      "end": 1148.299,
+      "text": "si el país está dividido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1148.299,
+      "end": 1150.299,
+      "text": "políticamente hablando y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1150.299,
+      "end": 1152.299,
+      "text": "socialmente también, porque los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1152.299,
+      "end": 1154.299,
+      "text": "ciudadanos están acudiendo a esos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1154.299,
+      "end": 1156.299,
+      "text": "votos de un lado y del otro,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1156.299,
+      "end": 1158.299,
+      "text": "¿cómo se hace el acuerdo? ¿Con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1158.519,
+      "end": 1160.519,
+      "text": "qué se hace? ¿con qué se hace",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1160.519,
+      "end": 1162.519,
+      "text": "el acuerdo? ¿por qué no se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1162.519,
+      "end": 1164.519,
+      "text": "hace? ¿por qué no se hace?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1164.519,
+      "end": 1166.519,
+      "text": "¿por qué no se hace? El acuerdo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1166.519,
+      "end": 1168.519,
+      "text": "de los fundamentales, hablar de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1168.519,
+      "end": 1170.519,
+      "text": "este tipo de conceptos que no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1170.519,
+      "end": 1172.519,
+      "text": "han pegado, porque de alguna",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1172.519,
+      "end": 1174.519,
+      "text": "manera la gente ha perdido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1174.519,
+      "end": 1176.519,
+      "text": "confianza en imaginar que haya",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1176.519,
+      "end": 1178.519,
+      "text": "posibilidad de un gobierno en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1178.519,
+      "end": 1180.519,
+      "text": "este país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1180.519,
+      "end": 1182.519,
+      "text": "Pero sí se han dado acuerdos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1182.519,
+      "end": 1184.519,
+      "text": "parciales en este gobierno, y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1184.519,
+      "end": 1186.519,
+      "text": "creo que es perfectamente posible",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1186.739,
+      "end": 1188.739,
+      "text": "que se haga.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1188.739,
+      "end": 1190.739,
+      "text": "¿Cuáles son las reflexiones que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1190.739,
+      "end": 1192.739,
+      "text": "tenemos sobre ese particular?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1192.739,
+      "end": 1194.739,
+      "text": "Bueno, yo diría que hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1194.739,
+      "end": 1196.739,
+      "text": "problemas del país que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1196.739,
+      "end": 1198.739,
+      "text": "difícilmente se pueden resolver",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1198.739,
+      "end": 1200.739,
+      "text": "si no es en la lógica del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1200.739,
+      "end": 1202.739,
+      "text": "diálogo. Voy a plantear uno, el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1202.739,
+      "end": 1204.739,
+      "text": "déficit fiscal, por ejemplo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1204.739,
+      "end": 1206.739,
+      "text": "Si no hay un acuerdo en torno a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1206.739,
+      "end": 1208.739,
+      "text": "lo que hemos llamado un pacto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1208.739,
+      "end": 1210.739,
+      "text": "fiscal, va a ser muy difícil",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1210.739,
+      "end": 1212.739,
+      "text": "superar esta crisis, y esta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1212.739,
+      "end": 1214.739,
+      "text": "crisis va a llevar a una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1214.959,
+      "end": 1216.959,
+      "text": "disminución de los fondos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1216.959,
+      "end": 1218.959,
+      "text": "financieros, de los fondos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1218.959,
+      "end": 1220.959,
+      "text": "presupuestos, de los fondos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1220.959,
+      "end": 1222.959,
+      "text": "presupuestos, de los fondos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1222.959,
+      "end": 1224.959,
+      "text": "presupuestos en materia de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1224.959,
+      "end": 1226.959,
+      "text": "crecimiento, inflación y todo lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1226.959,
+      "end": 1228.959,
+      "text": "que se desencadena una vez que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1228.959,
+      "end": 1230.959,
+      "text": "esos fenómenos comienzan a tomar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1230.959,
+      "end": 1232.959,
+      "text": "fuerza.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1232.959,
+      "end": 1234.959,
+      "text": "Si usted estuviera en la mesa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1234.959,
+      "end": 1236.959,
+      "text": "de ese acuerdo sobre el tema",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1236.959,
+      "end": 1238.959,
+      "text": "fiscal, ¿cuál sería su",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1238.959,
+      "end": 1240.959,
+      "text": "planteamiento inicial sobre la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1240.959,
+      "end": 1242.959,
+      "text": "mesa?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1243.179,
+      "end": 1245.179,
+      "text": "Bueno, yo diría que el fondo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1245.179,
+      "end": 1247.179,
+      "text": "especial para el precio de los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1247.179,
+      "end": 1249.179,
+      "text": "combustibles, 80 billones, 20",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1249.179,
+      "end": 1251.179,
+      "text": "billones en subsidios para el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1251.179,
+      "end": 1253.179,
+      "text": "gas y la energía, y otros 20",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1253.179,
+      "end": 1255.179,
+      "text": "para pagar un crédito que hizo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1255.179,
+      "end": 1257.179,
+      "text": "el presidente...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1257.179,
+      "end": 1259.179,
+      "text": "¿Por la pandemia también?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1259.179,
+      "end": 1261.179,
+      "text": "Sí, el presidente Duque con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1261.179,
+      "end": 1263.179,
+      "text": "Fondo Monetario Internacional,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1263.179,
+      "end": 1265.179,
+      "text": "120 billones se han pagado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1265.179,
+      "end": 1267.179,
+      "text": "Entonces, claro, pues hay un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1267.179,
+      "end": 1269.179,
+      "text": "hueco que es innegable, no es el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1269.179,
+      "end": 1271.179,
+      "text": "derroche que ha habido en estos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1271.399,
+      "end": 1273.399,
+      "text": "años.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1273.399,
+      "end": 1275.399,
+      "text": "Entonces, ¿cómo podemos decirle",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1275.399,
+      "end": 1277.399,
+      "text": "de una manera descarada al país?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1277.399,
+      "end": 1279.399,
+      "text": "No, el gobierno ha hecho la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1279.399,
+      "end": 1281.399,
+      "text": "tarea y la ha hecho",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1281.399,
+      "end": 1283.399,
+      "text": "responsablemente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1283.399,
+      "end": 1285.399,
+      "text": "Entonces, ¿qué tenemos que hacer?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1285.399,
+      "end": 1287.399,
+      "text": "Si no queremos pasar por las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1287.399,
+      "end": 1289.399,
+      "text": "medidas y decisiones más",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1289.399,
+      "end": 1291.399,
+      "text": "dolorosas, pongámonos de acuerdo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1291.399,
+      "end": 1293.399,
+      "text": "sobre una política fiscal nueva.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1293.399,
+      "end": 1295.399,
+      "text": "¿Y qué quiere decir eso?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1295.399,
+      "end": 1297.399,
+      "text": "En primer lugar, combatir la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1297.399,
+      "end": 1299.399,
+      "text": "evasión fiscal.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1299.619,
+      "end": 1301.619,
+      "text": "Por cuenta de la gran evasión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1301.619,
+      "end": 1303.619,
+      "text": "fiscal. En segundo lugar,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1303.619,
+      "end": 1305.219,
+      "text": "pongámonos de acuerdo en cómo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1305.219,
+      "end": 1307.219,
+      "text": "administrar el gasto público",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1307.219,
+      "end": 1309.219,
+      "text": "de una manera estratégica",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1309.219,
+      "end": 1311.219,
+      "text": "y no simplemente episodica.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1311.219,
+      "end": 1313.219,
+      "text": "En Colombia, por ejemplo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1313.219,
+      "end": 1315.219,
+      "text": "digamos una fuente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1315.219,
+      "end": 1317.219,
+      "text": "inmensa de recursos que son las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1317.219,
+      "end": 1319.219,
+      "text": "regalías, se desperdician",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1319.219,
+      "end": 1321.219,
+      "text": "bien sea en la corrupción",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1321.219,
+      "end": 1323.219,
+      "text": "o en una miriada de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1323.219,
+      "end": 1325.219,
+      "text": "pequeños proyectos que terminan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1325.219,
+      "end": 1327.219,
+      "text": "siendo precisamente objeto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1327.219,
+      "end": 1329.219,
+      "text": "de la corrupción o de eso que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1329.539,
+      "end": 1331.539,
+      "text": "se termina llamándose",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1331.539,
+      "end": 1333.539,
+      "text": "elefantes blancos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1333.539,
+      "end": 1335.539,
+      "text": "Aquí es necesario hoy...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1335.539,
+      "end": 1337.539,
+      "text": "El segundo punto del acuerdo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1337.539,
+      "end": 1339.539,
+      "text": "digamos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1339.539,
+      "end": 1341.539,
+      "text": "Sí, la reforma del sistema",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1341.539,
+      "end": 1343.539,
+      "text": "general de regalías y yo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1343.539,
+      "end": 1345.539,
+      "text": "creería que la austeridad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1345.539,
+      "end": 1347.539,
+      "text": "también debe ser un criterio y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1347.539,
+      "end": 1349.539,
+      "text": "una austeridad practicada con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1349.539,
+      "end": 1351.539,
+      "text": "propósito de llevar los recursos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1351.539,
+      "end": 1353.539,
+      "text": "que se ahorren a la política",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1353.539,
+      "end": 1355.539,
+      "text": "social del gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1355.539,
+      "end": 1357.539,
+      "text": "Si ese acuerdo nacional no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1357.859,
+      "end": 1359.859,
+      "text": "se logra, se logramos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1359.859,
+      "end": 1361.859,
+      "text": "hasta el acuerdo de paz,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1361.859,
+      "end": 1363.859,
+      "text": "usted, ¿qué hace?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1363.859,
+      "end": 1365.859,
+      "text": "Solo, en un evento,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1365.859,
+      "end": 1367.859,
+      "text": "el gobierno suyo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1367.859,
+      "end": 1369.859,
+      "text": "¿El Banco de la República se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1369.859,
+      "end": 1371.859,
+      "text": "está esperando hoy sí o no el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1371.859,
+      "end": 1373.859,
+      "text": "gobierno?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1373.859,
+      "end": 1375.859,
+      "text": "Se hacen los esfuerzos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1375.859,
+      "end": 1377.859,
+      "text": "necesarios y se hará en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1377.859,
+      "end": 1379.859,
+      "text": "Congreso, en las Cortes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1379.859,
+      "end": 1381.859,
+      "text": "en el debate público lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1381.859,
+      "end": 1383.859,
+      "text": "necesario para que nuestro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1383.859,
+      "end": 1385.859,
+      "text": "programa se cumpla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1385.859,
+      "end": 1387.859,
+      "text": "Y que se logre en acuerdos parciales.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1387.859,
+      "end": 1389.859,
+      "text": "Y vamos a avanzar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1389.859,
+      "end": 1391.859,
+      "text": "El tema de la seguridad, la paz total,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1391.859,
+      "end": 1393.859,
+      "text": "el debate",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1393.859,
+      "end": 1395.859,
+      "text": "está centrado sobre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1395.859,
+      "end": 1397.859,
+      "text": "el avance de los grupos criminales en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1397.859,
+      "end": 1399.859,
+      "text": "territorios y el coopamiento de esos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1399.859,
+      "end": 1401.859,
+      "text": "territorios que hoy se dicen",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1401.859,
+      "end": 1403.859,
+      "text": "ha perdido control el Estado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1403.859,
+      "end": 1405.859,
+      "text": "Las fuerzas militares no tienen",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1405.859,
+      "end": 1407.859,
+      "text": "control territorial, el Estado colombiano...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1407.859,
+      "end": 1409.859,
+      "text": "Bueno, nunca lo han ejercido.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1409.859,
+      "end": 1411.859,
+      "text": "¿Perdón? Nunca lo han ejercido.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1411.859,
+      "end": 1413.859,
+      "text": "Y hoy, digamos, está en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1413.859,
+      "end": 1415.859,
+      "text": "debate público cómo retomar ese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1415.859,
+      "end": 1417.859,
+      "text": "control territorial.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1417.859,
+      "end": 1419.859,
+      "text": "Y yo le pregunto específicamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1419.859,
+      "end": 1421.859,
+      "text": "por una medida que fue concreta y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1421.859,
+      "end": 1423.859,
+      "text": "que fue una decisión del proceso",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1423.859,
+      "end": 1425.859,
+      "text": "de paz total, que fueron los ceses",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1425.859,
+      "end": 1427.859,
+      "text": "bilaterales sin condiciones,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1427.859,
+      "end": 1429.859,
+      "text": "que en algún momento crearon,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1429.859,
+      "end": 1431.859,
+      "text": "o sea, sin verificación, unos ceses",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1431.859,
+      "end": 1433.859,
+      "text": "bilaterales que permitieron en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1433.859,
+      "end": 1435.859,
+      "text": "algún momento avanzar en lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1435.859,
+      "end": 1437.859,
+      "text": "se creyó serían diálogos, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1437.859,
+      "end": 1439.859,
+      "text": "que después, al levantar esos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1439.859,
+      "end": 1441.859,
+      "text": "ceses, cuando se evidenció lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1441.859,
+      "end": 1443.859,
+      "text": "había ocurrido, los ceses",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1443.859,
+      "end": 1445.859,
+      "text": "bilaterales, o analistas en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1445.859,
+      "end": 1447.859,
+      "text": "seguridad dicen, ya cuando se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1447.859,
+      "end": 1449.859,
+      "text": "levantaron los ceses, ellos ya",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1449.859,
+      "end": 1451.859,
+      "text": "estaban ahí y ahí avanzaron y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1451.859,
+      "end": 1453.859,
+      "text": "crecieron y se apoderaron, voy a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1453.859,
+      "end": 1455.859,
+      "text": "poner eso entre paréntesis, entre",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1455.859,
+      "end": 1457.859,
+      "text": "comillas, perdón, de esos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1457.859,
+      "end": 1459.859,
+      "text": "territorios.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1459.859,
+      "end": 1461.859,
+      "text": "Más allá de quienes dicen es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1461.859,
+      "end": 1463.859,
+      "text": "Iván Cepeda el que hizo esto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1463.859,
+      "end": 1465.859,
+      "text": "¿hoy cómo evalúa usted ese cese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1465.859,
+      "end": 1467.859,
+      "text": "bilateral? Pero además, ¿cómo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1467.859,
+      "end": 1469.859,
+      "text": "retomar entonces en su propuesta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1469.859,
+      "end": 1471.859,
+      "text": "eso quiero ser totalmente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1471.859,
+      "end": 1473.859,
+      "text": "claro?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1470.558,
+      "end": 1473.758,
+      "text": "de la paz y de los ciudadanos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1473.758,
+      "end": 1474.458,
+      "text": "y de los ciudadanos y de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1474.458,
+      "end": 1477.598,
+      "text": "política de paz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1477.598,
+      "end": 1478.598,
+      "text": "Quiero ser totalmente claro, yo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1478.598,
+      "end": 1481.598,
+      "text": "he trabajado toda la vida por la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1481.598,
+      "end": 1482.098,
+      "text": "paz, no me arrepiento de haberlo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1482.098,
+      "end": 1485.038,
+      "text": "hecho y la Constitución",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1485.038,
+      "end": 1486.038,
+      "text": "además me ordena hacerlo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1486.038,
+      "end": 1488.738,
+      "text": "La paz no es una elección",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1488.738,
+      "end": 1489.538,
+      "text": "caprichosa, es un deber de todos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1489.538,
+      "end": 1492.578,
+      "text": "los ciudadanos y del gobierno,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1492.578,
+      "end": 1492.878,
+      "text": "así que tendremos política de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1492.878,
+      "end": 1493.878,
+      "text": "paz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1493.878,
+      "end": 1497.078,
+      "text": "En segundo lugar.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1497.078,
+      "end": 1501.538,
+      "text": "Yo empecé en nombre del V.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1501.538,
+      "end": 1502.178,
+      "text": "Castro en mi inversión por la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1502.178,
+      "end": 1504.018,
+      "text": "paz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1504.018,
+      "end": 1504.978,
+      "text": "Un poco de lo que veníamos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1504.978,
+      "end": 1505.418,
+      "text": "atrás, hoy cuando se dice no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1505.418,
+      "end": 1508.018,
+      "text": "hay un conflicto armado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1508.018,
+      "end": 1513.058,
+      "text": "político Using the En sentido de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1513.058,
+      "end": 1513.498,
+      "text": "consolidar, tenemos que hacer",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1513.498,
+      "end": 1514.958,
+      "text": "ese análisis.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1514.958,
+      "end": 1519.138,
+      "text": "Pero lo que yo creo sobre este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1519.138,
+      "end": 1520.098,
+      "text": "tema, María Alejandra en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1520.098,
+      "end": 1522.358,
+      "text": "Colombia somos amigo de cierto",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1522.358,
+      "end": 1522.758,
+      "text": "tipo de discusiones que a veces",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1522.758,
+      "end": 1526.398,
+      "text": "son un poco retóricas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1526.398,
+      "end": 1528.698,
+      "text": "Pero lo que yo creo es que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1528.698,
+      "end": 1529.298,
+      "text": "tenemos que hacer un análisis",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1529.298,
+      "end": 1532.598,
+      "text": "de los grupos de paz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1532.598,
+      "end": 1535.998,
+      "text": "Este no es simplemente un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1535.998,
+      "end": 1536.738,
+      "text": "debate académico, tenemos la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1536.738,
+      "end": 1537.638,
+      "text": "presencia del clan del Golfo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1537.638,
+      "end": 1540.638,
+      "text": "voy a poner simplemente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1540.638,
+      "end": 1543.838,
+      "text": "400 municipios en 14",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1543.838,
+      "end": 1544.638,
+      "text": "departamentos del país con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1544.638,
+      "end": 1545.518,
+      "text": "unos tentáculos que son",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1545.518,
+      "end": 1548.518,
+      "text": "suficientemente conocidos y que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1548.518,
+      "end": 1551.678,
+      "text": "ha crecido en este gobierno y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1551.678,
+      "end": 1552.318,
+      "text": "creció en el gobierno de Duque",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1552.318,
+      "end": 1552.718,
+      "text": "y creció en el anterior",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1552.718,
+      "end": 1555.918,
+      "text": "gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1555.938,
+      "end": 1556.678,
+      "text": "Y en el gobierno de Duque y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1556.678,
+      "end": 1557.338,
+      "text": "creció en el anterior gobierno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1557.338,
+      "end": 1557.918,
+      "text": "y creció en el anterior",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1557.918,
+      "end": 1558.438,
+      "text": "gobierno y creció en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1558.438,
+      "end": 1559.038,
+      "text": "anterior gobierno y creció en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1559.038,
+      "end": 1559.538,
+      "text": "el anterior gobierno y creció",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1559.538,
+      "end": 1560.118,
+      "text": "en el anterior gobierno y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1560.118,
+      "end": 1560.618,
+      "text": "creció en el anterior gobierno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1560.618,
+      "end": 1561.118,
+      "text": "y creció en el anterior",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1561.118,
+      "end": 1561.718,
+      "text": "gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1561.718,
+      "end": 1562.318,
+      "text": "Así que es una falacia decir",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1562.318,
+      "end": 1562.878,
+      "text": "que es la paz total la que los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1562.878,
+      "end": 1565.518,
+      "text": "ha hecho crecer.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1565.518,
+      "end": 1566.158,
+      "text": "Esa es una explicación que no se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1566.158,
+      "end": 1569.358,
+      "text": "sostiene en un debate serio y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1569.358,
+      "end": 1570.118,
+      "text": "en un análisis riguroso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1570.118,
+      "end": 1570.758,
+      "text": "Entonces la pregunta es por qué",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1570.758,
+      "end": 1575.158,
+      "text": "están creciendo los grupos y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1575.158,
+      "end": 1578.158,
+      "text": "obviamente la respuesta es la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1578.158,
+      "end": 1578.798,
+      "text": "desigualdad que hay en los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1578.798,
+      "end": 1582.438,
+      "text": "ritmos de crecimiento de las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1582.438,
+      "end": 1582.998,
+      "text": "economías en los territorios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1583.718,
+      "end": 1584.358,
+      "text": "donde el narcotráfico y la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1584.358,
+      "end": 1587.358,
+      "text": "minería ilegal del oro",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1587.358,
+      "end": 1587.958,
+      "text": "particularmente tienen un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1587.958,
+      "end": 1590.958,
+      "text": "desarrollo que es a la velocidad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1590.958,
+      "end": 1591.598,
+      "text": "lo hemos dicho de la luz.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1591.598,
+      "end": 1594.598,
+      "text": "Mientras las políticas nuestras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1594.598,
+      "end": 1595.198,
+      "text": "van a la velocidad del sonido,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1595.198,
+      "end": 1598.998,
+      "text": "las políticas perdón las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1598.998,
+      "end": 1599.598,
+      "text": "economías ilegales van a una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1599.598,
+      "end": 1603.638,
+      "text": "velocidad enorme y captan por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1603.638,
+      "end": 1604.278,
+      "text": "supuesto a sectores de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1604.278,
+      "end": 1609.118,
+      "text": "población y dominan y controlan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1609.118,
+      "end": 1609.718,
+      "text": "el Estado y cómo retomarlo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1610.678,
+      "end": 1613.678,
+      "text": "cómo hacerlo precisamente en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1613.678,
+      "end": 1614.278,
+      "text": "vez de entrar en la discusión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1614.278,
+      "end": 1617.478,
+      "text": "de cuáles grupos son de qué",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1617.478,
+      "end": 1618.078,
+      "text": "naturaleza y no desprecio esa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1618.078,
+      "end": 1623.518,
+      "text": "discusión deberíamos aplicarnos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1623.518,
+      "end": 1624.158,
+      "text": "a ver cómo resolvemos el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1624.158,
+      "end": 1624.758,
+      "text": "desarrollo de unos cuantos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1624.758,
+      "end": 1627.358,
+      "text": "territorios del país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1627.358,
+      "end": 1627.998,
+      "text": "Algunas ideas concretas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1627.998,
+      "end": 1630.998,
+      "text": "Este gobierno ha firmado cinco",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1630.998,
+      "end": 1631.598,
+      "text": "pactos territoriales en donde",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1631.598,
+      "end": 1636.038,
+      "text": "están contenidas las obras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1636.038,
+      "end": 1636.638,
+      "text": "básicas de infraestructura para",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1637.558,
+      "end": 1638.158,
+      "text": "desarrollar esos territorios y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1638.158,
+      "end": 1642.798,
+      "text": "digamos ahí en primer lugar una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1642.798,
+      "end": 1643.398,
+      "text": "base que yo llamaría el triángulo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1643.398,
+      "end": 1648.438,
+      "text": "dorado dotar a los municipios en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1648.438,
+      "end": 1649.038,
+      "text": "primer lugar de agua potable,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1649.038,
+      "end": 1652.638,
+      "text": "sin eso no podemos y el 80% de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1652.638,
+      "end": 1653.238,
+      "text": "los municipios en Colombia no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1653.238,
+      "end": 1658.078,
+      "text": "tienen agua potable, el 45%",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1658.078,
+      "end": 1658.718,
+      "text": "tienen problemas de energía,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1658.718,
+      "end": 1663.918,
+      "text": "hay un altísimo porcentaje casi",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1663.918,
+      "end": 1664.518,
+      "text": "similar al de la energía de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1665.238,
+      "end": 1666.038,
+      "text": "Colombia, el 50% de los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1666.038,
+      "end": 1666.638,
+      "text": "municipios en Colombia no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1666.638,
+      "end": 1669.878,
+      "text": "tienen agua potable, el 50%",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1669.878,
+      "end": 1670.478,
+      "text": "de los municipios en Colombia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1670.478,
+      "end": 1671.078,
+      "text": "no tienen energía de municipios",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1671.078,
+      "end": 1674.078,
+      "text": "que tienen problemas de vías",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1674.078,
+      "end": 1674.918,
+      "text": "terciarias.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1674.918,
+      "end": 1677.918,
+      "text": "Si no resolvemos esos tres",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1677.918,
+      "end": 1678.518,
+      "text": "problemas inicialmente y cómo se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1678.518,
+      "end": 1681.958,
+      "text": "resuelven, acabo de mencionar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1681.958,
+      "end": 1682.558,
+      "text": "cómo reorientar el gasto de las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1682.558,
+      "end": 1685.558,
+      "text": "regalías, por ejemplo, pero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1685.558,
+      "end": 1686.358,
+      "text": "hagámoslo, no simplemente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1686.358,
+      "end": 1691.598,
+      "text": "hagamos un debate ideológico,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1691.598,
+      "end": 1692.398,
+      "text": "concentrémonos a que los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1692.398,
+      "end": 1693.038,
+      "text": "recursos de las regalías el 80%",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1693.958,
+      "end": 1694.558,
+      "text": "de los municipios en Colombia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1694.558,
+      "end": 1695.198,
+      "text": "no tienen agua potable.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1695.198,
+      "end": 1698.598,
+      "text": "¿Qué vamos a hacer con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1698.598,
+      "end": 1699.598,
+      "text": "territorio?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1699.598,
+      "end": 1701.798,
+      "text": "¿Qué hacer con los grupos que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1701.798,
+      "end": 1702.438,
+      "text": "ya crecieron y que siguen",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1702.438,
+      "end": 1706.438,
+      "text": "reclutando gente, cómo se les",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1706.438,
+      "end": 1707.078,
+      "text": "frena?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1707.078,
+      "end": 1712.678,
+      "text": "Hay dos vías, están claras, hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1712.678,
+      "end": 1713.478,
+      "text": "que evaluar los diálogos que se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1713.478,
+      "end": 1716.478,
+      "text": "han hecho, cuáles son sus",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1716.478,
+      "end": 1717.158,
+      "text": "resultados, cuáles han sido sus",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1717.158,
+      "end": 1720.118,
+      "text": "premisas y sobre todo cuáles",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1720.198,
+      "end": 1720.878,
+      "text": "son sus objetivos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1720.878,
+      "end": 1721.598,
+      "text": "¿Qué vamos a hacer con los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1721.598,
+      "end": 1722.398,
+      "text": "grupos que ya crecieron?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1722.398,
+      "end": 1723.238,
+      "text": "¿Qué vamos a hacer con los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1723.238,
+      "end": 1724.038,
+      "text": "grupos que ya crecieron?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1724.038,
+      "end": 1724.638,
+      "text": "¿Qué vamos a hacer con los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1724.638,
+      "end": 1725.198,
+      "text": "grupos que ya crecieron?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1725.198,
+      "end": 1728.078,
+      "text": "¿Cómo vamos a hacer un balance",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1728.078,
+      "end": 1728.678,
+      "text": "de con quién y cómo?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1728.678,
+      "end": 1731.278,
+      "text": "Yo una vez adelanto esto, dos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1731.278,
+      "end": 1733.678,
+      "text": "principios claros, primero, no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1733.678,
+      "end": 1734.318,
+      "text": "es negociable atacar a la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1734.318,
+      "end": 1738.398,
+      "text": "población, no se puede seguir",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1738.398,
+      "end": 1739.278,
+      "text": "matando líderes sociales.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1739.278,
+      "end": 1740.158,
+      "text": "La bomba del Cauca.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1740.158,
+      "end": 1742.958,
+      "text": "No se puede seguir atentando",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1742.958,
+      "end": 1743.798,
+      "text": "contra la población civil como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1743.798,
+      "end": 1746.958,
+      "text": "lo que se ha hecho con este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1746.958,
+      "end": 1747.638,
+      "text": "grupo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1747.638,
+      "end": 1752.878,
+      "text": "No se puede seguir excusándose",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1752.878,
+      "end": 1753.678,
+      "text": "en que los diálogos son",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1753.678,
+      "end": 1756.918,
+      "text": "complejos, que hay que abordar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1756.918,
+      "end": 1757.718,
+      "text": "todos los problemas estructurales",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1757.718,
+      "end": 1760.518,
+      "text": "para que no haya resultados.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1760.518,
+      "end": 1763.318,
+      "text": "Con el ELN usted y yo lo sabemos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1763.318,
+      "end": 1766.358,
+      "text": "llevamos décadas en eso con el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1766.358,
+      "end": 1766.958,
+      "text": "ELN señalo un diálogo tiene que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1766.958,
+      "end": 1770.398,
+      "text": "ser para resultados.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1770.398,
+      "end": 1771.198,
+      "text": "Pues el ELN será uno de los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1771.198,
+      "end": 1771.998,
+      "text": "temas que seguramente va a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1771.998,
+      "end": 1774.958,
+      "text": "gravitar en estas elecciones",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1774.958,
+      "end": 1775.598,
+      "text": "porque además quisiera",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1775.598,
+      "end": 1777.878,
+      "text": "preguntarle, ¿cuáles son las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1777.878,
+      "end": 1780.878,
+      "text": "cosas que mencionan las fuerzas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1780.878,
+      "end": 1783.318,
+      "text": "militares, por ejemplo, el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1783.318,
+      "end": 1785.918,
+      "text": "retomar lo que se llama la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1785.918,
+      "end": 1788.718,
+      "text": "fuerza operacional, la capacidad",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1788.718,
+      "end": 1789.758,
+      "text": "operacional, el recurso para que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1789.758,
+      "end": 1790.958,
+      "text": "hoy día sean mucho más",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1790.958,
+      "end": 1791.958,
+      "text": "efectivas?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1791.958,
+      "end": 1793.758,
+      "text": "¿Eso entraría también por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1793.758,
+      "end": 1794.758,
+      "text": "ejemplo dentro de un acuerdo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1794.758,
+      "end": 1797.758,
+      "text": "nacional o dentro del acuerdo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1797.758,
+      "end": 1798.758,
+      "text": "fiscal?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1798.758,
+      "end": 1799.798,
+      "text": "¿De dónde saldría el dinero?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1799.798,
+      "end": 1802.798,
+      "text": "Las fuerzas militares tienen hoy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1802.798,
+      "end": 1803.798,
+      "text": "un presupuesto que ha crecido y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1804.598,
+      "end": 1805.598,
+      "text": "que es de un presupuesto de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1805.598,
+      "end": 1808.598,
+      "text": "catorce millones de dólares",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1808.598,
+      "end": 1809.598,
+      "text": "cada 20 horas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1809.598,
+      "end": 1812.598,
+      "text": "Ese es el cálculo que tenemos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1812.598,
+      "end": 1813.598,
+      "text": "O sea que las fuerzas militares",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1813.598,
+      "end": 1815.598,
+      "text": "no están ni paralizadas ni",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1815.598,
+      "end": 1816.598,
+      "text": "están en los cuarteles.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1816.598,
+      "end": 1819.598,
+      "text": "Eso es pura ficción de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1819.598,
+      "end": 1820.598,
+      "text": "especialmente una de las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1820.598,
+      "end": 1821.598,
+      "text": "candidatas que están en este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1821.598,
+      "end": 1822.598,
+      "text": "debate.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1822.598,
+      "end": 1823.598,
+      "text": "No.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1823.598,
+      "end": 1824.598,
+      "text": "¿Usted tiene contacto, digamos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1824.598,
+      "end": 1825.598,
+      "text": "regular, fluido con las fuerzas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1825.598,
+      "end": 1826.598,
+      "text": "militares?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1826.598,
+      "end": 1829.598,
+      "text": "Sí, yo soy parte de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1829.598,
+      "end": 1830.598,
+      "text": "Comisión Segunda del Senado de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1830.598,
+      "end": 1833.598,
+      "text": "la República y ese es un tema",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1833.598,
+      "end": 1835.598,
+      "text": "que en particular abordamos por",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1835.598,
+      "end": 1838.598,
+      "text": "ser parte precisamente de esa",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1838.598,
+      "end": 1841.598,
+      "text": "comisión que tiene entre sus",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1841.598,
+      "end": 1844.598,
+      "text": "labores, el control político, al",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1844.598,
+      "end": 1845.598,
+      "text": "orden público, a las fuerzas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1845.598,
+      "end": 1846.598,
+      "text": "militares.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1846.598,
+      "end": 1847.598,
+      "text": "Se nos va agotando el tiempo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1847.598,
+      "end": 1848.598,
+      "text": "pero quiero hablar de la salud.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1848.598,
+      "end": 1851.598,
+      "text": "El problema está cada vez siendo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1851.598,
+      "end": 1854.598,
+      "text": "más grave y el modelo aplicado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1854.598,
+      "end": 1856.598,
+      "text": "por el gobierno en cambiar ese",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1856.598,
+      "end": 1859.598,
+      "text": "sistema pues ha creado unas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1859.598,
+      "end": 1860.598,
+      "text": "grandes dudas sobre la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1860.598,
+      "end": 1862.598,
+      "text": "posibilidad primero de como",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1862.598,
+      "end": 1865.598,
+      "text": "contratarlo, pagar las deudas,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1865.598,
+      "end": 1867.598,
+      "text": "crear digamos ese sistema mixto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1867.598,
+      "end": 1870.598,
+      "text": "¿Cuál es el efecto, Iván Cepeda,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1870.598,
+      "end": 1873.598,
+      "text": "dentro de los primeros meses de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1873.598,
+      "end": 1874.598,
+      "text": "un evento al gobierno suyo, al",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1874.598,
+      "end": 1875.598,
+      "text": "sistema de salud?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1875.598,
+      "end": 1876.598,
+      "text": "Con el problema que de alguna",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1876.598,
+      "end": 1878.598,
+      "text": "manera ha creado también este",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1878.598,
+      "end": 1879.598,
+      "text": "mismo gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1879.598,
+      "end": 1880.598,
+      "text": "O sea que usted va a heredar de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1880.598,
+      "end": 1882.598,
+      "text": "su propio partido, por llamarlo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1882.598,
+      "end": 1883.598,
+      "text": "así.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1883.598,
+      "end": 1884.598,
+      "text": "No, nosotros vamos a heredar un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1884.598,
+      "end": 1886.598,
+      "text": "sistema que ha hecho un, digamos...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1886.598,
+      "end": 1888.598,
+      "text": "Venía el problema de fondo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1888.598,
+      "end": 1889.598,
+      "text": "Estructural.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1889.598,
+      "end": 1890.598,
+      "text": "Claro, claro, venía de fondo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1890.598,
+      "end": 1891.598,
+      "text": "el problema de fondo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1891.598,
+      "end": 1892.598,
+      "text": "¿Cuál es el efecto?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1892.598,
+      "end": 1893.598,
+      "text": "Desde que se creó estaba",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1893.598,
+      "end": 1894.598,
+      "text": "vaticinado donde iba a terminar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1894.598,
+      "end": 1896.598,
+      "text": "porque convertir la salud en un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1896.598,
+      "end": 1898.598,
+      "text": "negocio es la manera de acabar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1898.598,
+      "end": 1901.598,
+      "text": "con cualquier sistema serio de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1901.598,
+      "end": 1903.598,
+      "text": "atención en salud.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1903.598,
+      "end": 1904.598,
+      "text": "Entonces esto que está",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1904.598,
+      "end": 1906.598,
+      "text": "ocurriendo estaba absolutamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1906.598,
+      "end": 1907.598,
+      "text": "cantado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1907.598,
+      "end": 1911.598,
+      "text": "El gobierno ha intentado de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1911.598,
+      "end": 1912.598,
+      "text": "alguna manera gestionar y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1912.598,
+      "end": 1915.598,
+      "text": "tramitar esta crisis estructural",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1915.598,
+      "end": 1917.598,
+      "text": "y lo ha venido haciendo a mi",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1918.598,
+      "end": 1919.598,
+      "text": "gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1919.598,
+      "end": 1920.598,
+      "text": "Y lo ha hecho en medio de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1920.598,
+      "end": 1922.598,
+      "text": "dificultades enormes, pues de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1922.598,
+      "end": 1923.598,
+      "text": "mejor forma posible.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1923.598,
+      "end": 1925.598,
+      "text": "Pero bueno, yendo al asunto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1925.598,
+      "end": 1927.598,
+      "text": "los primeros 100 días de mi",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1927.598,
+      "end": 1929.598,
+      "text": "gobierno habrá un plan que hemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1929.598,
+      "end": 1931.598,
+      "text": "denominado de choque que tendrá",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1931.598,
+      "end": 1933.598,
+      "text": "al menos los siguientes",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1933.598,
+      "end": 1934.598,
+      "text": "componentes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1934.598,
+      "end": 1936.598,
+      "text": "Vamos a hacer una adquisición",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1936.598,
+      "end": 1938.598,
+      "text": "para dispensar los medicamentos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1938.598,
+      "end": 1939.598,
+      "text": "que se requieren.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1939.598,
+      "end": 1940.598,
+      "text": "La dispensación que es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1940.598,
+      "end": 1941.598,
+      "text": "esencial.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1941.598,
+      "end": 1942.598,
+      "text": "Eso es lo primero que hay que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1942.598,
+      "end": 1944.598,
+      "text": "hacer y para eso es necesario",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1944.598,
+      "end": 1946.598,
+      "text": "apelar a la industria nacional e",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1946.598,
+      "end": 1947.598,
+      "text": "internacional de medicamentos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1947.598,
+      "end": 1950.598,
+      "text": "En segundo lugar, vamos a pedirle",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1950.598,
+      "end": 1952.598,
+      "text": "a todo el sistema de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1952.598,
+      "end": 1954.598,
+      "text": "instituciones prestadoras de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1954.598,
+      "end": 1956.598,
+      "text": "salud, tanto públicas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1956.598,
+      "end": 1958.598,
+      "text": "En este caso no será una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1958.598,
+      "end": 1959.598,
+      "text": "petición, sino será una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1959.598,
+      "end": 1962.598,
+      "text": "instrucción por vía de decreto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1962.598,
+      "end": 1964.598,
+      "text": "Y también a las instituciones",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1964.598,
+      "end": 1967.598,
+      "text": "privadas que conjuguemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1967.598,
+      "end": 1969.598,
+      "text": "esfuerzos para que en muy poco",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1969.598,
+      "end": 1972.598,
+      "text": "tiempo podamos atender todas las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1972.598,
+      "end": 1975.598,
+      "text": "citas, los diagnósticos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1976.598,
+      "end": 1978.598,
+      "text": "y los tratamientos urgentes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1978.598,
+      "end": 1980.598,
+      "text": "Hay 5 millones de demandas de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1980.598,
+      "end": 1981.598,
+      "text": "servicio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1981.598,
+      "end": 1982.598,
+      "text": "Exactamente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1982.598,
+      "end": 1984.598,
+      "text": "Es el problema esencial, hoy,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1984.598,
+      "end": 1987.598,
+      "text": "por lo menos el problema urgente,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1987.598,
+      "end": 1989.598,
+      "text": "no digamos esencial, pero sí es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1989.598,
+      "end": 1991.598,
+      "text": "un asunto que hay que resolver",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1991.598,
+      "end": 1992.598,
+      "text": "inmediatamente.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1992.598,
+      "end": 1994.598,
+      "text": "Y en tercer lugar, vamos a",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1994.598,
+      "end": 1996.598,
+      "text": "comenzar un diálogo, porque es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1996.598,
+      "end": 1998.598,
+      "text": "necesario dialogarlo, para",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 1998.598,
+      "end": 2000.598,
+      "text": "elaborar el proyecto de reforma",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2000.598,
+      "end": 2002.598,
+      "text": "del sistema que tendremos que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2002.598,
+      "end": 2004.598,
+      "text": "presentar con mensaje de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2004.598,
+      "end": 2006.598,
+      "text": "urgencia, entre las primeras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2006.598,
+      "end": 2009.598,
+      "text": "medidas que someterá el gobierno",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2009.598,
+      "end": 2010.598,
+      "text": "al Congreso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2010.598,
+      "end": 2013.598,
+      "text": "Espero concertadamente con los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2013.598,
+      "end": 2016.598,
+      "text": "sectores de las empresas y todos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2016.598,
+      "end": 2020.598,
+      "text": "los usuarios, quienes integran",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2020.598,
+      "end": 2022.598,
+      "text": "el sistema, por supuesto, el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2022.598,
+      "end": 2024.598,
+      "text": "personal médico de enfermería y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2024.598,
+      "end": 2026.598,
+      "text": "de trabajadores del sistema.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2026.598,
+      "end": 2028.598,
+      "text": "Dentro también de la pregunta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2028.598,
+      "end": 2030.598,
+      "text": "de cuál es el problema, que más",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2030.598,
+      "end": 2032.598,
+      "text": "hoy reciente en los colombianos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2032.598,
+      "end": 2034.598,
+      "text": "es tal de la seguridad, que ya",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2034.598,
+      "end": 2036.598,
+      "text": "hablamos, y el de la salud.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2036.598,
+      "end": 2038.598,
+      "text": "Sí, y el problema social.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2038.598,
+      "end": 2040.598,
+      "text": "Claro, las reformas sociales que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2040.598,
+      "end": 2042.598,
+      "text": "tienen en espera no solamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2042.598,
+      "end": 2046.598,
+      "text": "ese camino, digamos, de políticas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2046.598,
+      "end": 2048.598,
+      "text": "estructurales para sacar de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2048.598,
+      "end": 2050.598,
+      "text": "pobreza a un sector muy",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2050.598,
+      "end": 2052.598,
+      "text": "importante de la población, y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2052.598,
+      "end": 2054.598,
+      "text": "crear la conciencia de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2054.598,
+      "end": 2056.598,
+      "text": "distribución del ingreso, supongo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2056.598,
+      "end": 2058.598,
+      "text": "que eso es parte también de una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2058.598,
+      "end": 2060.598,
+      "text": "profundización del gobierno del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2060.598,
+      "end": 2061.598,
+      "text": "cambio.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2061.598,
+      "end": 2062.598,
+      "text": "Por supuesto.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2062.598,
+      "end": 2064.598,
+      "text": "En el tema de tierras, pero se",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2064.598,
+      "end": 2067.598,
+      "text": "está acabando el tiempo, ¿cómo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2067.598,
+      "end": 2069.598,
+      "text": "poner acelerador en esto de las",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2069.598,
+      "end": 2071.598,
+      "text": "tierras y cómo curar unos procesos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2071.598,
+      "end": 2073.598,
+      "text": "que de alguna manera también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2073.598,
+      "end": 2075.598,
+      "text": "tienen que ser revisados en",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2075.598,
+      "end": 2076.598,
+      "text": "alguna adjudicación de tierras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2076.598,
+      "end": 2077.598,
+      "text": "que tampoco está tan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2077.598,
+      "end": 2078.598,
+      "text": "transparente?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2078.598,
+      "end": 2079.598,
+      "text": "Yo creo que en eso lo ha hecho",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2079.598,
+      "end": 2080.598,
+      "text": "muy bien el gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2080.598,
+      "end": 2083.598,
+      "text": "Ha hecho una verdadera reforma",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2083.598,
+      "end": 2086.598,
+      "text": "agraria que es incruenta, es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2086.598,
+      "end": 2088.598,
+      "text": "decir, este gobierno ha",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2088.598,
+      "end": 2090.598,
+      "text": "comenzado a gestionar cientos de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2090.598,
+      "end": 2092.598,
+      "text": "miles de hectáreas de tierras,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2092.598,
+      "end": 2095.598,
+      "text": "750 mil, sin haber derramado una",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2095.598,
+      "end": 2096.598,
+      "text": "gota de sangre.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2096.598,
+      "end": 2098.598,
+      "text": "Eso creo que es un hito",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2098.598,
+      "end": 2099.598,
+      "text": "histórico.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2099.598,
+      "end": 2101.598,
+      "text": "En segundo lugar, respetando la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2101.598,
+      "end": 2102.598,
+      "text": "propiedad privada.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2102.598,
+      "end": 2104.598,
+      "text": "No ha habido un solo caso de",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2104.598,
+      "end": 2107.598,
+      "text": "expropiación de un predio para",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2107.598,
+      "end": 2110.598,
+      "text": "entregarle a algún sector",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2110.598,
+      "end": 2113.598,
+      "text": "campesino de víctimas del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2113.598,
+      "end": 2114.598,
+      "text": "despojo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2114.598,
+      "end": 2117.598,
+      "text": "Así que esa política no",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2117.598,
+      "end": 2119.598,
+      "text": "solamente hay que mantenerla,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2119.598,
+      "end": 2122.598,
+      "text": "sino intentar acelerarla.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2122.598,
+      "end": 2123.598,
+      "text": "Estoy de acuerdo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2123.598,
+      "end": 2125.598,
+      "text": "Pero para eso es necesario que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2125.598,
+      "end": 2127.598,
+      "text": "discutamos todo lo que tiene que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2127.598,
+      "end": 2129.598,
+      "text": "ver, y esto no es solamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2129.598,
+      "end": 2131.598,
+      "text": "válido para el tema de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2131.598,
+      "end": 2133.598,
+      "text": "adquisición de tierras, de cómo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2133.598,
+      "end": 2135.598,
+      "text": "hacer mucho más simples los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2135.598,
+      "end": 2137.598,
+      "text": "procedimientos que tienen que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2137.598,
+      "end": 2140.598,
+      "text": "ver con la compra de tierras y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2140.598,
+      "end": 2142.598,
+      "text": "muchos otros dentro del Estado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2142.598,
+      "end": 2144.598,
+      "text": "Tendremos un tema ambiental, un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2144.598,
+      "end": 2145.598,
+      "text": "debate ambiental y quiero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2145.598,
+      "end": 2146.598,
+      "text": "hablarle de los debates porque",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2146.598,
+      "end": 2149.598,
+      "text": "me gustaría hablar de la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2149.598,
+      "end": 2151.598,
+      "text": "deforestación del Amazonas, la",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2151.598,
+      "end": 2153.598,
+      "text": "ganadería ilegal, todo lo que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2153.598,
+      "end": 2154.598,
+      "text": "significa la minería ilegal",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2154.598,
+      "end": 2156.598,
+      "text": "también en esta zona, que esta",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2156.598,
+      "end": 2157.598,
+      "text": "es nacional.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2157.598,
+      "end": 2158.598,
+      "text": "En ese debate seguramente lo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2158.598,
+      "end": 2160.598,
+      "text": "hablamos y aprovechemos usted...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2160.598,
+      "end": 2161.598,
+      "text": "Ha propuesto...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2161.598,
+      "end": 2163.598,
+      "text": "Si hay reglas, yo voy a los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2163.598,
+      "end": 2165.598,
+      "text": "debates, ya he dicho claramente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2165.598,
+      "end": 2166.598,
+      "text": "mi posición.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2166.598,
+      "end": 2168.598,
+      "text": "¿Y las reglas quién las define?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2168.598,
+      "end": 2171.598,
+      "text": "¿Las campañas o los medios que",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2171.598,
+      "end": 2172.598,
+      "text": "recibimos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2172.598,
+      "end": 2174.598,
+      "text": "En primer lugar, candidatos y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2175.598,
+      "end": 2178.598,
+      "text": "candidatas, yo creo que hay un",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2178.598,
+      "end": 2180.598,
+      "text": "diálogo entre los tres, porque",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2180.598,
+      "end": 2182.598,
+      "text": "yo he dicho claramente que es",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2182.598,
+      "end": 2184.598,
+      "text": "con la extrema derecha que es mi",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2184.598,
+      "end": 2185.598,
+      "text": "debate.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2185.598,
+      "end": 2187.598,
+      "text": "Con los otros sectores considero",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2187.598,
+      "end": 2189.598,
+      "text": "que hay un diálogo, identidades...",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2189.598,
+      "end": 2191.598,
+      "text": "¿Y ese diálogo no se puede dar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2191.598,
+      "end": 2192.598,
+      "text": "en el debate?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2192.598,
+      "end": 2193.598,
+      "text": "¿Frente al país?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2193.598,
+      "end": 2195.598,
+      "text": "Podemos hacer diálogos sin",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2195.598,
+      "end": 2198.598,
+      "text": "ningún problema, estoy plenamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2198.598,
+      "end": 2200.598,
+      "text": "abierto a hacerlos, pero con",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2200.598,
+      "end": 2203.598,
+      "text": "ellos, con la señora Valencia y",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2203.598,
+      "end": 2205.598,
+      "text": "con el presidente Iván Duque,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2205.598,
+      "end": 2206.598,
+      "text": "vamos a hacer diálogos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2205.837,
+      "end": 2207.837,
+      "text": "las elecciones son más amplias",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2207.837,
+      "end": 2209.837,
+      "text": "y hay más candidatos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2209.837,
+      "end": 2211.837,
+      "text": "Yo creo que las encuestas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2211.837,
+      "end": 2213.837,
+      "text": "reflejan eso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2213.837,
+      "end": 2215.837,
+      "text": "Sí, reflejan eso, pero el famoso",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2215.837,
+      "end": 2217.837,
+      "text": "centro, y digo famoso en el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2217.837,
+      "end": 2219.837,
+      "text": "sentido en que también otras",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2219.837,
+      "end": 2221.837,
+      "text": "campañas, por ejemplo la de Sergio",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2221.837,
+      "end": 2223.837,
+      "text": "Fajardo, Claudia López, usted",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2223.837,
+      "end": 2225.837,
+      "text": "diría, con ellos hay un diálogo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2225.837,
+      "end": 2227.837,
+      "text": "pero no necesariamente el",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2227.837,
+      "end": 2229.837,
+      "text": "diálogo de los candidatos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2229.837,
+      "end": 2231.837,
+      "text": "¿cuál es el diálogo de los",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2231.837,
+      "end": 2233.837,
+      "text": "candidatos?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2233.837,
+      "end": 2235.837,
+      "text": "No, repito,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2235.837,
+      "end": 2237.837,
+      "text": "mi debate está",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2237.837,
+      "end": 2239.837,
+      "text": "claramente centrado.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2239.837,
+      "end": 2241.837,
+      "text": "Tiene que ver con la visión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2241.837,
+      "end": 2243.837,
+      "text": "que intentó durante",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2243.837,
+      "end": 2245.837,
+      "text": "décadas en este país",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2245.837,
+      "end": 2247.837,
+      "text": "imponerse, especialmente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2247.837,
+      "end": 2249.837,
+      "text": "en los gobiernos del",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2249.837,
+      "end": 2251.837,
+      "text": "expresidente Álvaro Uribe,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2251.837,
+      "end": 2253.837,
+      "text": "cuyas consecuencias están a la vista.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2253.837,
+      "end": 2255.837,
+      "text": "Y nuestro modelo,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2255.837,
+      "end": 2257.837,
+      "text": "que ya no es simplemente un planteamiento",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2257.837,
+      "end": 2259.837,
+      "text": "abstracto,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2259.837,
+      "end": 2261.837,
+      "text": "es un planteamiento",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2261.837,
+      "end": 2263.837,
+      "text": "que tiene hoy una manera de ser",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2263.837,
+      "end": 2265.837,
+      "text": "verificado con hechos,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2265.837,
+      "end": 2267.837,
+      "text": "con indicadores,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2267.837,
+      "end": 2269.837,
+      "text": "en fin.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2269.837,
+      "end": 2271.837,
+      "text": "Entonces, entre esos dos modelos está el país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2271.837,
+      "end": 2273.837,
+      "text": "Usted dice, Álvaro Uribe,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2273.837,
+      "end": 2275.837,
+      "text": "lo menciona, y no quiero terminar sin",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2275.837,
+      "end": 2277.837,
+      "text": "mencionarle justamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2277.837,
+      "end": 2279.837,
+      "text": "la tensión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2279.837,
+      "end": 2281.837,
+      "text": "que hay a veces en esa opinión",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2281.837,
+      "end": 2283.837,
+      "text": "en contra de su campaña, diciendo",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2283.837,
+      "end": 2285.837,
+      "text": "la única obsesión de Iván Cepeda es continuar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2285.837,
+      "end": 2287.837,
+      "text": "ese proceso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2287.837,
+      "end": 2289.837,
+      "text": "Mi obsesión es el cambio social del país.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2289.837,
+      "end": 2291.837,
+      "text": "¿Va a ganar en primera vuelta?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2291.837,
+      "end": 2293.837,
+      "text": "¿Ustedes creen todavía en esa propuesta?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2293.837,
+      "end": 2295.837,
+      "text": "No me cabe la menor duda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2295.837,
+      "end": 2297.837,
+      "text": "¿Y qué pasa si no? ¿Cómo será la segunda vuelta?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2297.837,
+      "end": 2299.837,
+      "text": "Vamos a ganar en primera vuelta.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2299.837,
+      "end": 2301.837,
+      "text": "Intentemos el ejercicio de la segunda.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2301.837,
+      "end": 2303.837,
+      "text": "Es decir, el primero de junio",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2303.837,
+      "end": 2305.837,
+      "text": "lo que anuncio es que nos vamos a poner",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2305.837,
+      "end": 2307.837,
+      "text": "a trabajar en el empalme",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2307.837,
+      "end": 2309.837,
+      "text": "con el nuevo gobierno.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2309.837,
+      "end": 2311.837,
+      "text": "¿Y dónde van a conseguir los puntos que le faltan?",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2311.837,
+      "end": 2313.837,
+      "text": "No, los tenemos. Ah, los puntos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2313.837,
+      "end": 2315.837,
+      "text": "de los votantes.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2315.837,
+      "end": 2317.837,
+      "text": "No, digamos, si uno dijera numéricamente",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2317.837,
+      "end": 2319.837,
+      "text": "según la encuesta, ya con esto terminamos.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2319.837,
+      "end": 2321.837,
+      "text": "Nosotros creemos que hay",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2321.837,
+      "end": 2323.837,
+      "text": "primero, un voto silencioso.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2323.837,
+      "end": 2325.837,
+      "text": "Segundo, que tenemos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2325.837,
+      "end": 2327.837,
+      "text": "toda la fuerza,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2327.837,
+      "end": 2329.837,
+      "text": "la ola que venimos desplegando,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2329.837,
+      "end": 2331.837,
+      "text": "el crecimiento",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2331.837,
+      "end": 2333.837,
+      "text": "de la Alianza por la Vida.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2333.837,
+      "end": 2335.837,
+      "text": "Todo eso nos va a llevar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2335.837,
+      "end": 2337.837,
+      "text": "a que los puntos que nos faltan",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2337.837,
+      "end": 2339.837,
+      "text": "van a ser obtenidos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2339.837,
+      "end": 2341.837,
+      "text": "en las urnas el 31 de mayo.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2341.837,
+      "end": 2343.837,
+      "text": "Iván Cepeda, muchos temas.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2343.837,
+      "end": 2345.837,
+      "text": "De aquí a la elección.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2345.837,
+      "end": 2347.837,
+      "text": "Ojalá que lo tengamos en los debates",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2347.837,
+      "end": 2349.837,
+      "text": "y ojalá que lo tengamos",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2349.837,
+      "end": 2351.837,
+      "text": "en muchos otros espacios,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2351.837,
+      "end": 2353.837,
+      "text": "en Noticias Caracol, en entrevistas",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2353.837,
+      "end": 2355.837,
+      "text": "y en preguntas también",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2355.837,
+      "end": 2357.837,
+      "text": "para los jóvenes. Este ha sido",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2357.837,
+      "end": 2359.837,
+      "text": "el diálogo, la entrevista con Iván Cepeda",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2359.837,
+      "end": 2361.837,
+      "text": "a esta hora en Noticias Caracol.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2361.837,
+      "end": 2363.837,
+      "text": "Muy buenos días.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2363.837,
+      "end": 2365.837,
+      "text": "Lo último en Noticias Caracol.",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2365.837,
+      "end": 2367.837,
+      "text": "7.47, atención,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2367.837,
+      "end": 2369.837,
+      "text": "dos aviones comerciales tuvieron que abortar",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2369.837,
+      "end": 2371.837,
+      "text": "sus aterrizajes por una nueva presencia",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2371.837,
+      "end": 2373.837,
+      "text": "de drones cerca del aeropuerto El Dorado",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2373.837,
+      "end": 2375.837,
+      "text": "de Bogotá. María Juliana Reyes,",
+      "speaker": "SPEAKER"
+    },
+    {
+      "start": 2375.837,
+      "end": 2377.837,
+      "text": "¿qué fue lo que pasó? ¿Qué se sabe?",
+      "speaker": "SPEAKER"
+    }
+  ]
+}

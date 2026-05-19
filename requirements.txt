@@ -14,3 +14,4 @@ scipy
 scikit-learn
 huggingface-hub
 safetensors
+streamlit>=1.35.0
